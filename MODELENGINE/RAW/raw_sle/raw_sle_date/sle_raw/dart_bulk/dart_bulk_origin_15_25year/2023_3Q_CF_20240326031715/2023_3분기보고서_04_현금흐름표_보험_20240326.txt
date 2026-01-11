@@ -1,0 +1,482 @@
+재무제표종류	종목코드	회사명	시장구분	업종	업종명	결산월	결산기준일	보고서종류	통화	항목코드	항목명	당기 3분기말	전기말	전전기말	
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	534,410,464,621		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashAndCashEquivalents	      기말현금및현금성자산	304,756,233,362		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-618,812,959,958		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	453,558,204		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DecreaseInRepurchaseAgreements	            환매조건부채권매도의 감소	3,193,000,000,000		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	5,534,787,854		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseInRepurchaseAgreements	            환매조건부채권매도의 증가	2,873,000,000,000		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금지급	276,199,957,400		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	27,694,232,208		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_RepaymentsOfSubordinatedLiabilities	            후순위부채의 상환	0		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-1,486,649,354,871		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            임차보증금의 감소	4,132,841,980		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            보증금의 증가	3,837,863,414		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	1,208,519,072,561		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	1,061,677,283,398		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	2,512,519,539,122		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	1,014,000,366,428		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00159102_ProceedsFromSalesOfAvailableForSaleOfCashFlowsFromUsedInInvestingActivities	            매도가능금융자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00159102_ProceedsFromSalesOfHeldToMaturityOfCashFlowsFromUsedInInvestingActivities	            만기보유금융자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00159102_PurchaseOfAvailableForSaleOfCashFlowsFromUsedInInvestingActivities	            매도가능금융자산의 취득	0		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities	            제3자에 대한 선급금 및 대여금	7,994,098,000		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsUsedInObtainingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities	            종속기업과 기타 사업의 지배력 획득에 따른 현금흐름	0		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            선물계약, 선도계약, 옵션계약, 스왑계약에 따른 현금지급	184,863,695,538		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	644,500,000		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	10,258,900		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	17,198,792,513		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	21,218,956,695		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	1,871,945,953,360		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	805,182,767,337		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	8,032,820,111,954		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00159102_ProfitLossBeforeTaxOfCashFlowsFromUsedInOperations	               법인세비용차감전순이익	1,687,519,265,968		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00159102_TotalAdjustmentsToReconcileProfitLossBeforeTaxOfCashFlowsFromUsedInOperations	               수익 및 비용의 조정	-8,915,156,610,585		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	345,097,143,683		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세납부	49,524,320,810		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	23,229,255,878		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	794,419,619,028		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      현금및현금성자산에 대한 환율변동효과	3,862,130,210		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-229,654,231,259		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      환율변동효과 반영전 현금및현금성자산의 순증가(감소)	-233,516,361,469		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSaleOrIssueOfTreasuryShares	            자기주식의 처분 및 발행 현금흐름	139,343,250		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_RepaymentsOfSubordinatedLiabilities	            후순위부채의 상환	100,000,000,000		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	3,849,637,521,928		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	902,937,131,662		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	2,839,087,436,430		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	1,712,438,872,648		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfInvestmentProperty	            투자부동산의 취득	21,186,827		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	592,415,388,915		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	412,479,289,862	592,415,388,915	
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-128,509,810,623		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	406,853,000		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DividendsPaidToHybridBond	            신종자본증권의 배당	20,751,496,177		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	287,326,500		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금지급			
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	7,778,131,196		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-93,809,587,333		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            임차보증금의 감소	2,664,572,090		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            임차보증금의 증가	128,000,000		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00117267_AcquisitionOfAvailableForSaleFinancialAssetsOfCashFlowsFromUsedInInvestingActivities	            매도가능금융자산의 취득			
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00117267_AcquisitionOfHeldToMaturityFinancialAssetsOfCashFlowsFromUsedInInvestingActivities	            만기보유금융자산의 취득			
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00117267_ProceedsFromDisposalOfAvailableForSaleFinancialAssetsOfCashFlowsFromUsedInInvestingActivities	            매도가능금융자산의 처분			
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00117267_ProceedsFromRedemptionOfHeldToMaturityFinancialAssetsOfCashFlowsFromUsedInInvestingActivities	            만기보유금융자산의 상환			
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00117267_SettlementOfDerivativeFinancialAssetsDesignatedAsHedgesOfCashFlowsFromUsedInInvestingActivities	            위험회피목적파생상품의 정산	165,165,681,168		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsUsedInObtainingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities	            종속기업과 기타 사업의 지배력 획득에 따른 현금흐름	30,000,000,000		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분			
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	2,296,256,958		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	971,560,700		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfInterestsInAssociates	            관계기업투자자산의 취득	100,488,842,336		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	3,043,489,862		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	41,656,376,562		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	-468,702,715,909		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	-564,542,292,514		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               당기순이익조정을 위한 가감 합계	-121,653,928,333		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	217,493,504,938		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	5,413,708,666		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세납부(환급)	-24,298,049,672		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	98,169,886,371		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	578,817,220,504		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      현금및현금성자산에 대한 환율변동효과	726,922,341		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-179,936,099,053		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	919,290,546,780		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	444,983,187,839	919,290,546,780	
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-2,357,861,697,236		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DecreaseInRepurchaseAgreements	            환매조건부채권매도의 감소	2,365,000,000,000		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DividendsPaidToHybridBond	            신종자본증권의 배당	2,346,000,003		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	10,228,137,233		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromIssueOfSubordinatedLiabilities	            후순위부채의 발행	79,712,440,000		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_RepaymentsOfSubordinatedLiabilities	            후순위부채의 상환	60,000,000,000		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	504,090,798,129		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	899,411,988,403		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정금융자산의 처분	10,000,000,000		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의 처분	798,972,245,666		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정금융자산의 취득	0		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의 취득	976,161,179,660		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	173,552,604,521		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피활동으로 인한 현금유출	119,756,359,646		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashReceiptsFromFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피활동으로 인한 현금유입	83,242,363,289		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	848,676,042		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfInterestsInAssociates	            관계기업투자자산의 취득	1,127,500,000		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	16,089,479,360		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	1,376,850,511,384		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	1,204,120,136,817		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	2,054,202,071,055		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInDuefromBanks	                  예치금의 감소(증가)	0		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities	                  당기손익-공정가치측정금융자산의 감소(증가)	614,107,820,584		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInLoans	                  상각후원가측정대출채권의 감소(증가)	352,573,996,144		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInMiscellaneousReceivables	                  상각후원가측정기타금융자산의 감소(증가)	-7,012,372,712		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForIncreasedecreaseInOtherFinancialLiabilities	                  기타금융부채의 증가(감소)	2,022,541,493		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseDecreaseInDirectInsuranceContractsLiabilityAsset	                  보험계약부채의 증가(감소)	-732,680,600,812		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseDecreaseInReInsuranceContractsLiabilityAsset	                  재보험계약자산의 감소(증가)	-194,118,024,756		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00113562_udf_CF_2023118112858187OfAdjustmentsForAssetsLiabilitiesOfOperatingActivities	                  투자계약부채의 증가(감소)	168,710,415,510		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForDecreaseIncreaseInOtherAssets	                  기타자산의 감소(증가)	-654,121,657		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForIncreaseDecreaseInEmployeeBenefitLiabilities	                  확정급여제도의 증가(감소)	-178,435,420		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForIncreaseDecreaseInOtherLiabilities	                  기타부채의 증가(감소)	-2,166,398,455		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               분기순이익조정을 위한 가감 합계	-1,112,960,414,870		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForBadDebtExpenses	                  신용손실충당금 전입액	17,097,642,227		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForGainLossOnDisposalsOfIntangibleAssets	                  무형자산처분손익	0		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForGainLossOnForeignExchangeTranslations	                  외화환산손익	113,646,613,257		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForGainsLossesOnTransactionOfDerivativeFinancialInstruments	                  파생상품거래손익	-40,894,607,021		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForOtherOperatingIncomeExpense	                  기타영업손익	-82,293,793		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForProvisionForSeveranceIndemnities	                  퇴직급여 조정	4,012,345,314		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DirectInsuranceServiceResult	                  보험계약손익	1,482,904,001,574		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_GainsLossesOnChangeInFairValueOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	                  당기손익-공정가치측정금융자산 평가손익	57,532,855,844		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_GainsLossesOnDisposalsOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	                  기타포괄손익-공정가치측정금융자산 처분손익	-16,288,740,852		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_GainsLossesOnDisposalsOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	                  당기손익-공정가치측정금융자산 처분손익	37,271,174,700		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForDepreciationAndAmortisationExpense	                  감가상각비와 상각비의 조정	29,209,874,550		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForDividendIncome	                  배당수익에 대한 조정	2,868,023,706		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForGainLossOnDisposalsPropertyPlantAndEquipment	                  유형자산처분손익	0		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForGainsLossesOnChangeInFairValueOfDerivatives	                  파생상품평가손익	-89,781,191,525		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForIncomeTaxExpense	                  법인세비용 조정	79,716,997,812		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForInterestExpense	                  이자비용에 대한 조정	259,024,516,601		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForInterestIncome	                  이자수익에 대한 조정	257,291,073,732		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForProvisions	                  충당부채의 조정	-348,396,880		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForSharebasedPayments	                  주식기준보상	101,473,523		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForUndistributedProfitsOfInvestmentsAccountedForUsingEquityMethod	                  관계기업투자자산 평가손익	-512,521,977		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncomeExpensesFromReinsuranceContractsHeldOtherThanFinanceIncomeExpenses	                  재보험계약손익	-177,057,648,816		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InsuranceFinanceIncomeExpenses	                  보험금융손익	-125,121,870,812		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProfitLoss	               분기순이익(손실)	262,878,480,632		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	2,868,023,706		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세환급(납부)	5,363,626,697		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자비용 지급	50,283,530,145		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수익 수취	225,509,507,703		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      현금및현금성자산에 대한 환율변동효과	2,613,028,782		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-474,307,358,941		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      환율변동효과 반영전 현금및현금성자산의 순증가(감소)	-476,920,387,723		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DecreaseInRepurchaseAgreements	            환매조건부채권매도의 감소	500,000,000,000		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	92,237,000		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	2,096,719,038,514		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	698,477,815,443		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	1,444,515,231,374		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	283,719,574,413		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            선물계약, 선도계약, 옵션계약, 스왑계약에 따른 현금지급	67,062,667,225		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	916,711,053,837		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	507,699,828,147	916,711,053,837	
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-503,713,534,438		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00112332_PhurchaseOfTreasuryStockOfCashFlowsFromUsedInFinancingActivities	            자기주식의 취득			
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금지급			
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	3,805,771,438		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSaleOrIssueOfTreasuryShares	            자기주식의 처분 및 발행 현금흐름			
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	992,099,702,105		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00112332_udf_CF_2023117173326297OfCashFlowsFromUsedInInvestingActivities	            매도가능금융자산의 처분			
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00112332_udf_CF_2023117173348864OfCashFlowsFromUsedInInvestingActivities	            매도가능금융자산의 취득			
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00112332_udf_CF_2023117173431897OfCashFlowsFromUsedInInvestingActivities	            만기보유금융자산의 처분			
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00112332_udf_CF_2023117173444122OfCashFlowsFromUsedInInvestingActivities	            만기보유금융자산의 취득			
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	9,170,000		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분			
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	5,977,827,238		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfInterestsInAssociates	            관계기업투자자산의 취득			
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	1,831,021,602		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	-897,397,393,357		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	-1,449,793,875,279		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00112332_udf_CF_2023117112458315OfCashFlowsFromUsedInOperations	               손익조정사항	-172,924,064,184		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00112332_udf_CF_2023117112616690OfCashFlowsFromUsedInOperations	               자산 부채의 증감	-1,436,101,150,555		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	159,231,339,460		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	43,257,329,322		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세납부(환급)	-7,481,041,616		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	15,769,298,317		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	517,427,409,301		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-409,011,225,690		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      환율변동효과 반영전 현금및현금성자산의 순증가(감소)	-409,011,225,690		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	7,154,539,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	1,998,782,000,000	7,154,539,000,000	
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-373,250,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증감	12,191,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금의 지급	538,724,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 감소	86,717,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromBorrowingsClassifiedAsFinancingActivities	            차입금의 차입	240,000,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-5,444,667,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	1,295,448,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정금융자산의처분 - 투자활동	0		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	9,942,937,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정금융자산의취득 - 투자활동	0		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의 취득	11,557,931,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	1,536,864,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00126256_ProceedFromFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivitiesIfrs39OfCashFlowsFromUsedInInvestingActivities	            만기보유금융자산의 상환	0		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00126256_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncomeIfrs39OfCashFlowsFromUsedInInvestingActivities	            매도가능금융자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00126256_PurchaseOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivitiesIfrs39OfCashFlowsFromUsedInInvestingActivities	            만기보유금융자산의 취득	0		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00126256_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncomeIfrs39OfCashFlowsFromUsedInInvestingActivities	            매도가능금융자산의 취득	0		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피목적파생상품의 정산	389,727,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsReceivedFromAssociatesClassifiedAsInvestingActivities	            관계기업으로부터의 배당금 수취	0		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromDisposalOfNoncurrentAssetsOrDisposalGroupsClassifiedAsHeldForSaleAndDiscontinuedOperations	            매각예정으로 분류된 비유동자산 또는 처분자산집단 및 중단영업의 처분	0		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	484,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfInterestsInAssociates	            관계기업투자자산의 처분	200,208,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfInvestmentProperty	            투자부동산의 처분	0		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	100,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	29,040,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfInterestsInAssociates	            관계기업투자자산의 취득	3,250,363,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfInvestmentProperty	            투자부동산의 취득	110,535,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	9,384,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	664,168,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	-3,917,809,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	-3,964,025,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               손익조정사항	-1,079,847,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	1,126,063,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금 수입	1,208,645,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세환급액(부담액)	1,218,637,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자의 지급	38,505,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자의 수취	4,630,474,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      외화표시 현금및현금성자산에 대한 환율변동효과	-2,008,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      현금및현금성자산의 순증가(감소)	-5,153,749,000,000		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초의 현금및현금성자산	722,594,603,434		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashAndCashEquivalents	      분기말의 현금및현금성자산	512,812,667,879		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동으로 인한 현금흐름	-642,844,989,861		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금 지급	586,644,726,900		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채 상환	56,200,262,961		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동으로 인한 현금흐름	1,290,217,655,301		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	1,951,176,791,731		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정금융자산의처분	2,110,000,000		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	5,323,351,093,427		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정금융자산의 취득	9,375,841,838		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의 취득	4,304,524,960,776		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	1,566,181,605,844		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00139214_ProceedsfromsalesofavailableforsalefinancialassetsOfCashFlowsFromUsedInInvestingActivities	            매도가능금융자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00139214_PurchaseofavailableforsalefinancialassetsOfCashFlowsFromUsedInInvestingActivities	            매도가능금융자산의 취득	0		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00139214_PurchaseoffinancialassetsheldtomaturityOfCashFlowsFromUsedInInvestingActivities	            만기보유금융자산의 취득	0		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피활동으로 인한 현금유출	2,794,177,598,573		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashReceiptsFromFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피활동으로 인한 현금유입	2,749,721,322,244		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_OtherCashPaymentsToAcquireEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities	            종속기업투자주식의 취득	30,000,000,000		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	18,166,680		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfInterestsInAssociates	            관계기업투자주식의 처분	2,896,048,885		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	101,622,083		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	7,828,635,719		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfInvestmentProperty	            투자부동산의 취득	3,647,227		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	27,065,099,772		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동으로 인한 현금흐름	-921,238,861,539		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	-2,524,442,222,235		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               자산부채증감	5,981,553,672,398		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               손익조정항목	-10,093,727,945,134		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProfitLoss	               연결분기순이익	1,587,732,050,501		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금 수입	374,505,825,933		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세 납부액	376,856,886,495		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자의 지급	6,181,098,910		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자의 수취	1,611,735,520,168		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      외화표시 현금및현금성자산에 대한 환율변동효과	64,084,260,544		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의 증가(감소)	-209,781,935,555		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	206,620,150		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSaleOrIssueOfTreasuryShares	            자기주식의 처분	3,230,358		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정금융자산의처분	272,419,148,593		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	298,225,092,401		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정금융자산의취득	297,289,039,610		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	435,309,659,000		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashReceiptsFromFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피목적파생상품 정산에 따른 현금수취	15,308,000,877		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfInvestmentProperty	            투자부동산의 취득	333,585,000		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	357,997,467,868		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	282,114,420,282	357,997,467,868	
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	168,548,246,116		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	dart_CashInflowFromIssuanceOfHybridBond	            신종자본증권의 발행	249,458,337,264		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	194,816,060		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	dart_InterestPaidToHybridBond	            신종자본증권 이자지급	26,217,499,995		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금지급	52,770,863,770		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	1,936,761,831		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-157,422,282,268		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            보증금의 감소	61,191,878		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            보증금의 증가	13,080,450		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	entity00113191_AcquisitionOfCashFlowsFromUsedInInvestingActivities	            만기보유금융자산의 취득			
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	entity00113191_AcquisitionOfOfCashFlowsFromUsedInInvestingActivities	            매도가능금융자산의 취득			
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	entity00113191_DisposalOfAvailableForSaleFinancialAssetsOfCashFlowsFromUsedInInvestingActivities	            매도가능금융자산의 처분			
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	entity00113191_RepaymentOfHeldToMaturityFinancialAssetsOfCashFlowsFromUsedInInvestingActivities	            만기보유금융자산의 상환			
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피목적파생상품 정산에 따른 현금지급			
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	82,240,000		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	13,003,683		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	8,076,955,100		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	2,508,640,540		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	-94,751,000,703		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	-211,324,931,766		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	-211,672,698,803		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               당기순이익조정을 위한 가감 합계	-292,595,905,556		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	292,943,672,593		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	18,106,368,907		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세납부(환급)	55,156,852,570		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	163,654,764		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	153,788,069,490		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      현금및현금성자산에 대한 환율변동효과	7,741,989,269		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-75,883,047,586		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      환율변동효과 반영전 현금및현금성자산의 순증가(감소)	-83,625,036,855		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	2,268,753,393,536		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	1,099,688,437,932	2,268,753,393,536	
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-1,221,040,600,399		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_CashOutflowForRepaymentOfHybridBond	            신종자본증권의 상환	1,327,600,000,000		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DecreaseInRepurchaseAgreements	            환매조건부채권매도의 감소	1,100,000,000,000		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DividendsPaidToHybridBond	            신종자본증권의 배당	49,648,600,000		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	-2,823,058,060		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseInRepurchaseAgreements	            환매조건부채권매도의 증가	700,000,000,000		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	9,017,222,339		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromBorrowingsClassifiedAsFinancingActivities	            차입부채의 증가	568,048,280,000		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_RepaymentsOfBorrowingsClassifiedAsFinancingActivities	            차입부채의 감소	0		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	717,216,502,169		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            임차보증금의 감소	2,621,206,652		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            보증금의 증가	0		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	24,577,815,655,631		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정금융자산의처분	334,826,360,254		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	996,721,249,877		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	8,835,326,491,738		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	16,176,368,399,174		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00113058_CashOutflowForRepaymentOfHeldToMaturityFinancialAssetsOfCashFlowsFromUsedInInvestingActivities	            만기보유금융자산의 상환	0		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00113058_ProceedsFromSalesOfAvailableForSaleFinancialInstrumentsOfCashFlowsFromUsedInInvestingActivities	            매도가능금융자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00113058_PurchaseOfAvailableForSaleFinancialAssetsOfCashFlowsFromUsedInInvestingActivities	            매도가능금융자산의 취득	0		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00113058_PurchaseOfHeldToMaturityFinancialAssetsOfCashFlowsFromUsedInInvestingActivities	            만기보유금융자산의 취득	0		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00113058_SettlementOfDerivativeAssetsForHedgeOfCashFlowsFromUsedInInvestingActivities	            위험회피목적 파생상품의 정산	-520,160,620,104		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsReceivedFromAssociatesClassifiedAsInvestingActivities	            관계기업으로부터의 배당금 수취	175,463,953,982		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfInterestsInAssociates	            관계기업투자자산의 처분	840,442,742,500		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfInvestmentProperty	            투자부동산의 처분	0		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	148,223,277		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	39,269,195,967		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfInterestsInAssociates	            관계기업투자자산의 취득	609,504,299,557		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	30,193,883,464		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	-664,800,097,282		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	-2,944,441,672,139		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	-3,243,299,961,347		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               당기순이익조정을 위한 가감 합계	-279,034,300,201		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProfitLoss	               분기순이익(손실)	577,892,589,409		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	307,899,530,594		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세납부(환급)	-33,226,702,491		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	78,563,607,542		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	2,017,078,949,314		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      외화표시 현금및현금성자산 환율변동효과	-440,760,092		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소) ((I + II + III+ VI)	-1,169,064,955,604		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	202,460,650,330		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	365,210,383,242	202,460,650,330	
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-367,015,838,938		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_CashInflowFromIssuanceOfHybridBond	            신종자본증권의 발행	0		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_CashOutflowForRepaymentOfHybridBond	            신종자본증권의 상환	190,000,000,000		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	180,720,700		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DividendsPaidToHybridBond	            신종자본증권 분배금	18,761,250,000		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	441,705,041		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromPaidinCapitalIncrease	            유상증자	0		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PaymentsForShareIssueCosts	            주식발행비용	0		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 상환	30,515,573,279		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromIssueOfSubordinatedLiabilities	            사채의 발행	0		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_RepaymentsOfSubordinatedLiabilities	            사채의 상환	128,000,000,000		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-477,010,937,635		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            보증금의 감소	7,378,193,092		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            보증금의 증가	4,992,145,080		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	257,051,848,396		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	555,386,541,905		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	888,555,130,109		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	326,951,512,165		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities	            투자활동 관련 선급금의 유출	3,270,291,310		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsUsedInObtainingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities	            종속기업투자자산의 취득	1,176,000,000		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            투자활동 관련 파생상품의 정산	39,393,061,298		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfInterestsInAssociates	            관계기업투자자산의 처분	2,850,000,000		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	52,319,100		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	1,704,888,148		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfInterestsInAssociates	            관계기업투자자산의 취득	25,006,391,736		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	8,680,420,282		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	1,005,885,020,480		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	782,363,293,103		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	859,524,417,577		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               조정	-330,890,024,817		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	253,728,900,343		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	139,922,797,374		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세납부(환급)	155,851,945,088		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	25,557,333,333		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	265,008,208,424		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      현금및현금성자산에 대한 환율변동효과	891,489,005		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	162,749,732,912		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      환율변동효과 반영전 현금및현금성자산의 순증가(감소)	161,858,243,907		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	1,032,991,473,308		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	870,671,577,578	1,032,991,473,308	
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-696,098,253,587		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_CashOutflowForRepaymentOfHybridBond	            신종자본증권의 상환	500,000,000,000		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	8,047,559,396		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DividendsPaidToHybridBond	            신종자본증권의 배당	11,802,000,000		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	6,686,173,797		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금지급	154,084,492,500		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	28,850,375,488		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_RepaymentsOfSubordinatedLiabilities	            후순위부채의 상환	0		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-1,192,397,804,845		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            임차보증금의 감소	4,844,600,219		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            임차보증금의 증가	3,461,272,850		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	628,189,509,016		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	514,639,848,890		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            예치금의 순증가	266,771,915		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	1,030,831,543,436		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	931,869,674,787		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities	            선급금의 증가	14,277,597,420		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            파생상품의 순증가	318,446,522,500		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_OtherCashPaymentsToAcquireEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities	            매도가능금융자산의 취득	0		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_OtherCashReceiptsFromSalesOfEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities	            매도가능금융자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromOtherLongtermAssetsClassifiedAsInvestingActivities	            만기보유금융자산의 상환	0		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	590,000,000		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	256,346,535		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	24,375,564,013		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfOtherLongtermAssetsClassifiedAsInvestingActivities	            만기보유금융자산의 취득	0		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	17,389,162,584		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	1,728,534,859,906		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	1,030,660,999,493		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	2,132,409,136		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세납부(환급)	16,093,279,535		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	25,402,569,159		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	737,237,299,971		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      현금및현금성자산에 대한 환율변동효과	-2,358,697,204		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-162,319,895,730		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      환율변동효과 반영전 현금및현금성자산의 순증가(감소)	-159,961,198,526		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초의 현금및현금성자산	64,546,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashAndCashEquivalents	      분기말의 현금및현금성자산	109,859,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-12,839,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_CashInflowFromIssuanceOfHybridBond	            신종자본증권의 발행	0		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	236,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DividendsPaidToHybridBond	            신종자본증권의 배당	8,366,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	406,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	4,643,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_RepaymentsOfBondsNotesAndDebentures	            사채의 상환	0		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-250,369,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            임차보증금의 감소	1,611,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            임차보증금의 증가	1,740,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	218,592,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	655,150,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	721,597,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	334,951,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00103176_ProceedsFromDisposalOfAvailableForSaleFinancialAssetsOfCashFlowsFromUsedInInvestingActivities	            매도가능금융자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00103176_ProceedsFromDisposalOfHeldToMaturityFinancialAssetsOfCashFlowsFromUsedInInvestingActivities	            만기보유금융자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00103176_PurchaseOfAvailableForSaleFinancialAssetsOfCashFlowsFromUsedInInvestingActivities	            매도가능금융자산의 취득	0		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00103176_PurchaseOfHeldToMaturityFinancialAssetsOfCashFlowsFromUsedInInvestingActivities	            만기보유금융자산의 취득	0		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피활동으로 인한 현금유출	61,729,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashReceiptsFromFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피활동으로 인한 현금유입	0		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	50,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	4,782,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	973,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	308,507,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	            자산부채의 증감	137,141,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInDuefromBanks	               예치금의 증가	-149,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities	               당기손익-공정가치측정금융자산의 증가	-200,538,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInLoans	               대출채권의 감소(증가)	35,169,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_IncreaseDecreaseInReInsuranceContractsLiabilityAsset	               재보험계약자산부채의 증가(감소)	-89,416,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00103176_AdjustmentsForDecreaseIncreaseInFinancialAssetsAtFairValueThroughProfitOrLossInAccordanceWithIas39OfAdjustmentsForAssetsLiabilitiesOfOperatingActivities	               당기손익인식금융자산의 감소	0		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForDecreaseIncreaseInOtherAssets	               기타자산의 증가	-7,871,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForIncreaseDecreaseInOtherLiabilities	               기타부채의 감소	-6,806,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncreaseDecreaseInInsuranceContractsLiabilityAsset	               보험계약자산부채의 증가	-227,920,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	            손익조정사항	-283,691,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForGainLossOnForeignExchangeTranslations	               외화환산손익	76,726,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForGainsLossesOnTransactionOfDerivativeFinancialInstruments	               파생상품거래손익	-41,896,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForNonOperatingIncomeExpense	               영업외손익	-39,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForOtherIncomeExpense	               기타손익	78,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_AdjustmentsForProvisionForSeveranceIndemnities	               퇴직급여	252,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_DirectInsuranceServiceResult	               보험영업손익	420,390,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_GainsLossesOnChangeInFairValueOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	               당기손익-공정가치측정금융상품평가손익	-70,271,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_GainsLossesOnDisposalsOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	               기타포괄손익-공정가치측정금융자산처분손익	-3,155,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_GainsLossesOnDisposalsOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	               당기손익-공정가치측정금융상품처분손익	2,933,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ImpairmentLossOfFinancialAssetsAtAmortisedCost	               상각후원가측정금융자산손상차손	17,913,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ImpairmentLossOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	               기타포괄손익-공정가치측정금융자산손상차손	172,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	dart_ReversalOfImpairmentLossOfFinancialAssetsAtAmortisedCost	               상각후원가측정금융자산손상환입	5,235,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00103176_GainsLossesOnDisposalsOfAvailableForSaleFinancialAssetsOfAdjustmentsForReconcileProfitLoss	               매도가능금융자산처분손익	0		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00103176_GainsLossesOnValuationOfFinancialAssetsAtFairValueThroughProfitOrLossInAccordanceWithIas39OfAdjustmentsForReconcileProfitLoss	               당기손익인식금융자산평가손익	0		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	entity00103176_ImpairmentLossesOnAvailableForSaleFinancialAssetsOfAdjustmentsForReconcileProfitLoss	               매도가능금융자산손상차손	0		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForDepreciationAndAmortisationExpense	               감가상각비	24,089,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForDividendIncome	               배당금수익	71,972,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForGainsLossesOnChangeInFairValueOfDerivatives	               파생상품평가손익	-57,482,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForIncomeTaxExpense	               법인세비용	52,286,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForInterestExpense	               이자비용	14,398,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_AdjustmentsForInterestIncome	               이자수익	261,988,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncomeExpensesFromReinsuranceContractsHeldOtherThanFinanceIncomeExpenses	               재보험영업손익	-13,729,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InsuranceFinanceIncomeExpenses	               보험금융손익	-259,949,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금의 수취	73,350,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세의 부담액	36,968,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자의 지급	13,772,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자의 수취	250,635,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_ProfitLoss	            분기순이익	181,812,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      외화표시 현금및현금성자산에 대한 환율변동효과	14,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2023-09-30	3분기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의 증가	45,313,000,000		

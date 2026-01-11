@@ -1,0 +1,13 @@
+# 1. 모든 CSV 파일 무시 (업로드 차단)
+*.csv
+*.json
+*.parquet
+
+# 2. 특정 경로의 CSV 파일은 예외적으로 허용 (업로드 됨)
+# 주의: Git 설정 파일에서는 역슬래시(\) 대신 슬래시(/)를 사용해야 합니다.
+# 해당 폴더 CSV 허용
+!MODELENGINE/
+!MODELENGINE/RAW/
+!MODELENGINE/RAW/raw_sle/
+!MODELENGINE/RAW/raw_sle/Test_sample/
+!MODELENGINE/RAW/raw_sle/Test_sample/**

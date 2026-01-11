@@ -1,0 +1,82 @@
+재무제표종류	종목코드	회사명	시장구분	업종	업종명	결산월	결산기준일	보고서종류	통화	항목코드	항목명	당기 반기말	전기말	전전기말	
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	5,472,532,950		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      기말현금및현금성자산	4,539,729,884		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-1,376,611,991		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00599151_udf_CF_2023102410185981OfCashFlowsFromUsedInFinancingActivities	            단기차입금의 감소	0		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00599151_udf_CF_20231024101926759OfCashFlowsFromUsedInFinancingActivities	            리스부채의 지급	-311,931,991		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00599151_udf_CF_20231024101944394OfCashFlowsFromUsedInFinancingActivities	            배당금의 지급	-1,064,680,000		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProceedsFromCurrentBorrowings	            단기차입금의 증가	0		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	1,970,335,470		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            보증금의 감소	0		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	dart_ProceedsFromSaleOfInvestmentFinancialInstruments	            단기금융상품의 감소	3,000,000,000		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00599151_udf_CF_20231024101025588OfCashFlowsFromUsedInInvestingActivities	            유형자산의 취득	-16,714,530		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00599151_udf_CF_20231024101032621OfCashFlowsFromUsedInInvestingActivities	            무형자산의 취득	-13,200,000		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00599151_udf_CF_20231024101043978OfCashFlowsFromUsedInInvestingActivities	            장기대여금의 증가	0		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00599151_udf_CF_20231024101052377OfCashFlowsFromUsedInInvestingActivities	            보증금의 증가	0		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00599151_udf_CF_2023102410108462OfCashFlowsFromUsedInInvestingActivities	            단기금융상품의 증가	-1,000,000,000		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	0		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	250,000		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	-1,526,628,277		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00599151_IncomeTaxRefundPaidOfCashFlowsFromUsedInOperatingActivities	            법인세 환급(납부)	246,346,635		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00599151_udf_CF_2023102410726779OfCashFlowsFromUsedInOperatingActivities	            이자지급	-92,645,256		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	-1,733,377,475		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	-3,123,187,319		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               당기순이익조정을 위한 가감 합계	37,905,446		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	1,351,904,398		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	6,510,500		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	46,537,319		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	         현금및현금성자산에 대한 환율변동효과	101,732		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-932,803,066		
+ 현금흐름표, 기타 - 별도	[289080]	SV인베스트먼트	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      환율변동효과 반영전 현금및현금성자산의 순증가(감소)	-932,904,798		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	13,081,722,393		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	4,937,634,864	13,081,722,393	
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-89,069,003		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	dart_ProceedsFromIssueOfConvertibleInstruments	            전환가능상품의 발행으로 인한 현금 유입	0		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 상환	89,069,003		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-8,393,519,911		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            임차보증금의 감소	0		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00136101_udf_CF_20231113184711119OfCashFlowsFromUsedInInvestingActivities	            종속기업투자주식의 취득	6,007,905,411		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00136101_udf_CF_20231113184713339OfCashFlowsFromUsedInInvestingActivities	            공동기업투자주식의 취득	0		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00136101_udf_CF_20231113184715659OfCashFlowsFromUsedInInvestingActivities	            관계기업투자주식의 취득	2,300,000,000		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00136101_udf_CF_20231113184753676OfCashFlowsFromUsedInInvestingActivities	            유형자산의 취득	0		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00136101_udf_CF_20231113184756108OfCashFlowsFromUsedInInvestingActivities	            기타보증금의 증가	1,362,030,780		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00136101_udf_CF_20231113184829291OfCashFlowsFromUsedInInvestingActivities	            현금공탁금의 증가	0		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00136101_udf_CF_20231113184831527OfCashFlowsFromUsedInInvestingActivities	            임차보증금의 증가	0		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00136101_udf_CF_2023111319528195OfCashFlowsFromUsedInInvestingActivities	            기타보증금의 감소	1,276,416,280		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfInterestsInAssociates	            관계기업 투자지분의 처분	0		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동현금흐름	338,501,385		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	-154,495,540		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	50,263,692		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities	                  당기손익-공정가치측정금융자산의 감소(증가) - 영업활동	-313,587,156		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInLoans	                  대출채권의 감소(증가)	339,045,660		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForDecreaseincreaseInOtherReceivables	                  미수금의 감소(증가)	14,472,610		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForIncreasedecreaseInAccruedExpenses	                  미지급비용의 증가(감소)	33,401,055		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForIncreasedecreaseInOtherPayables	                  미지급금의 증가(감소)	57,194,261		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	dart_CashOutflowForSeverancePay	                  퇴직금의지급	0		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	dart_DecreaseIncreaseInLeasedAssets	                  리스자산의 감소(증가)	0		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00136101_AdjustmentsForDecreaseInAdvancesCustomersOfAdjustmentsForAssetsLiabilitiesOfOperatingActivities	                  선수금의 감소	-84,318,355		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00136101_AdjustmentsForProvisionForSeveranceIndemnitiesOfAdjustmentsForAssetsLiabilitiesOfOperatingActivities	                  예수금의 증가	2,000,000		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00136101_udf_CF_2023111318361730OfAdjustmentsForAssetsLiabilitiesOfOperatingActivities	                  사외적립자산의 증가	0		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForDecreaseIncreaseInPrepaidExpenses	                  선급비용의 감소 (증가)	2,055,617		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               당기순이익조정을 위한 가감 합계	355,912,440		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForLossesOfAssociatesAndJointVenturesAccountedForUsingEquityMethod	                  지분법손실 조정	569,320,300		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForProfitsOfAssociatesAndJointVenturesAccountedForUsingEquityMethod	                  지분법이익	184,769,869		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00136101_AdjustmentsForExpenseOfProvisionForDecommissioningRestorationAndRehabilitationCostsOfAdjustmentsForReconcileProfitLoss	                  복구충당부채전입액 조정	606,498		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00136101_udf_CF_20231113182022912OfAdjustmentsForReconcileProfitLoss	                  당기손익-공정가치금융자산관련 손익	-109,011,872		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00136101_udf_CF_20231113182131682OfAdjustmentsForReconcileProfitLoss	                  금융상품자산손상관련 손익	-6,927,649		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00136101_udf_CF_20231113182459416OfAdjustmentsForReconcileProfitLoss	                  퇴직급여 조정	36,861,902		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00136101_udf_CF_2023111318535724OfAdjustmentsForReconcileProfitLoss	                  잡손실	0		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	entity00136101_udf_CF_20231113185651258OfAdjustmentsForReconcileProfitLoss	                  관계기업투자주식처분손실	0		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForAmortisationExpense	                  무형자산상각비에 대한 조정	57,184,352		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForDepreciationExpense	                  감가상각비에 대한 조정	108,467,128		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForDividendIncome	                  배당금수익에 대한 조정	83,333,985		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForGainLossOnDisposalsPropertyPlantAndEquipment	                  유형자산처분손실	0		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncomeTaxExpense	                  법인세비용 조정	0		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForInterestExpense	                  이자비용에 대한 조정	288,251,152		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForInterestIncome	                  이자수익에 대한 조정	320,735,517		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	-560,671,672		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	236,965,564		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세의 환급	-1,111,652		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	289,602,385		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	544,522,094		
+ 현금흐름표, 기타 - 별도	[021880]	메이슨캐피탈	코스닥시장상장법인	649	기타 금융업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-8,144,087,529		

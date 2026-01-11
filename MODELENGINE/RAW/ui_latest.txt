@@ -1,0 +1,8 @@
+time=2025-12-12T19:26:39.406223
+cmd=C:\Users\slk\AppData\Local\Programs\Python\Python313\python.exe -u F:\autostockG\MODELENGINE\RAW\raw_sle\run_raw_sle.py --codes F:/autostockG/MODELENGINE/RAW/all_codes.txt --start 20160101 --end 20251205 --out F:/autostockG/MODELENGINE/RAW/raw_sle/date/raw_sle_11date --workers 5 --mode full --announce-mode none --list-cache F:\autostockG\MODELENGINE\RAW\raw_sle\out\list\by_corp
+log=F:\autostockG\MODELENGINE\RAW\raw_sle\ui_run.log
+result=F:\autostockG\MODELENGINE\RAW\raw_sle\date\raw_sle_11date\csv\000020.csv
+out_dir=F:/autostockG/MODELENGINE/RAW/raw_sle/date/raw_sle_11date
+dart_mode=full
+announce_mode=none
+list_cache=F:\autostockG\MODELENGINE\RAW\raw_sle\out\list\by_corp

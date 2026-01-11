@@ -1,0 +1,1001 @@
+재무제표종류	종목코드	회사명	시장구분	업종	업종명	결산월	결산기준일	보고서종류	통화	항목코드	항목명	당기 반기말	전기말	전전기말	
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	207,706,043,077		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      기말현금및현금성자산	119,495,093,074		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동으로부터의 현금흐름	-33,548,607,634		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashOutflowForRepaymentOfHybridBond	            신종자본증권의 상환	0		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	49,500,000		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInRepurchaseAgreements	            환매조건부채권매도의 증가	0		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금의 지급	880,000,000		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 상환	2,718,107,634		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_RepaymentsOfSubordinatedLiabilities	            사채의 상환	30,000,000,000		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동으로부터의 현금흐름	-359,361,725,752		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	170,872,833,813		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	195,029,062,601		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	489,749,777,241		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	202,759,732,003		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromLosingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities	            종속기업주식의 처분	672,139,897		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsUsedInObtainingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities	            종속기업주식의 취득	1,698,146,238		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피목적파생상품의 정산	30,038,260,946		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromOtherLongtermAssetsClassifiedAsInvestingActivities	            기타장기성자산의 처분	1,186,920,040		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	11,207,765		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	1,273,500,000		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfInvestmentProperty	            투자부동산의 취득	8,894,600		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfOtherLongtermAssetsClassifiedAsInvestingActivities	            기타장기성자산의 취득	713,768,000		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	891,810,840		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동으로부터의 현금흐름	304,693,148,222		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	            자산ㆍ부채의 증감	327,012,142,679		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	            손익조정사항	-191,191,231,012		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수입	7,443,725,385		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세부담액	-6,919,927,944		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자의 지급	25,014,158,604		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자의 수취	111,550,184,337		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	            당기순이익(손실)	67,972,557,493		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      외화표시 현금및현금성자산에 대한 환율효과	6,235,161		
+ 현금흐름표, 보험 - 별도	[null]	DB생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      현금및현금성자산의 감소	-88,217,185,164		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	766,920,151,553		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      반기말현금및현금성자산	399,345,616,980		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-539,954,020,877		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	240,358,460		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInRepurchaseAgreements	            환매조건부채권매도의 감소	0		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	173,839,380		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금지급	318,230,385,700		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	19,657,116,097		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_RepaymentsOfSubordinatedLiabilities	            후순위부채의 상환	202,000,000,000		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-1,601,828,469,562		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            임차보증금의 감소	3,307,631,356		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            보증금의 증가	3,804,331,633		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	801,828,044,210		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	1,607,369,435,901		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	2,962,601,639,163		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	803,493,914,705		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities	            제3자에 대한 선급금 및 대여금	-1,676,953,996		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            선물계약, 선도계약, 옵션계약, 스왑계약에 따른 현금지급	218,526,071,975		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	1,052,870,900		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	609,364		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	14,666,826,303		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	13,971,231,510		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	1,772,400,688,628		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	1,225,253,552,480		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	6,362,616,468,117		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00159102_udf_CF_20248513545521OfCashFlowsFromUsedInOperations	               수익 및 비용의 조정	-6,261,462,946,687		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	               반기순이익	1,124,100,031,050		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	9,717,235,198		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세납부	61,660,361,797		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	14,590,733,352		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	613,680,996,099		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      현금및현금성자산에 대한 환율변동효과	1,807,267,238		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-367,574,534,573		
+ 현금흐름표, 보험 - 별도	[005830]	DB손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      환율변동효과 반영전 현금및현금성자산의 순증가(감소)	-369,381,801,811		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	1,084,592,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	486,465,000,000	1,084,592,000,000	
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동으로 인한 현금흐름	-267,852,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	33,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	68,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금의 지급	249,974,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 감소	17,913,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동으로 인한 현금흐름	-799,778,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            임차보증금의 감소	2,111,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            임차보증금의 증가	1,519,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익공정가치측정금융자산의 감소	650,386,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익공정가치측정금융자산의 감소	747,178,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익공정가치측정금융자산의 증가	1,435,620,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익공정가치측정금융자산의 증가	609,443,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00120216_DecreaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivitiesOfCashFlowsFromUsedInInvestingActivities	            당기손익공정가치측정금융부채의 감소	2,475,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00120216_ProceedsFromSalesOfInvestmentsInAssociatesAndInvestmentsInSubsidiariesOfCashFlowsFromUsedInInvestingActivities	            관계종속기업투자주식의 처분	7,897,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00120216_PurchaseOfInvestmentsInAssociatesAndInvestmentsInSubsidiariesOfCashFlowsFromUsedInInvestingActivities	            관계종속기업투자주식의 취득	40,145,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities	            선급금의 증가	27,380,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피활동으로 인한 현금유출	86,523,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashReceiptsFromFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피활동으로 인한 현금유입	2,090,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	1,000,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	5,309,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	2,026,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동으로 인한 현금흐름	466,977,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	            자산부채의 증감	4,386,405,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	            손익조정항목	-4,886,943,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금의 수취	17,600,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세의 납부	1,923,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자의 지급	13,450,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자의 수취	376,195,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	            반기순이익	589,093,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      현금및현금성자산에 대한 환율변동효과	2,526,000,000		
+ 현금흐름표, 보험 - 별도	[002550]	KB손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-598,127,000,000		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초 현금및현금성자산	84,495,719,305		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      기말 현금및현금성자산	234,463,830,141		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동으로 인한 현금흐름	-4,260,781,736		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 상환	4,260,781,736		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동으로 인한 현금흐름	-413,795,513,894		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            임차보증금의 감소	2,490,000,000		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            임차보증금의 증가	384,000,000		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익인식-공정가치금융자산의 처분	80,487,669,142		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익인식-공정가치금융자산의 처분	502,716,223,993		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익인식-공정가치금융자산의 취득	843,813,058,975		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익인식-공정가치금융자산의 취득	132,436,273,727		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피파생상품 순정산	18,271,560,281		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_OtherInflowsOutflowsOfCashClassifiedAsInvestingActivities	            현금의기타유입(유출)	0		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	624,999		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	2,687,081,212		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	1,898,057,833		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동으로 인한 현금흐름	568,024,406,466		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	            자산 부채의 변동	726,102,525,530		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	            손익조정사항	-438,149,606,973		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금의 수취	61,944,503,299		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세 지급액	4,980,713,339		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자의 지급	1,684,273,312		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자의 수취	104,254,536,833		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	            반기순이익	120,537,434,428		
+ 현금흐름표, 보험 - 별도	[null]	NH농협손해보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증감	149,968,110,836		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	2,969,731,496,956		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      기말현금및현금성자산	1,452,488,967,275		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-61,949,880,867		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashInflowFromIssuanceOfHybridBond	            신종자본증권의 발행	0		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	15,186,997,670		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DividendsPaidToHybridBond	            신종자본증권의 배당	43,427,375,000		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	13,107,921,418		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금지급	0		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 상환	16,443,429,615		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_RepaymentsOfBorrowingsClassifiedAsFinancingActivities	            차입금의 상환	0		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-3,657,873,645,438		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            보증금의 감소	20,801,593,300		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            임차보증금의 증가	18,751,629,400		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	5,098,613,335,514		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정금융자산의 상환	46,128,848,320		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	7,090,176,577,542		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfInvestmentsInSubsidiaries	            관계종속기업투자의 처분	3,687,008,826		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	10,759,120,386,038		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	4,884,296,523,829		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfInvestmentsInSubsidiaries	            관계종속기업투자의 취득	305,443,425,291		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00112882_DividendsReceivedFromAssociatesOfCashFlowsFromUsedInInvestingActivities	            관계종속기업투자의 배당금	6,198,750,000		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피목적파생상품 현금유출	4,925,739,745		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashReceiptsFromFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피목적파생상품 현금유입	59,696,964,650		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	1,300,000,000		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	6,080,566,310		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfInvestmentProperty	            투자부동산의 취득	1,456,945		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	5,856,996,032		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동에서 창출된 현금흐름	2,202,608,507,344		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	633,104,006,756		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               자산부채의 증감	293,572,173,495		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               손익조정사항	-267,979,937,561		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	               반기순이익(손실)	607,511,770,822		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	105,493,770,990		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세납부(환급)	-94,352,895,671		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	60,594,981,028		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	1,430,252,814,955		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      현금및현금성자산에 대한 환율변동효과	-27,510,720		
+ 현금흐름표, 보험 - 별도	[null]	교보생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-1,517,242,529,681		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	185,383,085,078		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      반기말현금및현금성자산	169,229,247,632		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	111,133,658,789		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashInflowFromIssuanceOfHybridBond	            신종자본증권의 발행	0		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	2,321,270,400		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	722,883,100		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_InterestPaidToHybridBond	            신종자본증권 배당	14,822,500,000		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	2,445,453,911		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromBorrowingsClassifiedAsFinancingActivities	            차입부채의 증가	300,000,000,000		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_RepaymentsOfBorrowingsClassifiedAsFinancingActivities	            차입부채의 감소	170,000,000,000		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-29,436,837,957		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            임차보증금의 감소	1,490,000,000		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsOnSaleOfInvestmentsInSubsidiaries	            종속기업투자주식처분이익	3,780,142,031		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            임차보증금의 증가	1,580,000,000		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PaymentsForRestoration	            복구공사로 인한 현금 유출액	31,300,000		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	494,705,090,357		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정금융자산의처분	31,400,000,000		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	1,354,656,434,761		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정금융자산의취득	130,000,000,000		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	1,349,050,601,925		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	260,402,754,708		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피활동으로 인한 정산	164,386,167,479		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfInvestmentProperty	            투자부동산의 처분	0		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	370,000		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	4,056,073,600		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfInvestmentProperty	            투자부동산의 취득	693,792,585		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	5,268,184,809		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	-97,850,658,278		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	-786,204,318,019		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	-453,441,198,147		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInDuefromBanks	                  예치금의 감소(증가)	-2,366,331,813		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities	                  당기손익-공정가치측정금융자산의 감소(증가)	11,574,546,323		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInLoans	                  대출채권의 감소(증가)	188,678,224,541		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInMiscellaneousReceivables	                  기타수취채권의 감소(증가)	-26,707,014,812		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForIncreaseDecreaseInInsuranceContractsIssuedThatAreLiabilities	                  보험계약부채의 증가(감소)	-578,519,141,255		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForIncreasedecreaseInOtherFinancialLiabilities	                  기타금융부채의 증가(감소)	-17,918,820,474		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForIncreasedecreaseInProvisions	                  충당부채의 증가(감소)	-16,497,736,655		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDecreaseIncreaseInDerivativeFinancialAssets	                  파생상품자산의 감소(증가)	0		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDecreaseIncreaseInOtherAssets	                  기타자산의 감소(증가)	-14,712,926,588		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncreaseDecreaseInEmployeeBenefitLiabilities	                  순확정급여부채 증가(감소)	6,513,710,965		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncreaseDecreaseInOtherLiabilities	                  기타부채의 증가(감소)	-3,485,708,379		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               반기순이익조정을 위한 가감 합계	-496,667,383,242		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	               반기순이익	163,904,263,370		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	2,746,995,445		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세납부	-75,404,166,265		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	33,946,680,374		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	644,149,178,405		
+ 현금흐름표, 보험 - 별도	[null]	농협생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-16,153,837,446		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금지급	62,378,105,200		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_RepaymentsOfSubordinatedLiabilities	            후순위부채의 상환	200,000,000,000		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfInterestsInAssociates	            관계기업투자자산의 처분	56,520,237,379		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfInvestmentProperty	            투자부동산의 처분	41,483,000		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	947,559,820,264		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	313,990,465,855	947,559,820,264	
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-277,394,246,405		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	201,024,000		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DividendsPaidToHybridBond	            신종자본증권의 배당	10,450,863,586		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	187,959,000		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	4,552,212,619		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSaleOrIssueOfTreasuryShares	            자기주식의 처분 및 발행 현금흐름			
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	34,132,632,921		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            임차보증금의 감소	5,021,753,916		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            임차보증금의 증가	6,467,796,500		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	484,304,014,548		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	2,705,455,673,942		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	2,727,607,986,619		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	374,452,872,160		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00117267_SettlementOfDerivativeFinancialAssetsDesignatedAsHedgesOfCashFlowsFromUsedInInvestingActivities	            위험회피목적파생상품의 정산	89,703,055,351		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities	            선급금의 증가			
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsUsedInObtainingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities	            종속기업과 기타 사업의 지배력 획득에 따른 현금흐름	10,000,000,000		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	1,573,000		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	4,078,420,118		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfInterestsInAssociates	            관계기업투자자산의 취득			
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfInvestmentProperty	            투자부동산의 취득	12,500,000		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	4,889,472,116		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	-390,338,482,329		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	-774,544,192,912		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	-824,262,570,007		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               당기순이익조정을 위한 가감 합계	-125,624,426,830		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	175,342,803,925		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	4,609,080,431		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세환급(납부)	-27,491,401,579		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	61,098,675,191		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	413,203,903,764		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      현금및현금성자산에 대한 환율변동효과	30,741,404		
+ 현금흐름표, 보험 - 별도	[082640]	동양생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-633,569,354,409		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	1,314,073,501,201		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	604,917,772,305	1,314,073,501,201	
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-339,613,799,698		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInRepurchaseAgreements	            환매조건부채권매도의 감소	550,000,000,000		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DividendsPaidToHybridBond	            신종자본증권의 배당	1,564,000,002		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	7,094,059,696		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromIssueOfSubordinatedLiabilities	            후순위사채의 발행	219,044,260,000		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_RepaymentsOfSubordinatedLiabilities	            후순위사채의 상환	0		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-554,538,417,257		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	418,010,976,430		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정금융자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의 처분	1,161,126,461,738		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의 취득	1,928,278,577,557		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	118,892,494,240		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피활동으로 인한 현금유출	106,515,648,490		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashReceiptsFromFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피활동으로 인한 현금유입	26,103,548,171		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	280,000,000		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	1,031,030,000		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfInterestsInAssociates	            관계기업투자자산의 취득	0		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	5,341,653,309		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	182,872,832,080		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	71,814,382,140		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	657,784,479,963		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities	                  당기손익-공정가치측정금융자산의 감소(증가)	-187,352,921,287		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInLoans	                  상각후원가측정대출채권의 감소(증가)	-8,108,221,792		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseincreaseInOtherFinancialAssets	                  상각후원가측정기타금융자산의 감소(증가)	-87,433,562,137		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForIncreasedecreaseInOtherFinancialLiabilities	                  기타금융부채의 증가(감소)	15,558,759,013		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseDecreaseInDirectInsuranceContractsLiabilityAsset	                  보험계약부채의 증가(감소)	-755,214,715,315		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseDecreaseInReInsuranceContractsLiabilityAsset	                  재보험계약자산의 감소(증가)	32,051,211,033		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDecreaseIncreaseInOtherAssets	                  기타자산의 감소(증가)	-4,629,716,645		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncreaseDecreaseInEmployeeBenefitLiabilities	                  확정급여제도의 증가(감소)	-103,152,180		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncreaseDecreaseInInsuranceReinsuranceAndInvestmentContractLiabilities	                  투자계약부채의 증가(감소)	203,963,317,188		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncreaseDecreaseInOtherLiabilities	                  기타부채의 증가(감소)	2,726,473,521		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               반기순이익조정을 위한 가감 합계	-652,224,626,105		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForBadDebtExpenses	                  신용손실충당금 전입액	14,617,548,638		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainLossOnDisposalsOfIntangibleAssets	                  무형자산처분손익	24,500,000		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainLossOnForeignExchangeTranslations	                  외화환산손익	159,263,565,428		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainsLossesOnTransactionOfDerivativeFinancialInstruments	                  파생상품거래손익	-66,234,893,900		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForOtherOperatingIncomeExpense	                  기타영업손익	-137,904,490		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForProvisionForSeveranceIndemnities	                  퇴직급여 조정	3,052,335,132		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DirectInsuranceServiceResult	                  보험계약손익	768,080,521,627		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsLossesOnChangeInFairValueOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	                  당기손익-공정가치측정금융자산 평가손익	39,841,527,092		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsLossesOnDisposalsOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	                  기타포괄손익-공정가치측정금융자산 처분손익	25,618,094,689		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsLossesOnDisposalsOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	                  당기손익-공정가치측정금융자산 처분손익	110,421,361		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDepreciationAndAmortisationExpense	                  감가상각비와 상각비의 조정	19,254,117,207		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDividendIncome	                  배당수익에 대한 조정	1,645,568,058		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForGainsLossesOnChangeInFairValueOfDerivatives	                  파생상품평가손익	-105,547,770,391		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncomeTaxExpense	                  법인세비용 조정	20,917,312,265		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForInterestExpense	                  이자비용에 대한 조정	176,187,927,850		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForInterestIncome	                  이자수익에 대한 조정	181,854,004,105		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForProvisions	                  충당부채의 조정	21,061,620		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForSharebasedPayments	                  주식기준보상	67,464,317		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForUndistributedProfitsOfInvestmentsAccountedForUsingEquityMethod	                  관계기업투자자산 평가손익	-647,899,911		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeExpensesFromReinsuranceContractsHeldOtherThanFinanceIncomeExpenses	                  재보험계약손익	-35,395,339,461		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InsuranceFinanceIncomeExpenses	                  보험금융손익	-82,132,001,073		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	               반기순이익(손실)	66,254,528,282		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	1,645,568,058		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세환급(납부)	18,700,460,319		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자비용 지급	24,063,387,117		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수익 수취	152,176,729,318		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      현금및현금성자산에 대한 환율변동효과	2,123,655,979		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-709,155,728,896		
+ 현금흐름표, 보험 - 별도	[000400]	롯데손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      환율변동효과 반영전 현금및현금성자산의 순증가(감소)	-711,279,384,875		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	969,719,738,666		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	816,265,858,123	969,719,738,666	
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-756,752,844,618		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashInflowFromIssuanceOfHybridBond	            신종자본증권의 발행	0		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	1,794,350,000		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DividendsPaidToHybridBond	            신종자본증권 분배금	4,819,111,233		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	100,000,000		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금지급	634,630,000,000		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	15,103,883,385		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromIssueOfSubordinatedLiabilities	            후순위부채의 발행	149,494,500,000		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSaleOrIssueOfTreasuryShares	            자기주식의 처분 및 발행 현금흐름	0		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_RepaymentsOfSubordinatedLiabilities	            후순위부채의 상환	250,000,000,000		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-2,199,621,040,313		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            임차보증금의 감소	2,864,475,407		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            임차보증금의 증가	1,460,165,970		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            예치금의 감소	188,045,144,542		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	2,739,578,790,900		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            예치금의 증가	0		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	5,024,526,151,316		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00117744_ProceedsfromsalesofderivativefinancialliabilitiesheldforhedgingOfCashFlowsFromUsedInInvestingActivities	            위험회피목적파생상품의 정산	-72,140,068,951		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsUsedInObtainingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities	            종속기업과 기타 사업의 지배력 획득에 따른 현금흐름	0		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfInterestsInAssociates	            관계기업투자자산의 처분	5,513,546,920		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	13,673,000		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	631,600,000		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfInterestsInAssociates	            관계기업투자자산의 취득	0		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	36,878,684,845		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	2,802,933,241,267		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	2,523,735,524,496		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	2,369,897,047,345		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               반기순이익조정을 위한 가감	-843,846,524,031		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	               반기순이익(손실)	997,685,001,182		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	11,888,546,021		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세환급(납부)	172,379,595,677		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	241,157,811,785		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	680,846,578,212		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      현금및현금성자산에 대한 환율변동효과	-13,236,879		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-153,453,880,543		
+ 현금흐름표, 보험 - 별도	[000060]	메리츠화재해상보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      환율변동효과 반영전 현금및현금성자산의 순증가(감소)	-153,440,643,664		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	134,325,000		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsLossesOnDisposalsOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	                  당기손익-공정가치측정금융상품처분손익	-15,727,017,337		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsOnDisposalsOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	                     당기손익-공정가치측정금융상품처분이익	4,037,835,936		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsOnDisposalsOfFairValueFinancialAsset	                        당기손익-공정가치측정금융자산처분이익	4,037,835,936		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_LossesOnDisposalsOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	                     당기손익-공정가치측정금융상품처분손실	19,764,853,273		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_LossesOnDisposalOfFairValueFinancialAsset	                        당기손익-공정가치측정금융자산처분손실	19,764,853,273		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForExpenseOfOtherProvisions	                        기타충당부채전입액	381,201,320		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	1,227,248,463,335		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	681,207,694,747	1,227,248,463,335	
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-252,962,690,228		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가			
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 상환	2,962,690,228		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_RepaymentsOfBorrowingsClassifiedAsFinancingActivities	            차입부채의 상환	250,000,000,000		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-23,559,122,113		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	265,203,365,919		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	1,117,735,259,667		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	1,210,872,466,783		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	162,505,991,766		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            선물계약, 선도계약, 옵션계약, 스왑계약에 따른 현금지급	25,355,557,070		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	6,077,034,800		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	1,821,022,280		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	-269,518,956,247		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	-612,640,277,160		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	-619,121,381,871		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities	                  당기손익-공정가치측정금융자산의 감소(증가) - 영업활동	834,617,326,333		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInLoans	                  대출채권의 감소(증가)	195,736,114,699		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInMiscellaneousReceivables	                  기타수취채권의 감소(증가)	192,113,958,019		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForIncreasedecreaseInProvisions	                  충당부채의 증가(감소)	-24,200,000		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDecreaseIncreaseInDerivativeFinancialAssets	                  파생상품자산의 감소(증가)	26,801,253,901		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDecreaseIncreaseInOtherAssets	                  기타자산의 감소(증가)	-4,240,025,032		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncreaseDecreaseInEmployeeBenefitLiabilities	                  순확정급여부채 증가(감소)	71,552,360		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForIncreasedecreaseInPostemploymentBenefitObligations	                     퇴직급여채무의 증가(감소)	71,552,360		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncreaseDecreaseInInsuranceReinsuranceAndInvestmentContractLiabilities	                  보험, 재보험 및 투자계약부채의 증가(감소)	-322,135,066,609		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncreaseDecreaseInOtherLiabilities	                  기타부채의 증가(감소)	-130,468,946,467		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInInsuranceContractsLiabilityAsset	                  보험계약부채의 증가(감소)	1,411,593,349,075		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               당기순이익조정을 위한 가감 합계	-52,169,012,863		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForBadDebtExpenses	                  대손상각비 조정	5,042,652,473		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainLossOnForeignExchangeTranslations	                  외화환산손익	130,303,429,232		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainOnForeignExchangeTranslations	                     외화환산이익	130,427,753,604		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForLossesOnForeignExchangeTranslations	                     외화환산손실 조정	124,324,372		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainsLossesOnTransactionOfDerivativeFinancialInstruments	                  파생상품거래손익	-13,268,127,711		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainsOnTransactionOfDerivativeFinancialInstrumentsFinancialIncome	                     파생상품거래이익	308,369,846		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForLossesOnTransactionOfDerivativeFinancialInstrumentsFinancialExpense	                     파생상품거래손실 조정	13,576,497,557		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForOtherIncomeExpense	                  기타손익	69,904,985,641		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForOtherRevenue	                     기타수익	69,904,985,641		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForOtherOperatingIncomeExpense	                  기타영업손익	-54,717,979		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForOtherOperatingExpense	                     기타영업비용 조정	54,717,979		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForProvisionForSeveranceIndemnities	                  퇴직급여 조정	906,781,943		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForReversalAllowanceDoubtfulAccounts	                  대손충당금환입	722,828,343		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsLossesOnChangeInFairValueOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	                  당기손익-공정가치측정금융상품평가손익	1,054,021,233,063		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsOnChangeInFairValueOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	                     당기손익-공정가치측정금융상품평가이익	1,208,993,558,369		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsOnValuationOfFairValueFinancialAsset	                        당기손익-공정가치측정금융자산평가이익	1,208,993,558,369		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_LossesOnChangeInFairValueOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	                     당기손익-공정가치측정금융상품평가손실	154,972,325,306		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_LossesOnValuationOfFairValueFinancialAsset	                        당기손익-공정가치측정금융자산평가손실	154,972,325,306		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsLossesOnDisposalsOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	                  기타포괄손익-공정가치측정금융자산처분손익	10,517,296,230		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsOnDisposalsOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산처분이익	11,327,877,716		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_LossesOnDisposalsOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산처분손실	810,581,486		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00112332_AaaaaaOfAdjustmentsForReconcileProfitLoss	                  재보험금융손익	325,161,487		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDepreciationAndAmortisationExpense	                  감가상각비와 상각비의 조정	12,873,462,355		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForAmortisationExpense	                     무형자산상각비에 대한 조정	7,082,992,673		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDepreciationExpense	                     감가상각비에 대한 조정	5,790,469,682		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDividendIncome	                  배당수익에 대한 조정	23,819,357,308		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForGainLossOnDisposalsPropertyPlantAndEquipment	                  유형자산처분손익	-51,965,965		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainsOnDisposalsOfPropertyPlantAndEquipment	                     유형자산처분이익	49,172,508		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForLossesOnDisposalsOfPropertyPlantAndEquipment	                     유형자산처분손실의 조정	101,138,473		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForGainsLossesOnChangeInFairValueOfDerivatives	                  파생상품평가손익	-146,513,824,725		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainsOnChangeInFairValueOfDerivatives	                     파생상품평가이익	1,445,755,922		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForLossesOnChangeInFairValueOfDerivatives	                     파생상품평가손실 조정	147,959,580,647		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncomeTaxExpense	                  법인세비용 조정	12,784,669,110		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForInterestExpense	                  이자비용에 대한 조정	6,435,845,763		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForInterestIncome	                  이자수익에 대한 조정	254,665,073,323		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForProvisions	                  충당부채의 조정	402,143,610		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForExpenseOfProvisions	                     충당부채전입액	402,143,610		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForExpenseOfProvisionForDecommissioningRestorationAndRehabilitationCosts	                        복구충당부채전입액 조정	20,942,290		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForReversalsOfProvisions	                     충당부채환입액			
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForOtherReversalsOfProvisions	                        기타충당부채환입액			
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeExpensesFromReinsuranceContractsHeldOtherThanFinanceIncomeExpenses	                  재보험계약손익	2,598,658,632		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InsuranceFinanceIncomeExpenses	                  보험금융손익	-1,381,100,115,363		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InsuranceServiceResult	                  보험서비스손익	67,198,838,072		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_OtherAdjustmentsForNoncashItems	                  비현금항목에 관한 기타조정	-33,253,475,866		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	58,650,117,574		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	29,102,691,502		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            영업활동으로 분류된 법인세납부(환급)	-28,722,309,967		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	6,144,666,182		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	291,440,985,626		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-546,040,768,588		
+ 현금흐름표, 보험 - 별도	[085620]	미래에셋생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      환율변동효과 반영전 현금및현금성자산의 순증가(감소)	-546,040,768,588		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	3,380,990,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	2,266,638,000,000	3,380,990,000,000	
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-654,121,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증감	9,062,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금지급	664,427,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 감소	58,756,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromBorrowingsClassifiedAsFinancingActivities	            차입금의 차입	60,000,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-4,580,438,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	686,634,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	4,677,740,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의 취득	6,884,304,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	1,415,195,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피목적파생상품의 정산	336,601,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	135,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfInterestsInAssociates	            관계기업투자자산의 처분	262,395,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfInvestmentProperty	            투자부동산의 처분	16,931,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	9,623,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	13,539,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfInterestsInAssociates	            관계기업투자자산의 취득	1,514,588,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfInvestmentProperty	            투자부동산의 취득	66,034,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	3,635,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	4,119,237,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	101,367,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	-74,955,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               손익조정사항	-913,644,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	1,089,966,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금 수입	834,572,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세환급액(부담액)	-255,204,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자의 지급	17,506,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자의 수취	2,945,600,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      외화표시 현금및현금성자산에 대한 환율변동효과	970,000,000		
+ 현금흐름표, 보험 - 별도	[032830]	삼성생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      현금및현금성자산의 순증가(감소)	-1,115,322,000,000		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초의 현금및현금성자산	739,604,421,414		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      반기말의 현금및현금성자산	648,253,333,868		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동으로 인한 현금흐름	-725,823,974,454		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	7,033,770,500		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	1,408,540,000		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금지급	680,181,622,990		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채 상환	40,017,120,964		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동으로 인한 현금흐름	-1,563,153,259,682		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	404,198,259,226		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정금융자산의 상환	1,450,000,000		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의 처분	2,269,039,423,757		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정금융자산의취득	0		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의 취득	3,410,204,461,906		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	726,639,456,568		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피활동으로 인한 현금유출	2,327,697,299,968		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashReceiptsFromFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피활동으로 인한 현금유입	2,250,120,142,207		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_OtherCashPaymentsToAcquireEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities	            종속기업투자주식의 취득	0		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfInterestsInAssociates	            관계기업투자주식의 처분	28,124,233		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	84,839,823		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	2,093,997,153		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfInvestmentProperty	            투자부동산의 취득	27,248,992		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	21,411,584,341		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동으로 인한 현금흐름	2,103,612,751,930		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	948,497,991,795		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               자산부채증감	6,669,960,378,412		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               손익조정항목	-6,998,669,604,418		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	               연결반기순이익	1,277,207,217,801		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금 수입	82,340,745,704		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세 환급(납부)액	-29,720,405,714		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자의 지급	3,169,782,534		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자의 수취	1,046,223,391,251		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      외화표시 현금및현금성자산에 대한 환율변동효과	94,013,394,660		
+ 현금흐름표, 보험 - 별도	[000810]	삼성화재해상보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의 감소	-91,351,087,546		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	950,443,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00137517_udf_CF_202391817740262OfStatementOfCashFlowsAbstract	      외화환산으로 인한 현금및현금성자산 변동	1,639,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      기말현금및현금성자산	602,189,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-184,711,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            기타금융부채의 감소	0		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            기타금융부채의 증가	513,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_InterestPaidToHybridBond	            신종자본증권 이자지급	5,400,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromBonds	            사채의 발행	0		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_RepaymentsOfBonds	            사채의 상환	0		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금지급	165,338,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 감소	14,486,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromBorrowingsClassifiedAsFinancingActivities	            차입부채의 증가	0		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_RepaymentsOfBorrowingsClassifiedAsFinancingActivities	            차입부채의 감소	0		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-60,245,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	349,857,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	1,397,347,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	1,429,087,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	281,808,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00137517_udf_CF_2023915175527393OfCashFlowsFromUsedInInvestingActivities	            상각후원가측정수취채권의 증가	-1,824,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00137517_udf_CF_202391517561499OfCashFlowsFromUsedInInvestingActivities	            상각후원가측정수취채권의 감소	3,577,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피활동으로 인한 현금유출	62,487,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashReceiptsFromFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피활동으로 인한 현금유입	537,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	15,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	30,086,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	6,286,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	-104,937,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	            자산ㆍ부채의 증감	-684,902,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            손익조정사항	-266,530,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	27,571,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세환급(납부)	290,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	9,024,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	504,594,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	            반기순이익	323,644,000,000		
+ 현금흐름표, 보험 - 별도	[null]	신한라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-349,893,000,000		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	260,031,168,791		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	270,077,840,772	260,031,168,791	
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-104,393,164,005		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	2,056,556,767		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	649,730,575		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	2,986,337,813		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromIssueOfSubordinatedLiabilities	            후순위부채의 발행	0		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_RepaymentsOfBorrowingsClassifiedAsFinancingActivities	            차입금의 감소	100,000,000,000		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-241,982,819,583		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	178,818,766,000		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	118,929,401,641		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	243,554,557,182		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	229,661,003,785		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피목적파생상품의 정산	63,634,902,873		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	2,497,668,814		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfInvestmentProperty	            투자부동산의 취득	79,274,485		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	303,580,085		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	356,238,855,790		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	117,857,016,412		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	68,439,187,821		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInFinancialAssetsAtAmortisedCostClassifiedAsOperatingActivities	                  상각후원가측정대출채권의 감소(증가)	-600,197,075		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities	                  당기손익-공정가치측정금융자산의 감소(증가) - 영업활동	48,416,746,414		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInMiscellaneousReceivables	                  상각후원가측정기타금융자산의 감소(증가)	817,179,084		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForIncreaseDecreaseInFinancialLiabilitiesAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities	                  당기손익-공정가치측정금융부채의 증가(감소) - 영업활동	35,434,647,884		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForIncreasedecreaseInOtherFinancialLiabilities	                  기타금융부채의 증가(감소)	3,870,171,257		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForIncreasedecreaseInProvisions	                  충당부채의 증가(감소)	325,641,790		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseDecreaseInDirectInsuranceContractsLiabilityAsset	                  원보험계약부채의 증가(감소)	20,635,442,633		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseDecreaseInReInsuranceContractsLiabilityAsset	                  재보험계약자산의 감소(증가)	-493,222,657		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDecreaseIncreaseInOtherAssets	                  기타자산의 감소(증가)	-4,812,662,932		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncreaseDecreaseInOtherLiabilities	                  기타부채의 증가(감소)	5,129,881,375		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               당기순이익조정을 위한 가감 합계	6,942,273,205		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForBadDebtExpenses	                  신용손실충당금 전입	3,186,017,949		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDepreciationInvestmentProperty	                  투자부동산감가상각비 조정	1,161,999,687		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainOnForeignExchangeTranslations	                  외화환산이익	64,085,984,999		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForLossesOnDisposalsOfPropertyPlantAndEquipment	                  유형자산처분손실의 조정	0		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForLossesOnForeignExchangeTranslations	                  외화환산손실 조정	8,829,245		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForOtherExpenseByFunction	                  기타비용 조정	2,747,613		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForOtherRevenue	                  기타수익	16,474,054,950		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForReversalAllowanceDoubtfulAccounts	                  신용손실충당금 환입	82,297,543		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DirectInsuranceServiceResult	                  원보험계약손익	43,033,860,123		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsOnChangeInFairValueOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	                  당기손익-공정가치측정금융상품평가이익	183,259,520,770		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsOnDisposalsOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	                  기타포괄손익-공정가치측정금융자산처분이익	4,064,663,965		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsOnDisposalsOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	                  당기손익-공정가치측정금융상품처분이익	4,442,620,756		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ImpairmentLossOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	                  기타포괄손익-공정가치측정금융자산손상차손	17,260,784		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_LossesOnChangeInFairValueOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	                  당기손익-공정가치측정금융상품평가손실	116,631,730,807		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_LossesOnDisposalsOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	                  기타포괄손익-공정가치측정금융자산처분손실	890,305,145		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_LossesOnDisposalsOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	                  당기손익-공정가치측정금융상품처분손실	15,063,482,420		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ReversalOfImpairmentLossOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	                  기타포괄손익-공정가치측정금융자산손상차손환입	112,250,515		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00148391_ReinsuranceFinanceIncomeExpensesOfAdjustmentsForReconcileProfitLoss	                  재보험금융손익	-1,637,570,656		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForAmortisationExpense	                  무형자산상각비에 대한 조정	27,209,160		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDividendIncome	                  배당수익에 대한 조정	5,932,894,814		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncomeTaxExpense	                  법인세비용 조정	12,917,265,800		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForInterestExpense	                  이자비용에 대한 조정	26,587,515,759		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForInterestIncome	                  이자수익에 대한 조정	241,108,636,655		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeExpensesFromReinsuranceContractsHeldOtherThanFinanceIncomeExpenses	                  재보험계약손익	-3,361,942,980		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InsuranceFinanceIncomeExpenses	                  보험금융손익	-388,045,180,290		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	42,475,555,386		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	7,049,975,867		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세납부(환급)	-20,700,701,925		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	26,108,425,401		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	236,739,586,987		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      현금및현금성자산에 대한 환율변동효과	183,799,779		
+ 현금흐름표, 보험 - 별도	[null]	에이비엘생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	10,046,671,981		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	200,767,089,093		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	213,332,965,880	200,767,089,093	
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	186,644,331,910		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashInflowFromIssuanceOfHybridBond	            신종자본증권의 발행	0		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashOutflowForRepaymentOfHybridBond	            신종자본증권의 상환	0		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	2,249,916,600		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DividendsPaidToHybridBond	            신종자본증권의 배당	7,872,756,166		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	1,992,429,110		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IssueOfEquity	            유상증자	297,137,930,610		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromIssueOfOrdinaryShares	               보통주 발행	297,137,930,610		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	3,363,355,044		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromIssueOfSubordinatedLiabilities	            후순위부채의 발행	0		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_RepaymentsOfSubordinatedLiabilities	            후순위부채의 상환	99,000,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	79,692,046,822		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            보증금의 감소	739,868,000		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            보증금의 증가	122,100,000		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의 처분	1,057,815,982,671		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의 취득	917,219,174,653		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00104069_CashReceiptsFromHedgingOfCashFlowsFromUsedInInvestingActivities	            위험회피활동으로 인한 현금수취	0		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00104069_TheCashOutflowForHedgingOfCashFlowsFromUsedInInvestingActivities	            위험회피활동으로 인한 현금지급	-61,234,005,196		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	88,257,718		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	200,266,282		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	-253,770,501,945		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	-429,376,785,577		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	-518,168,929,005		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInDerivativeAssets	                  파생상품자산의 감소	0		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInFinancialAssetsAtAmortisedCostClassifiedAsOperatingActivities	                  상각후원가측정대출채권의 감소	135,068,906,057		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities	                  당기손익-공정가치측정금융자산의 감소(증가)	-401,626,100,371		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForIncreasedecreaseInProvisions	                  충당부채의 감소	-190,350,834		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseDecreaseInReInsuranceContractsLiabilityAsset	                  재보험계약자산의 감소(증가)	-5,806,307,343		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00104069_AdjustmentsForDecreaseInOtherFinancialAssetsAtAmortisedCostOfAdjustmentsForAssetsLiabilitiesOfOperatingActivities	                  상각후원가측정기타금융자산의 감소(증가)	-25,605,510,259		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00104069_AdjustmentsForIncreaseDecreaseInFinancialLiabilitiesAtAmortisedCostOfAdjustmentsForAssetsLiabilitiesOfOperatingActivities	                  상각후원가측정금융부채의 증가(감소)	1,453,711,775		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00104069_ReinsuranceContractsHeldThatAreLiabilitiesOfAdjustmentsForAssetsLiabilitiesOfOperatingActivities	                  재보험계약부채의 증가(감소)	-7,740,771,084		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDecreaseIncreaseInOtherAssets	                  기타자산의 증가	-7,315,647,237		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncreaseDecreaseInEmployeeBenefitLiabilities	                  순확정급여부채의 증가	4,151,533,485		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseincreaseInFairValueOfPlanAssets	                     사외적립자산의 공정가치의 감소	6,372,927,926		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForIncreasedecreaseInPostemploymentBenefitObligations	                     퇴직급여채무의 감소	-2,221,394,441		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncreaseDecreaseInInsuranceReinsuranceAndInvestmentContractLiabilities	                  투자계약부채의 감소	0		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncreaseDecreaseInOtherLiabilities	                  기타부채의 감소	-1,590,789,860		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInInsuranceContractsLiabilityAsset	                  보험계약부채의 감소	220,580,218,020		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               당기순이익조정을 위한 가감	81,777,565,959		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForBadDebtExpenses	                  대손상각비(대손충당금환입액)	2,437,065,816		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainLossOnDisposalsOfIntangibleAssets	                  무형자산처분손익	0		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainsOnDisposalsOfIntangibleAssets	                     무형자산처분이익	0		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainLossOnForeignExchangeTranslations	                  외화환산손익	198,633,062,385		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainOnForeignExchangeTranslations	                     외화환산이익	198,633,078,983		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForLossesOnForeignExchangeTranslations	                     외화환산손실	16,598		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainsLossesOnTransactionOfDerivativeFinancialInstruments	                  파생상품거래손익	-37,866,229,485		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainsOnTransactionOfDerivativeFinancialInstrumentsFinancialIncome	                     파생상품거래이익	613,093,946		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForLossesOnTransactionOfDerivativeFinancialInstrumentsFinancialExpense	                     파생상품거래손실	38,479,323,431		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForProvisionForSeveranceIndemnities	                  퇴직급여 조정	1,554,048,588		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DirectInsuranceServiceResult	                  보험계약손익	36,862,731,122		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsLossesOnChangeInFairValueOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	                  당기손익-공정가치측정금융상품평가손익	6,062,626,948		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsOnChangeInFairValueOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	                     당기손익-공정가치측정금융자산평가이익	91,669,611,371		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_LossesOnChangeInFairValueOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	                     당기손익-공정가치측정금융상품평가손실	85,606,984,423		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsLossesOnDisposalsOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	                  기타포괄손익-공정가치측정금융자산처분손익	-8,088,022,068		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsOnDisposalsOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산처분이익	1,936,607,349		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_LossesOnDisposalsOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산처분손실	10,024,629,417		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ImpairmentLossOfFinancialAssetsAtAmortisedCost	                  상각후원가측정금융자산손상차손	6,111,157		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ImpairmentLossOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	                  기타포괄손익-공정가치측정금융자산손상차손	78,693,541		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00104069_AdjustmentsForGainLossOnRightOfUseAssetsOfAdjustmentsForReconcileProfitLoss	                  사용권자산조정손익	78,191,048		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00104069_GainsOnAdjustmentOfRightOfUseAssetsOfudf_CF_202311620224876OfAdjustmentsForReconcileProfitLoss	                     사용권자산조정이익	-7,376,397		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00104069_LossesOnAdjustmentOfRightOfUseAssetsOfudf_CF_202311620224876OfAdjustmentsForReconcileProfitLoss	                     사용권자산조정손실	-85,567,445		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00104069_FromreinsurancecontractsheldrecognisedinprofitorlossOfAdjustmentsForReconcileProfitLoss	                  재보험금융손익	247,585,010		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00104069_IncreaseDecreaseInInsuranceLiabilitiesNetOfReinsuranceOfAdjustmentsForReconcileProfitLoss	                  투자계약부채전입	0		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00104069_OtherOperatingExpensesInvestmentOfAdjustmentsForReconcileProfitLoss	                  기타투자비용	1,175,100,792		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDepreciationAndAmortisationExpense	                  감가상각비와 상각비	9,223,348,410		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDepreciationInvestmentProperty	                     투자부동산감가상각비	1,117,401,814		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDepreciationRightofuseAssets	                     사용권자산감가상각비	3,261,556,394		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForAmortisationExpense	                     무형자산상각비	3,567,904,314		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDepreciationExpense	                     감가상각비	1,276,485,888		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDividendIncome	                  배당금수익	7,716,950,177		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForGainLossOnDisposalsPropertyPlantAndEquipment	                  유형자산처분손익	-6,313,082		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_GainsOnDisposalsOfPropertyPlantAndEquipment	                     유형자산처분이익	0		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_LossesOnDisposalsOfPropertyPlantAndEquipment	                     유형자산처분손실	6,313,082		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForGainsLossesOnChangeInFairValueOfDerivatives	                  파생상품평가손익	-157,365,271,259		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainsOnChangeInFairValueOfDerivatives	                     파생상품평가이익	81,211,328		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForLossesOnChangeInFairValueOfDerivatives	                     파생상품평가손실	157,446,482,587		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss	                  당기손익으로 인식된 손상차손(손상차손환입)	-3,166,666		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForImpairmentLossesOfIntangibleAssets	                     무형자산손상차손(손상차손환입)	-3,166,666		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncomeTaxExpense	                  법인세수익	-500,827		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForInterestExpense	                  이자비용	12,473,610,097		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForInterestIncome	                  이자수익	196,500,063,756		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForProvisions	                  충당부채	710,906,672		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForExpenseOfProvisions	                     충당부채전입액	728,844,850		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForExpenseOfOtherProvisions	                        기타충당부채전입액	688,424,221		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForExpenseOfProvisionForDecommissioningRestorationAndRehabilitationCosts	                        복구충당부채전입액	40,420,629		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForReversalsOfProvisions	                     충당부채환입액	17,938,178		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForReversalOfProvisionForDecommissioningRestorationAndRehabilitationCosts	                        복구충당부채환입액	17,938,178		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeExpensesFromReinsuranceContractsHeldOtherThanFinanceIncomeExpenses	                  재보험계약손익	-5,803,390,244		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InsuranceFinanceIncomeExpenses	                  보험금융손익	-290,937,950,591		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	7,014,577,469		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	8,543,490,097		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세납부	-15,049,999,774		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	10,384,566,667		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	162,397,360,428		
+ 현금흐름표, 보험 - 별도	[null]	케이디비생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가	12,565,876,787		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	676,772,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      기말의 현금및현금성자산	318,787,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-151,580,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DividendsPaidToHybridBond	            신종자본증권 배당금의 지급	700,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금의 지급	150,000,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 감소	880,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_RepaymentsOfBorrowingsClassifiedAsFinancingActivities	            차입부채의 상환	0		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-964,192,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	132,882,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익공정가치측정금융자산의 처분	347,531,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익공정가치측정금융자산의 취득	1,179,440,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	169,410,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00160393_udf_CF_2023108213017462OfCashFlowsFromUsedInInvestingActivities	            사업결합으로 인한 증가	0		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피목적파생상품자산의 정산	34,664,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	2,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	59,959,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	1,134,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	756,332,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00160393_udf_CF_20248913111624OfCashFlowsFromUsedInOperatingActivities	            반기순이익	211,995,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00160393_udf_CF_202489131148514OfCashFlowsFromUsedInOperatingActivities	            손익조정사항	-327,862,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00160393_udf_CF_202489131212231OfCashFlowsFromUsedInOperatingActivities	            자산부채의 증감	523,353,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당및분배금의 수취	20,985,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세의 환급(납부)	-92,693,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자의 지급	3,863,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자의 수취	239,031,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      현금및현금성자산의 환율변동효과	1,455,000,000		
+ 현금흐름표, 보험 - 별도	[null]	케이비라이프생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의 순증감	-357,985,000,000		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	443,912,796,209		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	407,283,856,487	443,912,796,209	
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-101,085,116,809		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	dart_CashInflowFromIssuanceOfHybridBond	            신종자본증권의 발행	3,528,928		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	575,246,980		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	0		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	dart_InterestPaidToHybridBond	            신종자본증권 분배금의 지급	19,769,999,996		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금지급	79,524,464,040		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	1,218,934,721		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSaleOrIssueOfTreasuryShares	            자기주식의 처분	0		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-280,689,631,281		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            보증금의 감소	2,803,719		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            보증금의 증가	6,300,000		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	105,130,997,528		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정금융자산의상환	296,361,751,729		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	70,189,235,947		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정금융자산의취득	0		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	600,547,010,898		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	145,102,193,291		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피목적파생상품 정산에 따른 현금지급	4,859,929,490		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashReceiptsFromFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피목적파생상품 정산에 따른 현금수취	0		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	21,526,105		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	804,419,666		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	1,076,092,964		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	328,501,070,613		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	208,894,920,450		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	202,265,025,012		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               당기순이익조정을 위한 가감 합계	-148,793,209,156		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	155,423,104,594		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	12,655,008,499		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세납부(환급)	11,072,075,120		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	123,362,578		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	118,146,579,362		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      현금및현금성자산에 대한 환율변동효과	16,644,737,755		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-36,628,939,722		
+ 현금흐름표, 보험 - 별도	[003690]	코리안리	유가증권시장상장법인	652	재보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      환율변동효과 반영전 현금및현금성자산의 순증가(감소)	-53,273,677,477		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	955,189,731,564		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	622,749,821,535	955,189,731,564	
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-485,921,515,402		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashInflowFromIssuanceOfHybridBond	            신종자본증권의 발행	0		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashOutflowForRepaymentOfHybridBond	            신종자본증권의 상환	0		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	0		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DividendsPaidToHybridBond	            신종자본증권의 배당	3,444,047,101		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	123,482,075		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	1,904,070,376		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromBorrowingsClassifiedAsFinancingActivities	            차입금의 증가	4,674,303,120,000		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_RepaymentsOfBorrowingsClassifiedAsFinancingActivities	            차입금의 감소	5,155,000,000,000		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동으로 인한 현금흐름	-153,371,338,809		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            임차보증금의 감소	160,000,000		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            임차보증금의 증가	325,400,000		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정금융자산의처분 - 투자활동	4,733,924,080		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	42,903,800,000		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	114,668,964,471		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            선물계약,선도계약,옵션계약,스왑계약에 따른 현금지급	82,830,969,231		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	2,763,213,887		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	580,515,300		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	306,656,336,868		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	77,153,179,885		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	106,674,842,338		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               반기순이익조정을 위한 가감 합계	-56,759,981,424		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	               반기순이익	27,238,318,971		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금의 수취	2,065,356,963		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세환급(납부)	-12,275,580,953		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자의 지급	31,227,534,954		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자의 수취	246,389,754,021		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      현금및현금성자산에 대한 환율변동효과	196,607,314		
+ 현금흐름표, 보험 - 별도	[null]	푸본현대생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-332,439,910,029		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초 현금및현금성자산	2,389,065,705,209		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	960,637,557,134	2,389,065,705,209	
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-690,052,723,571		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashOutflowForRepaymentOfHybridBond	            신종자본증권의 상환	0		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	1,150,256,131		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInRepurchaseAgreements	            환매조건부채권매도의 감소	560,200,000,000		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DividendsPaidToHybridBond	            신종자본증권의 배당	9,225,000,000		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	0		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsOperatingActivities	            배당금의 지급	112,708,537,500		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	6,768,929,940		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-2,651,845,230,047		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainLossOnDisposalOfInvestmentsInAssociates	            관계종속기업투자자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_LossFromDerivativesHeldForHedging	            위험회피목적 파생상품의 정산	-530,661,565,707		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	10,167,803,304,049		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정유가증권의 처분	136,853,773,836		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의 처분	3,204,368,161,443		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의 취득	3,623,047,173,033		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	12,240,133,671,630		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00113058_udf_CF_2024513105222258OfCashFlowsFromUsedInInvestingActivities	            금융리스채권의 감소	370,471,967		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00113058_udf_CF_2024513105225856OfCashFlowsFromUsedInInvestingActivities	            예치보증금의 감소	227,776,504		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedFromAssociatesClassifiedAsInvestingActivities	            관계종속기업으로부터의 배당금 수취	275,605,075,239		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	8,326,383,106		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	222,642,074		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	33,901,636,181		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfInterestsInAssociates	            관계종속기업투자자산의 취득	1,410,000,000		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	16,468,771,714		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동현금흐름	1,913,432,005,434		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	533,058,412,686		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	611,494,926,158		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               반기순이익 조정을 위한 가감 합계	-426,254,405,662		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	               반기순이익	347,817,892,190		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	264,228,064,885		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세환급	-102,302,896,280		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	59,564,712,739		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	1,073,407,344,322		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      외화표시 현금및현금성자산 환율변동효과	37,800,109		
+ 현금흐름표, 보험 - 별도	[088350]	한화생명	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      현금의 증감	-1,428,465,948,184		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	231,223,995,581		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	274,880,813,782	231,223,995,581	
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-34,820,924,754		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AcquisitionOfTreasuryShares	            자기주식의 취득	4,941,861,290		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	132,563,870		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	49,934,500		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_InterestPaidToHybridBond	            신종자본증권 분배금	7,187,500,000		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_RepaymentsOfBonds	            사채의 상환	0		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 상환	22,608,934,094		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-712,404,101,539		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            보증금의 감소	2,954,757,900		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            보증금의 증가	3,449,345,330		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	147,348,116,593		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	253,534,056,477		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	774,146,380,208		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	178,336,700,156		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfInvestmentsInSubsidiaries	            종속기업에 대한 투자자산의 취득	0		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00135917_ProceedsFromSalesOfInvestmentPropertyPropertyPlantAndEquipmentClassifiedAsInvestingActivitiesOfCashFlowsFromUsedInInvestingActivities	            투자부동산 및 유형자산의 처분	26,678,000		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	entity00135917_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivitiesOfCashFlowsFromUsedInInvestingActivities	            투자부동산 및 유형자산의 취득	110,038,438,039		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities	            투자활동 관련 선급금의 유출	0		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            투자활동 관련 파생상품의 정산	52,834,137,992		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	8,540,000,000		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfInterestsInAssociates	            관계기업투자자산의 처분	1,900,000,000		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	7,902,708,784		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfInterestsInAssociates	            관계기업투자자산의 취득	0		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	789,816,317,254		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	484,170,896,065		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               영업활동으로 인한 자산 부채의 변동	570,349,948,226		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               조정	-340,904,651,803		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	254,725,599,642		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsInvestingActivities	            배당금수취	103,079,589,677		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세납부(환급)	-40,961,740,838		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	8,723,630,137		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	170,327,720,811		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      현금및현금성자산에 대한 환율변동효과	1,065,527,240		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	43,656,818,201		
+ 현금흐름표, 보험 - 별도	[000370]	한화손해보험	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      환율변동효과 반영전 현금및현금성자산의 순증가(감소)	42,591,290,961		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromIssueOfSubordinatedLiabilities	            후순위부채의 발행	498,562,280,000		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_RepaymentsOfSubordinatedLiabilities	            후순위부채의 상환	193,000,000,000		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfInterestsInAssociates	            관계종속기업투자주식의 취득	50,000,000,000		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	1,102,610,063,014		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	985,017,234,921	1,102,610,063,014	
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	123,632,851,703		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	5,595,572,891		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DividendsPaidToHybridBond	            신종자본증권의 배당			
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	4,401,976,688		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금지급	161,769,113,500		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	18,966,718,594		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-1,482,223,075,813		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            임차보증금의 감소	1,639,579,610		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            임차보증금의 증가	1,394,315,698		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	372,487,495,384		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	556,413,386,704		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	1,568,446,645,874		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	626,444,336,306		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAdvancesAndLoansMadeToOtherPartiesClassifiedAsInvestingActivities	            선급금의 증가	5,936,591,900		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            파생상품의 순증감	150,769,103,961		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분			
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	143,818,187		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	2,985,689,862		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	6,930,672,097		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	1,242,533,664,870		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	716,681,283,691		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금수취	1,275,669,199		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세납부(환급)	-42,473,230,337		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자지급	16,954,641,146		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자수취	499,058,122,789		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      현금및현금성자산에 대한 환율변동효과	-1,536,268,853		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의순증가(감소)	-117,592,828,093		
+ 현금흐름표, 보험 - 별도	[001450]	현대해상	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      환율변동효과 반영전 현금및현금성자산의 순증가(감소)	-116,056,559,240		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	614,397,116,304		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      현금및현금성자산	175,366,054,276	614,397,116,304	
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동으로 인한 현금흐름	-166,183,199,552		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	588,529,384		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DividendsPaidToHybridBond	            신종자본증권 배당	600,000,000		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	1,663,719,640		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            전환우선주배당	16,330,011,712		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 감소	328,378,096		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromBorrowingsClassifiedAsFinancingActivities	            차입금의 증가	1,200,000,000,000		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromIssueOfPreferenceShares	            전환우선주 발행대금 수취	0		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_RepaymentsOfBorrowingsClassifiedAsFinancingActivities	            차입금의 상환	1,350,000,000,000		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동으로 인한 현금흐름	-366,424,050,390		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            보증금의 감소	360,098,740		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            보증금의 증가	15,000,000		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PaymentsForRestoration	            복구비의 지출	0		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	308,139,967,526		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정유가증권의 상환	28,500,000,000		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	1,186,264,756,066		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtAmortisedCostClassifiedAsInvestingActivities	            상각후원가측정유가증권의취득	89,000,000,000		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의 취득	1,421,345,988,354		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	219,516,309,997		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            파생상품자산(부채)의 처분(취득)	65,007,152,992		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfInterestsInAssociates	            관계기업 및 종속기업투자주식의 처분	1,699,624,711		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	15,512,569,733		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfInterestsInAssociates	            종속기업투자주식의 취득	80,000,000,000		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfInvestmentProperty	            투자부동산의 취득	48,662,957		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	942,813,400		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동으로 인한 현금흐름	93,576,187,914		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	            영업활동으로 인한 자산ㆍ부채의 변동	-332,053,089,451		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	            조정	51,669,780,790		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금의 수취	9,977,986,803		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세환급(납부)	-25,168,235,153		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자의 지급	5,663,182,325		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자의 수취	270,513,261,269		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	            반기순이익	73,963,195,675		
+ 현금흐름표, 보험 - 별도	[null]	흥국생명보험	기타법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의 감소	-439,031,062,028		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초의 현금및현금성자산	72,629,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      당기말의 현금및현금성자산	121,188,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	-109,699,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 감소	12,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DividendsPaidToHybridBond	            신종자본증권의 배당	6,451,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDepositsAsFinancialActivities	            임대보증금의 증가	92,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 지급	3,328,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_RepaymentsOfBondsNotesAndDebentures	            사채의 상환	100,000,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-410,175,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            보증금의 감소	133,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            보증금의 증가	445,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromDisposalOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 처분	122,859,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ProceedsFromSalesOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의처분	70,892,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	454,634,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsInvestingActivities	            당기손익-공정가치측정금융자산의 취득	43,822,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsInvestingActivities	            위험회피활동으로 인한 현금유출	99,626,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 처분	0		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	4,637,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	895,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	568,433,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	            자산부채의 증감	394,891,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInDuefromBanks	               예치금의 증가	-7,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities	               당기손익-공정가치측정금융자산의 증가	183,177,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInLoans	               대출채권의 감소(증가)	64,907,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_IncreaseDecreaseInReInsuranceContractsLiabilityAsset	               재보험계약자산부채의 증가(감소)	15,415,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDecreaseIncreaseInOtherAssets	               기타자산의 증가	-6,296,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncreaseDecreaseInOtherLiabilities	               기타부채의 감소	-2,561,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInInsuranceContractsLiabilityAsset	               보험계약자산부채의 증가(감소)	-171,086,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	            손익조정사항	-172,859,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainLossOnForeignExchangeTranslations	               외화환산손익	146,291,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForGainsLossesOnTransactionOfDerivativeFinancialInstruments	               파생상품거래손익	-51,831,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForNonOperatingIncomeExpense	               영업외손익	1,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForOtherIncomeExpense	               기타손익	3,145,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_AdjustmentsForProvisionForSeveranceIndemnities	               퇴직급여	216,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_DirectInsuranceServiceResult	               보험영업손익	299,936,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsLossesOnChangeInFairValueOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	               당기손익-공정가치측정금융상품평가손익	-71,861,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsLossesOnDisposalsOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	               기타포괄손익-공정가치측정금융자산처분손익	902,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_GainsLossesOnDisposalsOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	               당기손익-공정가치측정금융상품처분손익	730,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ImpairmentLossOfFinancialAssetsAtAmortisedCost	               상각후원가측정금융자산손상차손	23,367,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ImpairmentLossOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	               기타포괄손익-공정가치측정금융자산손상차손	100,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	dart_ReversalOfImpairmentLossOfFinancialAssetsAtAmortisedCost	               상각후원가측정금융자산손상환입	8,583,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDepreciationAndAmortisationExpense	               감가상각비	15,602,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForDividendIncome	               배당금수익	46,891,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForGainsLossesOnChangeInFairValueOfDerivatives	               파생상품평가손익	-102,561,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncomeTaxExpense	               법인세비용	29,036,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForInterestExpense	               이자비용	7,950,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_AdjustmentsForInterestIncome	               이자수익	174,390,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeExpensesFromReinsuranceContractsHeldOtherThanFinanceIncomeExpenses	               재보험영업손익	-40,166,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InsuranceFinanceIncomeExpenses	               보험금융손익	-165,320,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금의 수취	46,444,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세의 부담액	-6,666,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자의 지급	7,854,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자의 수취	194,154,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_ProfitLoss	            반기순이익	106,991,000,000		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	      외화표시 현금및현금성자산에 대한 환율변동효과	0		
+ 현금흐름표, 보험 - 별도	[000540]	흥국화재	유가증권시장상장법인	651	보험업	12	2024-06-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      현금및현금성자산의 증가	48,559,000,000		

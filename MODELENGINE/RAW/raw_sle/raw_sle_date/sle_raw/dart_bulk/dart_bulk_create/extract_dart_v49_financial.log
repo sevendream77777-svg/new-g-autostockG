@@ -1,0 +1,1798 @@
+2026-01-11 00:58:03,809 [INFO] Input : G:\autostockG\MODELENGINE\RAW\raw_sle\raw_sle_date\sle_raw\dart_bulk\dart_bulk_origin_15_25year
+2026-01-11 00:58:03,810 [INFO] Output: G:\autostockG\MODELENGINE\RAW\raw_sle\raw_sle_date\sle_raw\dart_bulk\dart_bulk_create
+2026-01-11 00:58:03,810 [INFO] Years : 2015..2025 (11y)
+2026-01-11 00:58:08,731 [INFO] [2016_1Q] ZIPs/dirs: 4
+2026-01-11 00:58:08,731 [INFO] [2016_1Q] quarter_start
+2026-01-11 00:58:08,732 [INFO] [2016_1Q] zip_start path=2016_1Q_BS_20230119040459
+2026-01-11 00:58:08,733 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_01_재무상태표_20230119.txt quarter=1Q
+2026-01-11 00:58:09,302 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_01_재무상태표_20230119.txt
+2026-01-11 00:58:10,619 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.316s total=1.886s
+2026-01-11 00:58:10,620 [INFO] [CHECK][READ] file=2016_1분기보고서_01_재무상태표_20230119.txt rows=75801
+2026-01-11 00:58:25,750 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=75801
+2026-01-11 00:58:31,671 [INFO] [extract_rows_from_df] account_name_apply_start rows=33355
+2026-01-11 00:58:36,026 [INFO] [extract_rows_from_df] account_name_apply_end rows=33355 elapsed=4.356s
+2026-01-11 00:58:36,583 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=20969
+2026-01-11 00:58:37,463 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=20969 elapsed=0.881s
+2026-01-11 00:58:37,634 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=29637
+2026-01-11 00:58:38,631 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=29637 elapsed=0.997s
+2026-01-11 00:58:41,782 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=75801 out_longrows=29637
+2026-01-11 00:58:41,830 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_01_재무상태표_연결_20230119.txt quarter=1Q
+2026-01-11 00:58:42,302 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_01_재무상태표_연결_20230119.txt
+2026-01-11 00:58:43,390 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.088s total=1.560s
+2026-01-11 00:58:43,390 [INFO] [CHECK][READ] file=2016_1분기보고서_01_재무상태표_연결_20230119.txt rows=64189
+2026-01-11 00:58:56,095 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=64189
+2026-01-11 00:59:01,240 [INFO] [extract_rows_from_df] account_name_apply_start rows=29120
+2026-01-11 00:59:05,247 [INFO] [extract_rows_from_df] account_name_apply_end rows=29120 elapsed=4.007s
+2026-01-11 00:59:05,736 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=18252
+2026-01-11 00:59:06,506 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=18252 elapsed=0.771s
+2026-01-11 00:59:06,662 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=26726
+2026-01-11 00:59:07,607 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=26726 elapsed=0.945s
+2026-01-11 00:59:10,548 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=64189 out_longrows=26726
+2026-01-11 00:59:10,593 [INFO] [2016_1Q] zip_end path=2016_1Q_BS_20230119040459 elapsed=61.862s
+2026-01-11 00:59:10,594 [INFO] [2016_1Q] zip_start path=2016_1Q_CE_20230119040800
+2026-01-11 00:59:10,596 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_05_자본변동표_20230119.txt quarter=1Q
+2026-01-11 00:59:11,349 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_05_자본변동표_20230119.txt
+2026-01-11 00:59:12,976 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.625s total=2.380s
+2026-01-11 00:59:12,978 [INFO] [CHECK][READ] file=2016_1분기보고서_05_자본변동표_20230119.txt rows=92424
+2026-01-11 00:59:37,181 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=92424
+2026-01-11 00:59:45,133 [INFO] [extract_rows_from_df] account_name_apply_start rows=30240
+2026-01-11 00:59:48,532 [INFO] [extract_rows_from_df] account_name_apply_end rows=30240 elapsed=3.399s
+2026-01-11 00:59:49,288 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=17475
+2026-01-11 00:59:50,025 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=17475 elapsed=0.737s
+2026-01-11 00:59:50,122 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=16975
+2026-01-11 00:59:50,753 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3273 elapsed=0.631s
+2026-01-11 00:59:51,143 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=92424 out_longrows=3273
+2026-01-11 00:59:51,154 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_05_자본변동표_연결_20230119.txt quarter=1Q
+2026-01-11 00:59:51,992 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_05_자본변동표_연결_20230119.txt
+2026-01-11 00:59:53,606 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.614s total=2.452s
+2026-01-11 00:59:53,607 [INFO] [CHECK][READ] file=2016_1분기보고서_05_자본변동표_연결_20230119.txt rows=89618
+2026-01-11 01:00:17,319 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=89618
+2026-01-11 01:00:24,608 [INFO] [extract_rows_from_df] account_name_apply_start rows=26540
+2026-01-11 01:00:27,499 [INFO] [extract_rows_from_df] account_name_apply_end rows=26540 elapsed=2.891s
+2026-01-11 01:00:28,150 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=14676
+2026-01-11 01:00:28,774 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=14676 elapsed=0.624s
+2026-01-11 01:00:28,863 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=14048
+2026-01-11 01:00:29,326 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=2580 elapsed=0.463s
+2026-01-11 01:00:29,635 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=89618 out_longrows=2580
+2026-01-11 01:00:29,641 [INFO] [2016_1Q] zip_end path=2016_1Q_CE_20230119040800 elapsed=79.047s
+2026-01-11 01:00:29,642 [INFO] [2016_1Q] zip_start path=2016_1Q_CF_20230119040652
+2026-01-11 01:00:29,643 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_04_현금흐름표_20230119.txt quarter=1Q
+2026-01-11 01:00:30,375 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_04_현금흐름표_20230119.txt
+2026-01-11 01:00:31,952 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.577s total=2.309s
+2026-01-11 01:00:31,952 [INFO] [CHECK][READ] file=2016_1분기보고서_04_현금흐름표_20230119.txt rows=85730
+2026-01-11 01:00:48,575 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=85730
+2026-01-11 01:00:55,359 [INFO] [extract_rows_from_df] account_name_apply_start rows=47346
+2026-01-11 01:01:04,071 [INFO] [extract_rows_from_df] account_name_apply_end rows=47346 elapsed=8.712s
+2026-01-11 01:01:04,810 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=40149
+2026-01-11 01:01:05,837 [INFO] Input : G:\autostockG\MODELENGINE\RAW\raw_sle\raw_sle_date\sle_raw\dart_bulk\dart_bulk_origin_15_25year
+2026-01-11 01:01:05,838 [INFO] Output: G:\autostockG\MODELENGINE\RAW\raw_sle\raw_sle_date\sle_raw\dart_bulk\dart_bulk_create
+2026-01-11 01:01:05,839 [INFO] Years : 2015..2025 (11y)
+2026-01-11 01:01:06,788 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=40149 elapsed=1.978s
+2026-01-11 01:01:07,000 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=28679
+2026-01-11 01:01:07,965 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=18838 elapsed=0.966s
+2026-01-11 01:01:09,489 [INFO] [2016_1Q] ZIPs/dirs: 4
+2026-01-11 01:01:09,489 [INFO] [2016_1Q] quarter_start
+2026-01-11 01:01:09,490 [INFO] [2016_1Q] zip_start path=2016_1Q_BS_20230119040459
+2026-01-11 01:01:09,492 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_01_재무상태표_20230119.txt quarter=1Q
+2026-01-11 01:01:09,985 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_01_재무상태표_20230119.txt
+2026-01-11 01:01:10,261 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=85730 out_longrows=18838
+2026-01-11 01:01:10,294 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_04_현금흐름표_연결_20230119.txt quarter=1Q
+2026-01-11 01:01:11,058 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_04_현금흐름표_연결_20230119.txt
+2026-01-11 01:01:11,363 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.377s total=1.871s
+2026-01-11 01:01:11,363 [INFO] [CHECK][READ] file=2016_1분기보고서_01_재무상태표_20230119.txt rows=75801
+2026-01-11 01:01:12,393 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.334s total=2.099s
+2026-01-11 01:01:12,393 [INFO] [CHECK][READ] file=2016_1분기보고서_04_현금흐름표_연결_20230119.txt rows=73645
+2026-01-11 01:01:27,142 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=75801
+2026-01-11 01:01:27,263 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=73645
+2026-01-11 01:01:32,856 [INFO] [extract_rows_from_df] account_name_apply_start rows=33355
+2026-01-11 01:01:32,950 [INFO] [extract_rows_from_df] account_name_apply_start rows=41768
+2026-01-11 01:01:37,161 [INFO] [extract_rows_from_df] account_name_apply_end rows=33355 elapsed=4.306s
+2026-01-11 01:01:37,748 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=20969
+2026-01-11 01:01:38,592 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=20969 elapsed=0.845s
+2026-01-11 01:01:38,730 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=29637
+2026-01-11 01:01:39,527 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=29637 elapsed=0.797s
+2026-01-11 01:01:40,071 [INFO] [extract_rows_from_df] account_name_apply_end rows=41768 elapsed=7.121s
+2026-01-11 01:01:40,668 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=35704
+2026-01-11 01:01:42,136 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=35704 elapsed=1.468s
+2026-01-11 01:01:42,315 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=23734
+2026-01-11 01:01:42,873 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=75801 out_longrows=29637
+2026-01-11 01:01:42,933 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_01_재무상태표_연결_20230119.txt quarter=1Q
+2026-01-11 01:01:43,307 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=14919 elapsed=0.991s
+2026-01-11 01:01:43,349 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_01_재무상태표_연결_20230119.txt
+2026-01-11 01:01:44,454 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.105s total=1.521s
+2026-01-11 01:01:44,455 [INFO] [CHECK][READ] file=2016_1분기보고서_01_재무상태표_연결_20230119.txt rows=64189
+2026-01-11 01:01:44,908 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=73645 out_longrows=14919
+2026-01-11 01:01:44,935 [INFO] [2016_1Q] zip_end path=2016_1Q_CF_20230119040652 elapsed=75.293s
+2026-01-11 01:01:44,936 [INFO] [2016_1Q] zip_start path=2016_1Q_PL_20230119040600
+2026-01-11 01:01:44,937 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_02_손익계산서_20230119.txt quarter=1Q
+2026-01-11 01:01:45,007 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_02_손익계산서_20230119.txt
+2026-01-11 01:01:45,125 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.117s total=0.188s
+2026-01-11 01:01:45,125 [INFO] [CHECK][READ] file=2016_1분기보고서_02_손익계산서_20230119.txt rows=3797
+2026-01-11 01:01:45,937 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=3797
+2026-01-11 01:01:46,312 [INFO] [extract_rows_from_df] account_name_apply_start rows=1183
+2026-01-11 01:01:46,491 [INFO] [extract_rows_from_df] account_name_apply_end rows=1183 elapsed=0.179s
+2026-01-11 01:01:46,511 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=450
+2026-01-11 01:01:46,534 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=450 elapsed=0.023s
+2026-01-11 01:01:46,593 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=3339
+2026-01-11 01:01:46,702 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3339 elapsed=0.110s
+2026-01-11 01:01:47,117 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=3797 out_longrows=3339
+2026-01-11 01:01:47,125 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_02_손익계산서_연결_20230119.txt quarter=1Q
+2026-01-11 01:01:47,181 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_02_손익계산서_연결_20230119.txt
+2026-01-11 01:01:47,271 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.090s total=0.146s
+2026-01-11 01:01:47,272 [INFO] [CHECK][READ] file=2016_1분기보고서_02_손익계산서_연결_20230119.txt rows=3931
+2026-01-11 01:01:48,088 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=3931
+2026-01-11 01:01:48,473 [INFO] [extract_rows_from_df] account_name_apply_start rows=1417
+2026-01-11 01:01:48,697 [INFO] [extract_rows_from_df] account_name_apply_end rows=1417 elapsed=0.224s
+2026-01-11 01:01:48,718 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=448
+2026-01-11 01:01:48,740 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=448 elapsed=0.022s
+2026-01-11 01:01:48,797 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=3405
+2026-01-11 01:01:48,926 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3307 elapsed=0.129s
+2026-01-11 01:01:49,397 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=3931 out_longrows=3307
+2026-01-11 01:01:49,405 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_03_포괄손익계산서_20230119.txt quarter=1Q
+2026-01-11 01:01:49,817 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_03_포괄손익계산서_20230119.txt
+2026-01-11 01:01:50,658 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.841s total=1.253s
+2026-01-11 01:01:50,659 [INFO] [CHECK][READ] file=2016_1분기보고서_03_포괄손익계산서_20230119.txt rows=39917
+2026-01-11 01:01:57,233 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=64189
+2026-01-11 01:01:58,230 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=39917
+2026-01-11 01:02:01,803 [INFO] [extract_rows_from_df] account_name_apply_start rows=12888
+2026-01-11 01:02:02,224 [INFO] [extract_rows_from_df] account_name_apply_start rows=29120
+2026-01-11 01:02:03,872 [INFO] [extract_rows_from_df] account_name_apply_end rows=12888 elapsed=2.070s
+2026-01-11 01:02:04,010 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=4880
+2026-01-11 01:02:04,162 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=4880 elapsed=0.153s
+2026-01-11 01:02:04,595 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=33124
+2026-01-11 01:02:05,720 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=33083 elapsed=1.125s
+2026-01-11 01:02:05,952 [INFO] [extract_rows_from_df] account_name_apply_end rows=29120 elapsed=3.728s
+2026-01-11 01:02:06,429 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=18252
+2026-01-11 01:02:07,188 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=18252 elapsed=0.759s
+2026-01-11 01:02:07,330 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=26726
+2026-01-11 01:02:08,219 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=26726 elapsed=0.889s
+2026-01-11 01:02:09,721 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=39917 out_longrows=33083
+2026-01-11 01:02:09,778 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_03_포괄손익계산서_연결_20230119.txt quarter=1Q
+2026-01-11 01:02:10,203 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_03_포괄손익계산서_연결_20230119.txt
+2026-01-11 01:02:11,043 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=64189 out_longrows=26726
+2026-01-11 01:02:11,088 [INFO] [2016_1Q] zip_end path=2016_1Q_BS_20230119040459 elapsed=61.598s
+2026-01-11 01:02:11,088 [INFO] [2016_1Q] zip_start path=2016_1Q_CE_20230119040800
+2026-01-11 01:02:11,090 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_05_자본변동표_20230119.txt quarter=1Q
+2026-01-11 01:02:11,100 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.896s total=1.323s
+2026-01-11 01:02:11,101 [INFO] [CHECK][READ] file=2016_1분기보고서_03_포괄손익계산서_연결_20230119.txt rows=41042
+2026-01-11 01:02:11,732 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_05_자본변동표_20230119.txt
+2026-01-11 01:02:13,385 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.653s total=2.295s
+2026-01-11 01:02:13,386 [INFO] [CHECK][READ] file=2016_1분기보고서_05_자본변동표_20230119.txt rows=92424
+2026-01-11 01:02:18,927 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=41042
+2026-01-11 01:02:21,919 [INFO] [extract_rows_from_df] account_name_apply_start rows=16735
+2026-01-11 01:02:24,285 [INFO] [extract_rows_from_df] account_name_apply_end rows=16735 elapsed=2.367s
+2026-01-11 01:02:24,388 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=5066
+2026-01-11 01:02:24,516 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=5066 elapsed=0.129s
+2026-01-11 01:02:24,825 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=33536
+2026-01-11 01:02:25,943 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=31722 elapsed=1.118s
+2026-01-11 01:02:30,954 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=41042 out_longrows=31722
+2026-01-11 01:02:31,026 [INFO] [2016_1Q] zip_end path=2016_1Q_PL_20230119040600 elapsed=46.090s
+2026-01-11 01:02:31,027 [INFO] [build_candidates] start rows=167424
+2026-01-11 01:02:36,982 [INFO] [CHECK][CAND] total_rows=243895
+2026-01-11 01:02:37,036 [INFO] [CHECK][CAND][BY_COL_ID] TOP10 cf_capex=13176 cis_oci=13064 is_eps=10652 is_revenue=10073 bs_total_debt=10049 is_net_income=9248 is_sga=8165 is_finance_income=7715 cis_ci=7651 is_finance_costs=7146
+2026-01-11 01:02:37,107 [INFO] [CHECK][CAND][BY_STMT_GROUP] CIS=113262 CF=62588 BS=54732 IS=11848 SCE=1465
+2026-01-11 01:02:37,462 [INFO] [CHECK][CAND][BY_SOURCE] code=164766 account_nm_loose=39358 fuzzy=24147 account_nm_strict=13445 account_nm_fallback=2179
+2026-01-11 01:02:37,463 [INFO] [build_candidates] end candidates=243895
+2026-01-11 01:02:37,707 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=92424
+2026-01-11 01:02:46,106 [INFO] [extract_rows_from_df] account_name_apply_start rows=30240
+2026-01-11 01:02:49,652 [INFO] [extract_rows_from_df] account_name_apply_end rows=30240 elapsed=3.546s
+2026-01-11 01:02:50,431 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=17475
+2026-01-11 01:02:51,168 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=17475 elapsed=0.737s
+2026-01-11 01:02:51,267 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=16975
+2026-01-11 01:02:51,905 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3273 elapsed=0.638s
+2026-01-11 01:02:52,332 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=92424 out_longrows=3273
+2026-01-11 01:02:52,341 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_05_자본변동표_연결_20230119.txt quarter=1Q
+2026-01-11 01:02:53,072 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_05_자본변동표_연결_20230119.txt
+2026-01-11 01:02:54,766 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.693s total=2.425s
+2026-01-11 01:02:54,766 [INFO] [CHECK][READ] file=2016_1분기보고서_05_자본변동표_연결_20230119.txt rows=89618
+2026-01-11 01:03:03,600 [INFO] [select_best] before rows=243895
+2026-01-11 01:03:05,817 [INFO] [select_best] after wide_rows=1811 selected_ids=63489
+2026-01-11 01:03:05,823 [INFO] [CHECK][ITER] iter=1 cand_rows=243895
+2026-01-11 01:03:05,823 [INFO] [max_iter] start iter=1 cand_rows=243895
+2026-01-11 01:03:05,824 [INFO] [build_derived_candidates] start wide_rows=1811 cand_rows=243895
+2026-01-11 01:03:05,974 [INFO] [build_derived_candidates] scope_map elapsed=0.150s
+2026-01-11 01:03:06,257 [INFO] [build_derived_candidates] fmt_map elapsed=0.283s
+2026-01-11 01:03:07,602 [INFO] [build_derived_candidates] lookup_maps elapsed=1.344s
+2026-01-11 01:03:09,244 [INFO] [build_derived_candidates] loop_elapsed=1.642s
+2026-01-11 01:03:09,245 [INFO] [build_derived_candidates] blocks_s bs_totals=0.105 bs_current=0.065 equity_components=0.070 scope_structural=0.133 capex_fallback=0.019 dividends_fallback=0.019 debt_fallback=0.018 cf_net=0.119 cf_cash=0.038 cf_components=0.151 tax_net=0.038 pretax=0.017 gross_profit=0.039 revenue=0.017 op_income_sga=0.033 cont_disc=0.104 oci_ci=0.152
+2026-01-11 01:03:09,246 [INFO] [build_derived_candidates] count=5522
+2026-01-11 01:03:09,246 [INFO] [build_derived_candidates] total_elapsed=3.422s
+2026-01-11 01:03:17,383 [INFO] [select_best] before rows=249417
+2026-01-11 01:03:20,049 [INFO] [select_best] after wide_rows=1811 selected_ids=67680
+2026-01-11 01:03:20,050 [INFO] [max_iter] end iter=1 cand_rows=249417
+2026-01-11 01:03:20,055 [INFO] [CHECK][ITER] iter=1 elapsed=14.232s
+2026-01-11 01:03:20,056 [INFO] [CHECK][ITER] iter=2 cand_rows=249417
+2026-01-11 01:03:20,056 [INFO] [max_iter] start iter=2 cand_rows=249417
+2026-01-11 01:03:20,056 [INFO] [build_derived_candidates] start wide_rows=1811 cand_rows=249417
+2026-01-11 01:03:20,219 [INFO] [build_derived_candidates] scope_map elapsed=0.162s
+2026-01-11 01:03:20,305 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=89618
+2026-01-11 01:03:20,528 [INFO] [build_derived_candidates] fmt_map elapsed=0.308s
+2026-01-11 01:03:22,127 [INFO] [build_derived_candidates] lookup_maps elapsed=1.598s
+2026-01-11 01:03:23,698 [INFO] [build_derived_candidates] loop_elapsed=1.570s
+2026-01-11 01:03:23,698 [INFO] [build_derived_candidates] blocks_s bs_totals=0.109 bs_current=0.067 equity_components=0.041 scope_structural=0.070 capex_fallback=0.020 dividends_fallback=0.019 debt_fallback=0.019 cf_net=0.111 cf_cash=0.039 cf_components=0.188 tax_net=0.035 pretax=0.018 gross_profit=0.038 revenue=0.017 op_income_sga=0.034 cont_disc=0.103 oci_ci=0.116
+2026-01-11 01:03:23,699 [INFO] [build_derived_candidates] count=1369
+2026-01-11 01:03:23,699 [INFO] [build_derived_candidates] total_elapsed=3.643s
+2026-01-11 01:03:28,337 [INFO] [extract_rows_from_df] account_name_apply_start rows=26540
+2026-01-11 01:03:31,341 [INFO] [extract_rows_from_df] account_name_apply_end rows=26540 elapsed=3.005s
+2026-01-11 01:03:31,787 [INFO] [select_best] before rows=250786
+2026-01-11 01:03:32,020 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=14676
+2026-01-11 01:03:32,671 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=14676 elapsed=0.652s
+2026-01-11 01:03:32,763 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=14048
+2026-01-11 01:03:33,248 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=2580 elapsed=0.485s
+2026-01-11 01:03:33,571 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=89618 out_longrows=2580
+2026-01-11 01:03:33,583 [INFO] [2016_1Q] zip_end path=2016_1Q_CE_20230119040800 elapsed=82.494s
+2026-01-11 01:03:33,584 [INFO] [2016_1Q] zip_start path=2016_1Q_CF_20230119040652
+2026-01-11 01:03:33,585 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_04_현금흐름표_20230119.txt quarter=1Q
+2026-01-11 01:03:34,302 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_04_현금흐름표_20230119.txt
+2026-01-11 01:03:34,564 [INFO] [select_best] after wide_rows=1811 selected_ids=67874
+2026-01-11 01:03:34,565 [INFO] [max_iter] end iter=2 cand_rows=250786
+2026-01-11 01:03:34,571 [INFO] [CHECK][ITER] iter=2 elapsed=14.516s
+2026-01-11 01:03:35,914 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.611s total=2.329s
+2026-01-11 01:03:35,915 [INFO] [CHECK][READ] file=2016_1분기보고서_04_현금흐름표_20230119.txt rows=85730
+2026-01-11 01:03:44,273 [INFO] [select_best] before rows=255477
+2026-01-11 01:03:46,958 [INFO] [select_best] after wide_rows=1811 selected_ids=67874
+2026-01-11 01:03:54,365 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=85730
+2026-01-11 01:04:01,702 [INFO] [extract_rows_from_df] account_name_apply_start rows=47346
+2026-01-11 01:04:10,157 [INFO] [2016_1Q] saved: 2016_1Q.csv (rows=1811)
+2026-01-11 01:04:10,158 [INFO] Done.
+2026-01-11 01:04:10,783 [INFO] [extract_rows_from_df] account_name_apply_end rows=47346 elapsed=9.082s
+2026-01-11 01:04:11,521 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=40149
+2026-01-11 01:04:13,240 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=40149 elapsed=1.720s
+2026-01-11 01:04:13,441 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=28679
+2026-01-11 01:04:14,408 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=18838 elapsed=0.967s
+2026-01-11 01:04:16,708 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=85730 out_longrows=18838
+2026-01-11 01:04:16,744 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_04_현금흐름표_연결_20230119.txt quarter=1Q
+2026-01-11 01:04:17,309 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_04_현금흐름표_연결_20230119.txt
+2026-01-11 01:04:18,651 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.340s total=1.907s
+2026-01-11 01:04:18,651 [INFO] [CHECK][READ] file=2016_1분기보고서_04_현금흐름표_연결_20230119.txt rows=73645
+2026-01-11 01:04:33,614 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=73645
+2026-01-11 01:04:39,549 [INFO] [extract_rows_from_df] account_name_apply_start rows=41768
+2026-01-11 01:04:47,114 [INFO] [extract_rows_from_df] account_name_apply_end rows=41768 elapsed=7.566s
+2026-01-11 01:04:47,764 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=35704
+2026-01-11 01:04:49,196 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=35704 elapsed=1.433s
+2026-01-11 01:04:49,381 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=23734
+2026-01-11 01:04:50,162 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=14919 elapsed=0.781s
+2026-01-11 01:04:51,818 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=73645 out_longrows=14919
+2026-01-11 01:04:51,848 [INFO] [2016_1Q] zip_end path=2016_1Q_CF_20230119040652 elapsed=78.265s
+2026-01-11 01:04:51,849 [INFO] [2016_1Q] zip_start path=2016_1Q_PL_20230119040600
+2026-01-11 01:04:51,850 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_02_손익계산서_20230119.txt quarter=1Q
+2026-01-11 01:04:51,878 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_02_손익계산서_20230119.txt
+2026-01-11 01:04:51,983 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.104s total=0.133s
+2026-01-11 01:04:51,983 [INFO] [CHECK][READ] file=2016_1분기보고서_02_손익계산서_20230119.txt rows=3797
+2026-01-11 01:04:52,801 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=3797
+2026-01-11 01:04:53,178 [INFO] [extract_rows_from_df] account_name_apply_start rows=1183
+2026-01-11 01:04:53,370 [INFO] [extract_rows_from_df] account_name_apply_end rows=1183 elapsed=0.192s
+2026-01-11 01:04:53,390 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=450
+2026-01-11 01:04:53,410 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=450 elapsed=0.020s
+2026-01-11 01:04:53,470 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=3339
+2026-01-11 01:04:53,589 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3339 elapsed=0.119s
+2026-01-11 01:04:54,071 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=3797 out_longrows=3339
+2026-01-11 01:04:54,081 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_02_손익계산서_연결_20230119.txt quarter=1Q
+2026-01-11 01:04:54,112 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_02_손익계산서_연결_20230119.txt
+2026-01-11 01:04:54,215 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.102s total=0.134s
+2026-01-11 01:04:54,216 [INFO] [CHECK][READ] file=2016_1분기보고서_02_손익계산서_연결_20230119.txt rows=3931
+2026-01-11 01:04:55,124 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=3931
+2026-01-11 01:04:55,517 [INFO] [extract_rows_from_df] account_name_apply_start rows=1417
+2026-01-11 01:04:55,745 [INFO] [extract_rows_from_df] account_name_apply_end rows=1417 elapsed=0.229s
+2026-01-11 01:04:55,767 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=448
+2026-01-11 01:04:55,787 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=448 elapsed=0.020s
+2026-01-11 01:04:55,844 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=3405
+2026-01-11 01:04:55,963 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3307 elapsed=0.119s
+2026-01-11 01:04:56,436 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=3931 out_longrows=3307
+2026-01-11 01:04:56,443 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_03_포괄손익계산서_20230119.txt quarter=1Q
+2026-01-11 01:04:56,768 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_03_포괄손익계산서_20230119.txt
+2026-01-11 01:04:57,598 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.828s total=1.154s
+2026-01-11 01:04:57,598 [INFO] [CHECK][READ] file=2016_1분기보고서_03_포괄손익계산서_20230119.txt rows=39917
+2026-01-11 01:05:05,791 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=39917
+2026-01-11 01:05:09,571 [INFO] [extract_rows_from_df] account_name_apply_start rows=12888
+2026-01-11 01:05:11,998 [INFO] [extract_rows_from_df] account_name_apply_end rows=12888 elapsed=2.428s
+2026-01-11 01:05:12,149 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=4880
+2026-01-11 01:05:12,312 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=4880 elapsed=0.163s
+2026-01-11 01:05:12,785 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=33124
+2026-01-11 01:05:14,007 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=33083 elapsed=1.221s
+2026-01-11 01:05:18,647 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=39917 out_longrows=33083
+2026-01-11 01:05:18,704 [INFO] [read_txt_from_file] enter path=2016_1분기보고서_03_포괄손익계산서_연결_20230119.txt quarter=1Q
+2026-01-11 01:05:19,069 [INFO] [read_txt_from_file] c_engine_start path=2016_1분기보고서_03_포괄손익계산서_연결_20230119.txt
+2026-01-11 01:05:20,139 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.069s total=1.435s
+2026-01-11 01:05:20,140 [INFO] [CHECK][READ] file=2016_1분기보고서_03_포괄손익계산서_연결_20230119.txt rows=41042
+2026-01-11 01:05:28,631 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=41042
+2026-01-11 01:05:32,320 [INFO] [extract_rows_from_df] account_name_apply_start rows=16735
+2026-01-11 01:05:35,091 [INFO] [extract_rows_from_df] account_name_apply_end rows=16735 elapsed=2.771s
+2026-01-11 01:05:35,236 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=5066
+2026-01-11 01:05:35,401 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=5066 elapsed=0.166s
+2026-01-11 01:05:35,763 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=33536
+2026-01-11 01:05:36,970 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=31722 elapsed=1.206s
+2026-01-11 01:05:41,274 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=41042 out_longrows=31722
+2026-01-11 01:05:41,329 [INFO] [2016_1Q] zip_end path=2016_1Q_PL_20230119040600 elapsed=49.480s
+2026-01-11 01:05:41,330 [INFO] [build_candidates] start rows=167424
+2026-01-11 01:05:46,692 [INFO] [CHECK][CAND] total_rows=243895
+2026-01-11 01:05:46,749 [INFO] [CHECK][CAND][BY_COL_ID] TOP10 cf_capex=13176 cis_oci=13064 is_eps=10652 is_revenue=10073 bs_total_debt=10049 is_net_income=9248 is_sga=8165 is_finance_income=7715 cis_ci=7651 is_finance_costs=7146
+2026-01-11 01:05:46,822 [INFO] [CHECK][CAND][BY_STMT_GROUP] CIS=113262 CF=62588 BS=54732 IS=11848 SCE=1465
+2026-01-11 01:05:47,127 [INFO] [CHECK][CAND][BY_SOURCE] code=164766 account_nm_loose=39358 fuzzy=24147 account_nm_strict=13445 account_nm_fallback=2179
+2026-01-11 01:05:47,128 [INFO] [build_candidates] end candidates=243895
+2026-01-11 01:06:12,527 [INFO] [select_best] before rows=243895
+2026-01-11 01:06:14,832 [INFO] [select_best] after wide_rows=1811 selected_ids=63489
+2026-01-11 01:06:14,838 [INFO] [CHECK][ITER] iter=1 cand_rows=243895
+2026-01-11 01:06:14,838 [INFO] [max_iter] start iter=1 cand_rows=243895
+2026-01-11 01:06:14,839 [INFO] [build_derived_candidates] start wide_rows=1811 cand_rows=243895
+2026-01-11 01:06:14,996 [INFO] [build_derived_candidates] scope_map elapsed=0.157s
+2026-01-11 01:06:15,350 [INFO] [build_derived_candidates] fmt_map elapsed=0.353s
+2026-01-11 01:06:16,700 [INFO] [build_derived_candidates] lookup_maps elapsed=1.350s
+2026-01-11 01:06:18,348 [INFO] [build_derived_candidates] loop_elapsed=1.647s
+2026-01-11 01:06:18,349 [INFO] [build_derived_candidates] blocks_s bs_totals=0.103 bs_current=0.066 equity_components=0.070 scope_structural=0.132 capex_fallback=0.020 dividends_fallback=0.018 debt_fallback=0.017 cf_net=0.119 cf_cash=0.039 cf_components=0.153 tax_net=0.038 pretax=0.018 gross_profit=0.038 revenue=0.017 op_income_sga=0.032 cont_disc=0.103 oci_ci=0.154
+2026-01-11 01:06:18,349 [INFO] [build_derived_candidates] count=5522
+2026-01-11 01:06:18,349 [INFO] [build_derived_candidates] total_elapsed=3.511s
+2026-01-11 01:06:26,632 [INFO] [select_best] before rows=249417
+2026-01-11 01:06:29,313 [INFO] [select_best] after wide_rows=1811 selected_ids=67680
+2026-01-11 01:06:29,314 [INFO] [max_iter] end iter=1 cand_rows=249417
+2026-01-11 01:06:29,319 [INFO] [CHECK][ITER] iter=1 elapsed=14.482s
+2026-01-11 01:06:29,320 [INFO] [CHECK][ITER] iter=2 cand_rows=249417
+2026-01-11 01:06:29,320 [INFO] [max_iter] start iter=2 cand_rows=249417
+2026-01-11 01:06:29,321 [INFO] [build_derived_candidates] start wide_rows=1811 cand_rows=249417
+2026-01-11 01:06:29,486 [INFO] [build_derived_candidates] scope_map elapsed=0.165s
+2026-01-11 01:06:29,782 [INFO] [build_derived_candidates] fmt_map elapsed=0.296s
+2026-01-11 01:06:31,214 [INFO] [build_derived_candidates] lookup_maps elapsed=1.432s
+2026-01-11 01:06:32,770 [INFO] [build_derived_candidates] loop_elapsed=1.555s
+2026-01-11 01:06:32,771 [INFO] [build_derived_candidates] blocks_s bs_totals=0.107 bs_current=0.067 equity_components=0.041 scope_structural=0.069 capex_fallback=0.020 dividends_fallback=0.019 debt_fallback=0.018 cf_net=0.109 cf_cash=0.039 cf_components=0.184 tax_net=0.034 pretax=0.018 gross_profit=0.036 revenue=0.017 op_income_sga=0.034 cont_disc=0.099 oci_ci=0.118
+2026-01-11 01:06:32,772 [INFO] [build_derived_candidates] count=1369
+2026-01-11 01:06:32,773 [INFO] [build_derived_candidates] total_elapsed=3.452s
+2026-01-11 01:06:41,260 [INFO] [select_best] before rows=250786
+2026-01-11 01:06:44,066 [INFO] [select_best] after wide_rows=1811 selected_ids=67874
+2026-01-11 01:06:44,067 [INFO] [max_iter] end iter=2 cand_rows=250786
+2026-01-11 01:06:44,073 [INFO] [CHECK][ITER] iter=2 elapsed=14.753s
+2026-01-11 01:06:53,458 [INFO] [select_best] before rows=255477
+2026-01-11 01:06:56,278 [INFO] [select_best] after wide_rows=1811 selected_ids=67874
+2026-01-11 01:07:19,281 [INFO] [2016_1Q] saved: 2016_1Q.csv (rows=1811)
+2026-01-11 01:07:19,282 [INFO] Done.
+2026-01-11 01:10:22,172 [INFO] Input : G:\autostockG\MODELENGINE\RAW\raw_sle\raw_sle_date\sle_raw\dart_bulk\dart_bulk_origin_15_25year
+2026-01-11 01:10:22,172 [INFO] Output: G:\autostockG\MODELENGINE\RAW\raw_sle\raw_sle_date\sle_raw\dart_bulk\dart_bulk_create
+2026-01-11 01:10:22,173 [INFO] Years : 2015..2025 (11y)
+2026-01-11 01:10:25,548 [INFO] [2020_4Q] ZIPs/dirs: 4
+2026-01-11 01:10:25,548 [INFO] [2020_4Q] quarter_start
+2026-01-11 01:10:25,549 [INFO] [2020_4Q] zip_start path=2020_4Q_BS_20250930030227
+2026-01-11 01:10:25,550 [INFO] [read_txt_from_file] enter path=2020_사업보고서_01_재무상태표_20250930.txt quarter=4Q
+2026-01-11 01:10:26,251 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_01_재무상태표_20250930.txt
+2026-01-11 01:10:27,735 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.483s total=2.185s
+2026-01-11 01:10:27,736 [INFO] [CHECK][READ] file=2020_사업보고서_01_재무상태표_20250930.txt rows=98285
+2026-01-11 01:10:27,749 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=98285
+2026-01-11 01:10:35,780 [INFO] [extract_rows_from_df] account_name_apply_start rows=38636
+2026-01-11 01:10:40,877 [INFO] [extract_rows_from_df] account_name_apply_end rows=38636 elapsed=5.098s
+2026-01-11 01:10:41,533 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=21843
+2026-01-11 01:10:42,509 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=21843 elapsed=0.976s
+2026-01-11 01:10:42,721 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=38313
+2026-01-11 01:10:44,014 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=37536 elapsed=1.292s
+2026-01-11 01:10:48,044 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=98285 out_longrows=37536
+2026-01-11 01:10:48,110 [INFO] [read_txt_from_file] enter path=2020_사업보고서_01_재무상태표_연결_20250930.txt quarter=4Q
+2026-01-11 01:10:48,816 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_01_재무상태표_연결_20250930.txt
+2026-01-11 01:10:50,162 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.345s total=2.052s
+2026-01-11 01:10:50,162 [INFO] [CHECK][READ] file=2020_사업보고서_01_재무상태표_연결_20250930.txt rows=87518
+2026-01-11 01:10:50,191 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=87518
+2026-01-11 01:10:57,107 [INFO] [extract_rows_from_df] account_name_apply_start rows=34602
+2026-01-11 01:11:01,805 [INFO] [extract_rows_from_df] account_name_apply_end rows=34602 elapsed=4.698s
+2026-01-11 01:11:02,424 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=19848
+2026-01-11 01:11:03,353 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=19848 elapsed=0.929s
+2026-01-11 01:11:03,544 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=36214
+2026-01-11 01:11:04,859 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=35530 elapsed=1.315s
+2026-01-11 01:11:08,901 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=87518 out_longrows=35530
+2026-01-11 01:11:08,966 [INFO] [2020_4Q] zip_end path=2020_4Q_BS_20250930030227 elapsed=43.418s
+2026-01-11 01:11:08,967 [INFO] [2020_4Q] zip_start path=2020_4Q_CE_20250930030906
+2026-01-11 01:11:08,969 [INFO] [read_txt_from_file] enter path=2020_사업보고서_05_자본변동표_20250930.txt quarter=4Q
+2026-01-11 01:11:09,708 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_05_자본변동표_20250930.txt
+2026-01-11 01:11:11,206 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.498s total=2.238s
+2026-01-11 01:11:11,207 [INFO] [CHECK][READ] file=2020_사업보고서_05_자본변동표_20250930.txt rows=80017
+2026-01-11 01:11:11,236 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=80017
+2026-01-11 01:11:18,578 [INFO] [extract_rows_from_df] account_name_apply_start rows=23850
+2026-01-11 01:11:21,173 [INFO] [extract_rows_from_df] account_name_apply_end rows=23850 elapsed=2.596s
+2026-01-11 01:11:21,764 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=17145
+2026-01-11 01:11:22,573 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=17145 elapsed=0.809s
+2026-01-11 01:11:22,689 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=19827
+2026-01-11 01:11:23,399 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3426 elapsed=0.710s
+2026-01-11 01:11:23,841 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=80017 out_longrows=3426
+2026-01-11 01:11:23,851 [INFO] [read_txt_from_file] enter path=2020_사업보고서_05_자본변동표_연결_20250930.txt quarter=4Q
+2026-01-11 01:11:24,626 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_05_자본변동표_연결_20250930.txt
+2026-01-11 01:11:26,204 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.577s total=2.353s
+2026-01-11 01:11:26,204 [INFO] [CHECK][READ] file=2020_사업보고서_05_자본변동표_연결_20250930.txt rows=84262
+2026-01-11 01:11:26,230 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=84262
+2026-01-11 01:11:33,639 [INFO] [extract_rows_from_df] account_name_apply_start rows=23655
+2026-01-11 01:11:36,125 [INFO] [extract_rows_from_df] account_name_apply_end rows=23655 elapsed=2.486s
+2026-01-11 01:11:36,722 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=15852
+2026-01-11 01:11:37,424 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=15852 elapsed=0.703s
+2026-01-11 01:11:37,547 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=17277
+2026-01-11 01:11:38,173 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3009 elapsed=0.627s
+2026-01-11 01:11:38,620 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=84262 out_longrows=3009
+2026-01-11 01:11:38,628 [INFO] [2020_4Q] zip_end path=2020_4Q_CE_20250930030906 elapsed=29.661s
+2026-01-11 01:11:38,628 [INFO] [2020_4Q] zip_start path=2020_4Q_CF_20250930030649
+2026-01-11 01:11:38,629 [INFO] [read_txt_from_file] enter path=2020_사업보고서_04_현금흐름표_20250930.txt quarter=4Q
+2026-01-11 01:11:39,400 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_04_현금흐름표_20250930.txt
+2026-01-11 01:11:41,129 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.729s total=2.500s
+2026-01-11 01:11:41,130 [INFO] [CHECK][READ] file=2020_사업보고서_04_현금흐름표_20250930.txt rows=102900
+2026-01-11 01:11:41,148 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=102900
+2026-01-11 01:11:49,497 [INFO] [extract_rows_from_df] account_name_apply_start rows=41783
+2026-01-11 01:11:56,981 [INFO] [extract_rows_from_df] account_name_apply_end rows=41783 elapsed=7.484s
+2026-01-11 01:11:57,772 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=33895
+2026-01-11 01:11:59,497 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=33895 elapsed=1.726s
+2026-01-11 01:11:59,687 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=34615
+2026-01-11 01:12:00,853 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=23102 elapsed=1.166s
+2026-01-11 01:12:03,407 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=102900 out_longrows=23102
+2026-01-11 01:12:03,457 [INFO] [read_txt_from_file] enter path=2020_사업보고서_04_현금흐름표_연결_20250930.txt quarter=4Q
+2026-01-11 01:12:04,207 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_04_현금흐름표_연결_20250930.txt
+2026-01-11 01:12:05,815 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.607s total=2.358s
+2026-01-11 01:12:05,815 [INFO] [CHECK][READ] file=2020_사업보고서_04_현금흐름표_연결_20250930.txt rows=92980
+2026-01-11 01:12:05,849 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=92980
+2026-01-11 01:12:13,511 [INFO] [extract_rows_from_df] account_name_apply_start rows=39737
+2026-01-11 01:12:20,659 [INFO] [extract_rows_from_df] account_name_apply_end rows=39737 elapsed=7.147s
+2026-01-11 01:12:21,309 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=32587
+2026-01-11 01:12:22,727 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=32587 elapsed=1.419s
+2026-01-11 01:12:22,917 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=29898
+2026-01-11 01:12:23,927 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=19428 elapsed=1.010s
+2026-01-11 01:12:26,089 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=92980 out_longrows=19428
+2026-01-11 01:12:26,126 [INFO] [2020_4Q] zip_end path=2020_4Q_CF_20250930030649 elapsed=47.498s
+2026-01-11 01:12:26,127 [INFO] [2020_4Q] zip_start path=2020_4Q_PL_20250930030445
+2026-01-11 01:12:26,128 [INFO] [read_txt_from_file] enter path=2020_사업보고서_02_손익계산서_20250930.txt quarter=4Q
+2026-01-11 01:12:26,189 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_02_손익계산서_20250930.txt
+2026-01-11 01:12:26,274 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.084s total=0.146s
+2026-01-11 01:12:26,274 [INFO] [CHECK][READ] file=2020_사업보고서_02_손익계산서_20250930.txt rows=3529
+2026-01-11 01:12:26,296 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=3529
+2026-01-11 01:12:26,692 [INFO] [extract_rows_from_df] account_name_apply_start rows=888
+2026-01-11 01:12:26,838 [INFO] [extract_rows_from_df] account_name_apply_end rows=888 elapsed=0.146s
+2026-01-11 01:12:26,855 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=251
+2026-01-11 01:12:26,874 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=251 elapsed=0.019s
+2026-01-11 01:12:26,937 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=3150
+2026-01-11 01:12:27,046 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3150 elapsed=0.109s
+2026-01-11 01:12:27,415 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=3529 out_longrows=3150
+2026-01-11 01:12:27,425 [INFO] [read_txt_from_file] enter path=2020_사업보고서_02_손익계산서_연결_20250930.txt quarter=4Q
+2026-01-11 01:12:27,488 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_02_손익계산서_연결_20250930.txt
+2026-01-11 01:12:27,573 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.084s total=0.149s
+2026-01-11 01:12:27,574 [INFO] [CHECK][READ] file=2020_사업보고서_02_손익계산서_연결_20250930.txt rows=3910
+2026-01-11 01:12:27,576 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=3910
+2026-01-11 01:12:27,947 [INFO] [extract_rows_from_df] account_name_apply_start rows=1258
+2026-01-11 01:12:28,161 [INFO] [extract_rows_from_df] account_name_apply_end rows=1258 elapsed=0.214s
+2026-01-11 01:12:28,179 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=312
+2026-01-11 01:12:28,198 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=312 elapsed=0.018s
+2026-01-11 01:12:28,258 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=3463
+2026-01-11 01:12:28,387 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3372 elapsed=0.129s
+2026-01-11 01:12:28,813 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=3910 out_longrows=3372
+2026-01-11 01:12:28,822 [INFO] [read_txt_from_file] enter path=2020_사업보고서_03_포괄손익계산서_20250930.txt quarter=4Q
+2026-01-11 01:12:29,244 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_03_포괄손익계산서_20250930.txt
+2026-01-11 01:12:30,126 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.881s total=1.304s
+2026-01-11 01:12:30,127 [INFO] [CHECK][READ] file=2020_사업보고서_03_포괄손익계산서_20250930.txt rows=47809
+2026-01-11 01:12:30,138 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=47809
+2026-01-11 01:12:34,996 [INFO] [extract_rows_from_df] account_name_apply_start rows=13663
+2026-01-11 01:12:37,476 [INFO] [extract_rows_from_df] account_name_apply_end rows=13663 elapsed=2.480s
+2026-01-11 01:12:37,603 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=3417
+2026-01-11 01:12:37,724 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=3417 elapsed=0.121s
+2026-01-11 01:12:38,246 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=40848
+2026-01-11 01:12:38,661 [INFO] Input : G:\autostockG\MODELENGINE\RAW\raw_sle\raw_sle_date\sle_raw\dart_bulk\dart_bulk_origin_15_25year
+2026-01-11 01:12:38,662 [INFO] Output: G:\autostockG\MODELENGINE\RAW\raw_sle\raw_sle_date\sle_raw\dart_bulk\dart_bulk_create
+2026-01-11 01:12:38,662 [INFO] Years : 2015..2025 (11y)
+2026-01-11 01:12:39,745 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=40774 elapsed=1.499s
+2026-01-11 01:12:42,083 [INFO] [2020_4Q] ZIPs/dirs: 4
+2026-01-11 01:12:42,083 [INFO] [2020_4Q] quarter_start
+2026-01-11 01:12:42,084 [INFO] [2020_4Q] zip_start path=2020_4Q_BS_20250930030227
+2026-01-11 01:12:42,086 [INFO] [read_txt_from_file] enter path=2020_사업보고서_01_재무상태표_20250930.txt quarter=4Q
+2026-01-11 01:12:42,707 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_01_재무상태표_20250930.txt
+2026-01-11 01:12:44,204 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.496s total=2.118s
+2026-01-11 01:12:44,204 [INFO] [CHECK][READ] file=2020_사업보고서_01_재무상태표_20250930.txt rows=98285
+2026-01-11 01:12:44,220 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=98285
+2026-01-11 01:12:44,293 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=47809 out_longrows=40774
+2026-01-11 01:12:44,363 [INFO] [read_txt_from_file] enter path=2020_사업보고서_03_포괄손익계산서_연결_20250930.txt quarter=4Q
+2026-01-11 01:12:44,809 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_03_포괄손익계산서_연결_20250930.txt
+2026-01-11 01:12:45,744 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.934s total=1.380s
+2026-01-11 01:12:45,744 [INFO] [CHECK][READ] file=2020_사업보고서_03_포괄손익계산서_연결_20250930.txt rows=53253
+2026-01-11 01:12:45,762 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=53253
+2026-01-11 01:12:50,530 [INFO] [extract_rows_from_df] account_name_apply_start rows=21287
+2026-01-11 01:12:52,026 [INFO] [extract_rows_from_df] account_name_apply_start rows=38636
+2026-01-11 01:12:54,101 [INFO] [extract_rows_from_df] account_name_apply_end rows=21287 elapsed=3.572s
+2026-01-11 01:12:54,235 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=4117
+2026-01-11 01:12:54,376 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=4117 elapsed=0.141s
+2026-01-11 01:12:54,862 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=45221
+2026-01-11 01:12:56,460 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=42895 elapsed=1.599s
+2026-01-11 01:12:57,306 [INFO] [extract_rows_from_df] account_name_apply_end rows=38636 elapsed=5.281s
+2026-01-11 01:12:58,049 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=21843
+2026-01-11 01:12:59,112 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=21843 elapsed=1.063s
+2026-01-11 01:12:59,318 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=38313
+2026-01-11 01:13:00,637 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=37536 elapsed=1.319s
+2026-01-11 01:13:01,494 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=53253 out_longrows=42895
+2026-01-11 01:13:01,572 [INFO] [2020_4Q] zip_end path=2020_4Q_PL_20250930030445 elapsed=35.446s
+2026-01-11 01:13:01,573 [INFO] [build_candidates] start rows=212222
+2026-01-11 01:13:04,904 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=98285 out_longrows=37536
+2026-01-11 01:13:04,966 [INFO] [read_txt_from_file] enter path=2020_사업보고서_01_재무상태표_연결_20250930.txt quarter=4Q
+2026-01-11 01:13:05,518 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_01_재무상태표_연결_20250930.txt
+2026-01-11 01:13:06,878 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.360s total=1.912s
+2026-01-11 01:13:06,879 [INFO] [CHECK][READ] file=2020_사업보고서_01_재무상태표_연결_20250930.txt rows=87518
+2026-01-11 01:13:06,906 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=87518
+2026-01-11 01:13:07,661 [INFO] [CHECK][CAND] total_rows=194489
+2026-01-11 01:13:07,711 [INFO] [CHECK][CAND][BY_COL_ID] TOP10 bs_total_debt=13241 cis_oci=11039 bs_current_assets=9610 bs_current_liabilities=8825 cf_capex=8049 bs_liabilities=7575 bs_equity=7508 is_eps=7157 is_revenue=6012 is_net_income=5627
+2026-01-11 01:13:07,775 [INFO] [CHECK][CAND][BY_STMT_GROUP] CIS=74520 BS=70769 CF=41225 IS=5844 SCE=2131
+2026-01-11 01:13:08,044 [INFO] [CHECK][CAND][BY_SOURCE] code=135197 account_nm_loose=40479 fuzzy=13403 account_nm_strict=4588 account_nm_fallback=822
+2026-01-11 01:13:08,044 [INFO] [build_candidates] end candidates=194489
+2026-01-11 01:13:14,876 [INFO] [extract_rows_from_df] account_name_apply_start rows=34602
+2026-01-11 01:13:19,817 [INFO] [extract_rows_from_df] account_name_apply_end rows=34602 elapsed=4.941s
+2026-01-11 01:13:20,484 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=19848
+2026-01-11 01:13:21,309 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=19848 elapsed=0.826s
+2026-01-11 01:13:21,497 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=36214
+2026-01-11 01:13:22,690 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=35530 elapsed=1.193s
+2026-01-11 01:13:26,675 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=87518 out_longrows=35530
+2026-01-11 01:13:26,741 [INFO] [2020_4Q] zip_end path=2020_4Q_BS_20250930030227 elapsed=44.657s
+2026-01-11 01:13:26,741 [INFO] [2020_4Q] zip_start path=2020_4Q_CE_20250930030906
+2026-01-11 01:13:26,743 [INFO] [read_txt_from_file] enter path=2020_사업보고서_05_자본변동표_20250930.txt quarter=4Q
+2026-01-11 01:13:27,342 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_05_자본변동표_20250930.txt
+2026-01-11 01:13:28,810 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.468s total=2.068s
+2026-01-11 01:13:28,811 [INFO] [CHECK][READ] file=2020_사업보고서_05_자본변동표_20250930.txt rows=80017
+2026-01-11 01:13:28,840 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=80017
+2026-01-11 01:13:30,826 [INFO] [select_best] before rows=194489
+2026-01-11 01:13:32,784 [INFO] [select_best] after wide_rows=2204 selected_ids=79217
+2026-01-11 01:13:32,791 [INFO] [CHECK][ITER] iter=1 cand_rows=194489
+2026-01-11 01:13:32,792 [INFO] [max_iter] start iter=1 cand_rows=194489
+2026-01-11 01:13:32,792 [INFO] [build_derived_candidates] start wide_rows=2204 cand_rows=194489
+2026-01-11 01:13:32,929 [INFO] [build_derived_candidates] scope_map elapsed=0.136s
+2026-01-11 01:13:33,210 [INFO] [build_derived_candidates] fmt_map elapsed=0.281s
+2026-01-11 01:13:34,422 [INFO] [build_derived_candidates] lookup_maps elapsed=1.212s
+2026-01-11 01:13:35,658 [INFO] [extract_rows_from_df] account_name_apply_start rows=23850
+2026-01-11 01:13:35,957 [INFO] [build_derived_candidates] loop_elapsed=1.534s
+2026-01-11 01:13:35,958 [INFO] [build_derived_candidates] blocks_s bs_totals=0.098 bs_current=0.061 equity_components=0.055 scope_structural=0.106 capex_fallback=0.018 dividends_fallback=0.018 debt_fallback=0.017 cf_net=0.123 cf_cash=0.037 cf_components=0.147 tax_net=0.034 pretax=0.017 gross_profit=0.035 revenue=0.016 op_income_sga=0.031 cont_disc=0.097 oci_ci=0.141
+2026-01-11 01:13:35,958 [INFO] [build_derived_candidates] count=5892
+2026-01-11 01:13:35,958 [INFO] [build_derived_candidates] total_elapsed=3.166s
+2026-01-11 01:13:37,991 [INFO] [extract_rows_from_df] account_name_apply_end rows=23850 elapsed=2.333s
+2026-01-11 01:13:38,643 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=17145
+2026-01-11 01:13:39,331 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=17145 elapsed=0.689s
+2026-01-11 01:13:39,445 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=19827
+2026-01-11 01:13:40,089 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3426 elapsed=0.645s
+2026-01-11 01:13:40,539 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=80017 out_longrows=3426
+2026-01-11 01:13:40,551 [INFO] [read_txt_from_file] enter path=2020_사업보고서_05_자본변동표_연결_20250930.txt quarter=4Q
+2026-01-11 01:13:41,281 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_05_자본변동표_연결_20250930.txt
+2026-01-11 01:13:42,967 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.686s total=2.416s
+2026-01-11 01:13:42,967 [INFO] [CHECK][READ] file=2020_사업보고서_05_자본변동표_연결_20250930.txt rows=84262
+2026-01-11 01:13:42,988 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=84262
+2026-01-11 01:13:44,277 [INFO] [select_best] before rows=200381
+2026-01-11 01:13:46,664 [INFO] [select_best] after wide_rows=2204 selected_ids=83340
+2026-01-11 01:13:46,664 [INFO] [max_iter] end iter=1 cand_rows=200381
+2026-01-11 01:13:46,670 [INFO] [CHECK][ITER] iter=1 elapsed=13.879s
+2026-01-11 01:13:46,671 [INFO] [CHECK][ITER] iter=2 cand_rows=200381
+2026-01-11 01:13:46,671 [INFO] [max_iter] start iter=2 cand_rows=200381
+2026-01-11 01:13:46,671 [INFO] [build_derived_candidates] start wide_rows=2204 cand_rows=200381
+2026-01-11 01:13:46,799 [INFO] [build_derived_candidates] scope_map elapsed=0.127s
+2026-01-11 01:13:47,070 [INFO] [build_derived_candidates] fmt_map elapsed=0.270s
+2026-01-11 01:13:48,294 [INFO] [build_derived_candidates] lookup_maps elapsed=1.224s
+2026-01-11 01:13:49,822 [INFO] [extract_rows_from_df] account_name_apply_start rows=23655
+2026-01-11 01:13:50,025 [INFO] [build_derived_candidates] loop_elapsed=1.730s
+2026-01-11 01:13:50,026 [INFO] [build_derived_candidates] blocks_s bs_totals=0.120 bs_current=0.075 equity_components=0.041 scope_structural=0.076 capex_fallback=0.022 dividends_fallback=0.022 debt_fallback=0.021 cf_net=0.132 cf_cash=0.043 cf_components=0.212 tax_net=0.038 pretax=0.020 gross_profit=0.041 revenue=0.021 op_income_sga=0.039 cont_disc=0.113 oci_ci=0.133
+2026-01-11 01:13:50,026 [INFO] [build_derived_candidates] count=1716
+2026-01-11 01:13:50,027 [INFO] [build_derived_candidates] total_elapsed=3.355s
+2026-01-11 01:13:52,471 [INFO] [extract_rows_from_df] account_name_apply_end rows=23655 elapsed=2.649s
+2026-01-11 01:13:53,136 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=15852
+2026-01-11 01:13:53,785 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=15852 elapsed=0.649s
+2026-01-11 01:13:53,889 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=17277
+2026-01-11 01:13:54,512 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3009 elapsed=0.623s
+2026-01-11 01:13:54,876 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=84262 out_longrows=3009
+2026-01-11 01:13:54,884 [INFO] [2020_4Q] zip_end path=2020_4Q_CE_20250930030906 elapsed=28.143s
+2026-01-11 01:13:54,885 [INFO] [2020_4Q] zip_start path=2020_4Q_CF_20250930030649
+2026-01-11 01:13:54,886 [INFO] [read_txt_from_file] enter path=2020_사업보고서_04_현금흐름표_20250930.txt quarter=4Q
+2026-01-11 01:13:55,569 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_04_현금흐름표_20250930.txt
+2026-01-11 01:13:57,332 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.763s total=2.446s
+2026-01-11 01:13:57,333 [INFO] [CHECK][READ] file=2020_사업보고서_04_현금흐름표_20250930.txt rows=102900
+2026-01-11 01:13:57,368 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=102900
+2026-01-11 01:13:58,150 [INFO] [select_best] before rows=202097
+2026-01-11 01:14:00,325 [INFO] [select_best] after wide_rows=2204 selected_ids=83433
+2026-01-11 01:14:00,326 [INFO] [max_iter] end iter=2 cand_rows=202097
+2026-01-11 01:14:00,332 [INFO] [CHECK][ITER] iter=2 elapsed=13.661s
+2026-01-11 01:14:05,892 [INFO] [extract_rows_from_df] account_name_apply_start rows=41783
+2026-01-11 01:14:09,890 [INFO] [select_best] before rows=207811
+2026-01-11 01:14:12,145 [INFO] [select_best] after wide_rows=2204 selected_ids=83433
+2026-01-11 01:14:13,717 [INFO] [extract_rows_from_df] account_name_apply_end rows=41783 elapsed=7.825s
+2026-01-11 01:14:14,515 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=33895
+2026-01-11 01:14:15,965 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=33895 elapsed=1.451s
+2026-01-11 01:14:16,176 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=34615
+2026-01-11 01:14:17,374 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=23102 elapsed=1.198s
+2026-01-11 01:14:19,938 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=102900 out_longrows=23102
+2026-01-11 01:14:19,978 [INFO] [read_txt_from_file] enter path=2020_사업보고서_04_현금흐름표_연결_20250930.txt quarter=4Q
+2026-01-11 01:14:20,611 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_04_현금흐름표_연결_20250930.txt
+2026-01-11 01:14:22,396 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.785s total=2.418s
+2026-01-11 01:14:22,397 [INFO] [CHECK][READ] file=2020_사업보고서_04_현금흐름표_연결_20250930.txt rows=92980
+2026-01-11 01:14:22,426 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=92980
+2026-01-11 01:14:28,518 [INFO] [2020_4Q] saved: 2020_4Q.csv (rows=2203)
+2026-01-11 01:14:28,548 [INFO] [2024_1Q] ZIPs/dirs: 4
+2026-01-11 01:14:28,548 [INFO] [2024_1Q] quarter_start
+2026-01-11 01:14:28,671 [INFO] [2024_1Q] zip_start path=2024_1Q_BS_20250221162310
+2026-01-11 01:14:28,673 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_20250221.txt quarter=1Q
+2026-01-11 01:14:29,402 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_20250221.txt
+2026-01-11 01:14:30,004 [INFO] [extract_rows_from_df] account_name_apply_start rows=39737
+2026-01-11 01:14:31,141 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.738s total=2.468s
+2026-01-11 01:14:31,141 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_20250221.txt rows=104168
+2026-01-11 01:14:31,168 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=104168
+2026-01-11 01:14:37,533 [INFO] [extract_rows_from_df] account_name_apply_end rows=39737 elapsed=7.529s
+2026-01-11 01:14:38,258 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=32587
+2026-01-11 01:14:39,513 [INFO] [extract_rows_from_df] account_name_apply_start rows=44875
+2026-01-11 01:14:39,647 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=32587 elapsed=1.389s
+2026-01-11 01:14:39,832 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=29898
+2026-01-11 01:14:40,864 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=19428 elapsed=1.031s
+2026-01-11 01:14:43,066 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=92980 out_longrows=19428
+2026-01-11 01:14:43,105 [INFO] [2020_4Q] zip_end path=2020_4Q_CF_20250930030649 elapsed=48.220s
+2026-01-11 01:14:43,106 [INFO] [2020_4Q] zip_start path=2020_4Q_PL_20250930030445
+2026-01-11 01:14:43,107 [INFO] [read_txt_from_file] enter path=2020_사업보고서_02_손익계산서_20250930.txt quarter=4Q
+2026-01-11 01:14:43,129 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_02_손익계산서_20250930.txt
+2026-01-11 01:14:43,210 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.080s total=0.103s
+2026-01-11 01:14:43,210 [INFO] [CHECK][READ] file=2020_사업보고서_02_손익계산서_20250930.txt rows=3529
+2026-01-11 01:14:43,230 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=3529
+2026-01-11 01:14:43,603 [INFO] [extract_rows_from_df] account_name_apply_start rows=888
+2026-01-11 01:14:43,763 [INFO] [extract_rows_from_df] account_name_apply_end rows=888 elapsed=0.160s
+2026-01-11 01:14:43,784 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=251
+2026-01-11 01:14:43,801 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=251 elapsed=0.017s
+2026-01-11 01:14:43,875 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=3150
+2026-01-11 01:14:44,011 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3150 elapsed=0.135s
+2026-01-11 01:14:44,438 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=3529 out_longrows=3150
+2026-01-11 01:14:44,449 [INFO] [read_txt_from_file] enter path=2020_사업보고서_02_손익계산서_연결_20250930.txt quarter=4Q
+2026-01-11 01:14:44,473 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_02_손익계산서_연결_20250930.txt
+2026-01-11 01:14:44,551 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.077s total=0.102s
+2026-01-11 01:14:44,551 [INFO] [CHECK][READ] file=2020_사업보고서_02_손익계산서_연결_20250930.txt rows=3910
+2026-01-11 01:14:44,553 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=3910
+2026-01-11 01:14:44,964 [INFO] [extract_rows_from_df] account_name_apply_start rows=1258
+2026-01-11 01:14:45,185 [INFO] [extract_rows_from_df] account_name_apply_end rows=1258 elapsed=0.222s
+2026-01-11 01:14:45,204 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=312
+2026-01-11 01:14:45,220 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=312 elapsed=0.016s
+2026-01-11 01:14:45,282 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=3463
+2026-01-11 01:14:45,415 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3372 elapsed=0.133s
+2026-01-11 01:14:45,637 [INFO] [extract_rows_from_df] account_name_apply_end rows=44875 elapsed=6.125s
+2026-01-11 01:14:45,809 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=3910 out_longrows=3372
+2026-01-11 01:14:45,818 [INFO] [read_txt_from_file] enter path=2020_사업보고서_03_포괄손익계산서_20250930.txt quarter=4Q
+2026-01-11 01:14:46,140 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_03_포괄손익계산서_20250930.txt
+2026-01-11 01:14:46,408 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=25190
+2026-01-11 01:14:46,996 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.855s total=1.177s
+2026-01-11 01:14:46,996 [INFO] [CHECK][READ] file=2020_사업보고서_03_포괄손익계산서_20250930.txt rows=47809
+2026-01-11 01:14:47,004 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=47809
+2026-01-11 01:14:47,688 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=25190 elapsed=1.280s
+2026-01-11 01:14:47,928 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=44830
+2026-01-11 01:14:49,472 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=43965 elapsed=1.544s
+2026-01-11 01:14:51,375 [INFO] [extract_rows_from_df] account_name_apply_start rows=13663
+2026-01-11 01:14:54,051 [INFO] [extract_rows_from_df] account_name_apply_end rows=13663 elapsed=2.677s
+2026-01-11 01:14:54,179 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=3417
+2026-01-11 01:14:54,289 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=3417 elapsed=0.110s
+2026-01-11 01:14:54,514 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=104168 out_longrows=43965
+2026-01-11 01:14:54,619 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_금융기타_20250221.txt quarter=1Q
+2026-01-11 01:14:54,671 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_금융기타_20250221.txt
+2026-01-11 01:14:54,719 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.047s total=0.101s
+2026-01-11 01:14:54,720 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_금융기타_20250221.txt rows=2208
+2026-01-11 01:14:54,743 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=2208
+2026-01-11 01:14:54,820 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=40848
+2026-01-11 01:14:54,975 [INFO] [extract_rows_from_df] account_name_apply_start rows=875
+2026-01-11 01:14:55,114 [INFO] [extract_rows_from_df] account_name_apply_end rows=875 elapsed=0.139s
+2026-01-11 01:14:55,138 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=598
+2026-01-11 01:14:55,168 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=598 elapsed=0.030s
+2026-01-11 01:14:55,183 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=846
+2026-01-11 01:14:55,213 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=773 elapsed=0.030s
+2026-01-11 01:14:55,341 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=2208 out_longrows=773
+2026-01-11 01:14:55,344 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_금융기타_연결_20250221.txt quarter=1Q
+2026-01-11 01:14:55,390 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_금융기타_연결_20250221.txt
+2026-01-11 01:14:55,433 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.042s total=0.089s
+2026-01-11 01:14:55,433 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_금융기타_연결_20250221.txt rows=1869
+2026-01-11 01:14:55,434 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1869
+2026-01-11 01:14:55,655 [INFO] [extract_rows_from_df] account_name_apply_start rows=728
+2026-01-11 01:14:55,759 [INFO] [extract_rows_from_df] account_name_apply_end rows=728 elapsed=0.104s
+2026-01-11 01:14:55,782 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=499
+2026-01-11 01:14:55,810 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=499 elapsed=0.029s
+2026-01-11 01:14:55,824 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=722
+2026-01-11 01:14:55,850 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=647 elapsed=0.027s
+2026-01-11 01:14:55,961 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1869 out_longrows=647
+2026-01-11 01:14:55,963 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_보험_20250221.txt quarter=1Q
+2026-01-11 01:14:56,001 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_보험_20250221.txt
+2026-01-11 01:14:56,027 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.026s total=0.064s
+2026-01-11 01:14:56,028 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_보험_20250221.txt rows=888
+2026-01-11 01:14:56,029 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=888
+2026-01-11 01:14:56,164 [INFO] [extract_rows_from_df] account_name_apply_start rows=432
+2026-01-11 01:14:56,177 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=40774 elapsed=1.357s
+2026-01-11 01:14:56,229 [INFO] [extract_rows_from_df] account_name_apply_end rows=432 elapsed=0.065s
+2026-01-11 01:14:56,246 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=324
+2026-01-11 01:14:56,266 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=324 elapsed=0.020s
+2026-01-11 01:14:56,283 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=245
+2026-01-11 01:14:56,294 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=198 elapsed=0.010s
+2026-01-11 01:14:56,349 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=888 out_longrows=198
+2026-01-11 01:14:56,350 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_보험_연결_20250221.txt quarter=1Q
+2026-01-11 01:14:56,388 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_보험_연결_20250221.txt
+2026-01-11 01:14:56,408 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.020s total=0.058s
+2026-01-11 01:14:56,409 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_보험_연결_20250221.txt rows=798
+2026-01-11 01:14:56,410 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=798
+2026-01-11 01:14:56,528 [INFO] [extract_rows_from_df] account_name_apply_start rows=376
+2026-01-11 01:14:56,588 [INFO] [extract_rows_from_df] account_name_apply_end rows=376 elapsed=0.060s
+2026-01-11 01:14:56,604 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=282
+2026-01-11 01:14:56,622 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=282 elapsed=0.018s
+2026-01-11 01:14:56,639 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=237
+2026-01-11 01:14:56,650 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=198 elapsed=0.011s
+2026-01-11 01:14:56,708 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=798 out_longrows=198
+2026-01-11 01:14:56,709 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_연결_20250221.txt quarter=1Q
+2026-01-11 01:14:57,376 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_연결_20250221.txt
+2026-01-11 01:14:58,963 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.587s total=2.255s
+2026-01-11 01:14:58,964 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_연결_20250221.txt rows=91991
+2026-01-11 01:14:58,978 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=91991
+2026-01-11 01:15:00,715 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=47809 out_longrows=40774
+2026-01-11 01:15:00,783 [INFO] [read_txt_from_file] enter path=2020_사업보고서_03_포괄손익계산서_연결_20250930.txt quarter=4Q
+2026-01-11 01:15:01,181 [INFO] [read_txt_from_file] c_engine_start path=2020_사업보고서_03_포괄손익계산서_연결_20250930.txt
+2026-01-11 01:15:02,081 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.899s total=1.297s
+2026-01-11 01:15:02,081 [INFO] [CHECK][READ] file=2020_사업보고서_03_포괄손익계산서_연결_20250930.txt rows=53253
+2026-01-11 01:15:02,100 [INFO] [extract_rows_from_df] start quarter=4Q rows_in=53253
+2026-01-11 01:15:06,494 [INFO] [extract_rows_from_df] account_name_apply_start rows=39721
+2026-01-11 01:15:07,018 [INFO] [extract_rows_from_df] account_name_apply_start rows=21287
+2026-01-11 01:15:10,767 [INFO] [extract_rows_from_df] account_name_apply_end rows=21287 elapsed=3.749s
+2026-01-11 01:15:10,905 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=4117
+2026-01-11 01:15:11,037 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=4117 elapsed=0.133s
+2026-01-11 01:15:11,505 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=45221
+2026-01-11 01:15:12,007 [INFO] [extract_rows_from_df] account_name_apply_end rows=39721 elapsed=5.514s
+2026-01-11 01:15:12,702 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=22742
+2026-01-11 01:15:13,125 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=42895 elapsed=1.621s
+2026-01-11 01:15:13,744 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=22742 elapsed=1.043s
+2026-01-11 01:15:13,983 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=41009
+2026-01-11 01:15:15,474 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=40215 elapsed=1.490s
+2026-01-11 01:15:18,167 [INFO] [CHECK][EXTRACT] quarter=4Q in_rows=53253 out_longrows=42895
+2026-01-11 01:15:18,247 [INFO] [2020_4Q] zip_end path=2020_4Q_PL_20250930030445 elapsed=35.141s
+2026-01-11 01:15:18,248 [INFO] [build_candidates] start rows=212222
+2026-01-11 01:15:20,538 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=91991 out_longrows=40215
+2026-01-11 01:15:20,614 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_은행_20250221.txt quarter=1Q
+2026-01-11 01:15:20,656 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_은행_20250221.txt
+2026-01-11 01:15:20,676 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.019s total=0.062s
+2026-01-11 01:15:20,676 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_은행_20250221.txt rows=499
+2026-01-11 01:15:20,700 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=499
+2026-01-11 01:15:20,811 [INFO] [extract_rows_from_df] account_name_apply_start rows=173
+2026-01-11 01:15:20,847 [INFO] [extract_rows_from_df] account_name_apply_end rows=173 elapsed=0.036s
+2026-01-11 01:15:20,860 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=122
+2026-01-11 01:15:20,875 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=122 elapsed=0.016s
+2026-01-11 01:15:20,887 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=161
+2026-01-11 01:15:20,897 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=137 elapsed=0.009s
+2026-01-11 01:15:20,956 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=499 out_longrows=137
+2026-01-11 01:15:20,959 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_은행_연결_20250221.txt quarter=1Q
+2026-01-11 01:15:20,996 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_은행_연결_20250221.txt
+2026-01-11 01:15:21,015 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.019s total=0.056s
+2026-01-11 01:15:21,016 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_은행_연결_20250221.txt rows=479
+2026-01-11 01:15:21,017 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=479
+2026-01-11 01:15:21,123 [INFO] [extract_rows_from_df] account_name_apply_start rows=163
+2026-01-11 01:15:21,159 [INFO] [extract_rows_from_df] account_name_apply_end rows=163 elapsed=0.036s
+2026-01-11 01:15:21,172 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=115
+2026-01-11 01:15:21,185 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=115 elapsed=0.014s
+2026-01-11 01:15:21,200 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=170
+2026-01-11 01:15:21,215 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=149 elapsed=0.014s
+2026-01-11 01:15:21,292 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=479 out_longrows=149
+2026-01-11 01:15:21,293 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_증권_20250221.txt quarter=1Q
+2026-01-11 01:15:21,338 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_증권_20250221.txt
+2026-01-11 01:15:21,377 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.038s total=0.084s
+2026-01-11 01:15:21,378 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_증권_20250221.txt rows=932
+2026-01-11 01:15:21,379 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=932
+2026-01-11 01:15:21,549 [INFO] [extract_rows_from_df] account_name_apply_start rows=346
+2026-01-11 01:15:21,608 [INFO] [extract_rows_from_df] account_name_apply_end rows=346 elapsed=0.059s
+2026-01-11 01:15:21,624 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=245
+2026-01-11 01:15:21,642 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=245 elapsed=0.018s
+2026-01-11 01:15:21,660 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=351
+2026-01-11 01:15:21,676 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=295 elapsed=0.015s
+2026-01-11 01:15:21,807 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=932 out_longrows=295
+2026-01-11 01:15:21,809 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_증권_연결_20250221.txt quarter=1Q
+2026-01-11 01:15:21,866 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_증권_연결_20250221.txt
+2026-01-11 01:15:21,905 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.039s total=0.097s
+2026-01-11 01:15:21,906 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_증권_연결_20250221.txt rows=892
+2026-01-11 01:15:21,908 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=892
+2026-01-11 01:15:22,118 [INFO] [extract_rows_from_df] account_name_apply_start rows=332
+2026-01-11 01:15:22,201 [INFO] [extract_rows_from_df] account_name_apply_end rows=332 elapsed=0.083s
+2026-01-11 01:15:22,225 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=244
+2026-01-11 01:15:22,256 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=244 elapsed=0.031s
+2026-01-11 01:15:22,273 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=352
+2026-01-11 01:15:22,302 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=305 elapsed=0.029s
+2026-01-11 01:15:22,383 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=892 out_longrows=305
+2026-01-11 01:15:22,384 [INFO] [2024_1Q] zip_end path=2024_1Q_BS_20250221162310 elapsed=53.713s
+2026-01-11 01:15:22,385 [INFO] [2024_1Q] zip_start path=2024_1Q_CE_20250221215251
+2026-01-11 01:15:22,386 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_20250221.txt quarter=1Q
+2026-01-11 01:15:22,901 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_20250221.txt
+2026-01-11 01:15:24,251 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.349s total=1.865s
+2026-01-11 01:15:24,251 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_20250221.txt rows=64051
+2026-01-11 01:15:24,264 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=64051
+2026-01-11 01:15:25,010 [INFO] [CHECK][CAND] total_rows=194489
+2026-01-11 01:15:25,088 [INFO] [CHECK][CAND][BY_COL_ID] TOP10 bs_total_debt=13241 cis_oci=11039 bs_current_assets=9610 bs_current_liabilities=8825 cf_capex=8049 bs_liabilities=7575 bs_equity=7508 is_eps=7157 is_revenue=6012 is_net_income=5627
+2026-01-11 01:15:25,201 [INFO] [CHECK][CAND][BY_STMT_GROUP] CIS=74520 BS=70769 CF=41225 IS=5844 SCE=2131
+2026-01-11 01:15:25,600 [INFO] [CHECK][CAND][BY_SOURCE] code=135197 account_nm_loose=40479 fuzzy=13403 account_nm_strict=4588 account_nm_fallback=822
+2026-01-11 01:15:25,601 [INFO] [build_candidates] end candidates=194489
+2026-01-11 01:15:29,923 [INFO] [extract_rows_from_df] account_name_apply_start rows=10361
+2026-01-11 01:15:31,159 [INFO] [extract_rows_from_df] account_name_apply_end rows=10361 elapsed=1.236s
+2026-01-11 01:15:31,420 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=6316
+2026-01-11 01:15:31,664 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=6316 elapsed=0.244s
+2026-01-11 01:15:31,793 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=26057
+2026-01-11 01:15:32,755 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3151 elapsed=0.962s
+2026-01-11 01:15:33,133 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=64051 out_longrows=3151
+2026-01-11 01:15:33,140 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_금융기타_20250221.txt quarter=1Q
+2026-01-11 01:15:33,192 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_금융기타_20250221.txt
+2026-01-11 01:15:33,253 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.060s total=0.113s
+2026-01-11 01:15:33,253 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_금융기타_20250221.txt rows=2902
+2026-01-11 01:15:33,263 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=2902
+2026-01-11 01:15:33,571 [INFO] [extract_rows_from_df] account_name_apply_start rows=748
+2026-01-11 01:15:33,665 [INFO] [extract_rows_from_df] account_name_apply_end rows=748 elapsed=0.094s
+2026-01-11 01:15:33,691 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=542
+2026-01-11 01:15:33,725 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=542 elapsed=0.034s
+2026-01-11 01:15:33,742 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=1440
+2026-01-11 01:15:33,794 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=319 elapsed=0.052s
+2026-01-11 01:15:33,868 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=2902 out_longrows=319
+2026-01-11 01:15:33,869 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_금융기타_연결_20250221.txt quarter=1Q
+2026-01-11 01:15:33,933 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_금융기타_연결_20250221.txt
+2026-01-11 01:15:34,015 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.081s total=0.146s
+2026-01-11 01:15:34,016 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_금융기타_연결_20250221.txt rows=4248
+2026-01-11 01:15:34,017 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=4248
+2026-01-11 01:15:34,454 [INFO] [extract_rows_from_df] account_name_apply_start rows=1244
+2026-01-11 01:15:34,603 [INFO] [extract_rows_from_df] account_name_apply_end rows=1244 elapsed=0.149s
+2026-01-11 01:15:34,641 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=797
+2026-01-11 01:15:34,682 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=797 elapsed=0.041s
+2026-01-11 01:15:34,718 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=1700
+2026-01-11 01:15:34,777 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=429 elapsed=0.059s
+2026-01-11 01:15:34,870 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=4248 out_longrows=429
+2026-01-11 01:15:34,871 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_보험_20250221.txt quarter=1Q
+2026-01-11 01:15:34,929 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_보험_20250221.txt
+2026-01-11 01:15:34,973 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.044s total=0.102s
+2026-01-11 01:15:34,974 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_보험_20250221.txt rows=2325
+2026-01-11 01:15:34,975 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=2325
+2026-01-11 01:15:35,267 [INFO] [extract_rows_from_df] account_name_apply_start rows=636
+2026-01-11 01:15:35,356 [INFO] [extract_rows_from_df] account_name_apply_end rows=636 elapsed=0.090s
+2026-01-11 01:15:35,378 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=323
+2026-01-11 01:15:35,397 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=323 elapsed=0.019s
+2026-01-11 01:15:35,418 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=777
+2026-01-11 01:15:35,449 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=175 elapsed=0.030s
+2026-01-11 01:15:35,507 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=2325 out_longrows=175
+2026-01-11 01:15:35,509 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_보험_연결_20250221.txt quarter=1Q
+2026-01-11 01:15:35,558 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_보험_연결_20250221.txt
+2026-01-11 01:15:35,616 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.058s total=0.108s
+2026-01-11 01:15:35,617 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_보험_연결_20250221.txt rows=2733
+2026-01-11 01:15:35,618 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=2733
+2026-01-11 01:15:35,934 [INFO] [extract_rows_from_df] account_name_apply_start rows=813
+2026-01-11 01:15:36,030 [INFO] [extract_rows_from_df] account_name_apply_end rows=813 elapsed=0.096s
+2026-01-11 01:15:36,056 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=383
+2026-01-11 01:15:36,075 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=383 elapsed=0.019s
+2026-01-11 01:15:36,098 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=844
+2026-01-11 01:15:36,129 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=214 elapsed=0.031s
+2026-01-11 01:15:36,191 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=2733 out_longrows=214
+2026-01-11 01:15:36,192 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_연결_20250221.txt quarter=1Q
+2026-01-11 01:15:36,825 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_연결_20250221.txt
+2026-01-11 01:15:38,272 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.446s total=2.080s
+2026-01-11 01:15:38,272 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_연결_20250221.txt rows=74511
+2026-01-11 01:15:38,286 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=74511
+2026-01-11 01:15:44,885 [INFO] [extract_rows_from_df] account_name_apply_start rows=13428
+2026-01-11 01:15:46,390 [INFO] [extract_rows_from_df] account_name_apply_end rows=13428 elapsed=1.506s
+2026-01-11 01:15:46,707 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=7999
+2026-01-11 01:15:46,956 [INFO] [select_best] before rows=194489
+2026-01-11 01:15:46,998 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=7999 elapsed=0.292s
+2026-01-11 01:15:47,133 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=26102
+2026-01-11 01:15:48,013 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3507 elapsed=0.879s
+2026-01-11 01:15:48,459 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=74511 out_longrows=3507
+2026-01-11 01:15:48,466 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_은행_20250221.txt quarter=1Q
+2026-01-11 01:15:48,514 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_은행_20250221.txt
+2026-01-11 01:15:48,546 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.031s total=0.080s
+2026-01-11 01:15:48,546 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_은행_20250221.txt rows=979
+2026-01-11 01:15:48,555 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=979
+2026-01-11 01:15:48,708 [INFO] [extract_rows_from_df] account_name_apply_start rows=405
+2026-01-11 01:15:48,766 [INFO] [extract_rows_from_df] account_name_apply_end rows=405 elapsed=0.058s
+2026-01-11 01:15:48,782 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=296
+2026-01-11 01:15:48,798 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=296 elapsed=0.016s
+2026-01-11 01:15:48,818 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=460
+2026-01-11 01:15:48,839 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=145 elapsed=0.021s
+2026-01-11 01:15:48,892 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=979 out_longrows=145
+2026-01-11 01:15:48,893 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_은행_연결_20250221.txt quarter=1Q
+2026-01-11 01:15:48,900 [INFO] [select_best] after wide_rows=2204 selected_ids=79217
+2026-01-11 01:15:48,906 [INFO] [CHECK][ITER] iter=1 cand_rows=194489
+2026-01-11 01:15:48,906 [INFO] [max_iter] start iter=1 cand_rows=194489
+2026-01-11 01:15:48,907 [INFO] [build_derived_candidates] start wide_rows=2204 cand_rows=194489
+2026-01-11 01:15:48,937 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_은행_연결_20250221.txt
+2026-01-11 01:15:48,969 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.032s total=0.076s
+2026-01-11 01:15:48,970 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_은행_연결_20250221.txt rows=1311
+2026-01-11 01:15:48,971 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1311
+2026-01-11 01:15:49,032 [INFO] [build_derived_candidates] scope_map elapsed=0.125s
+2026-01-11 01:15:49,155 [INFO] [extract_rows_from_df] account_name_apply_start rows=512
+2026-01-11 01:15:49,222 [INFO] [extract_rows_from_df] account_name_apply_end rows=512 elapsed=0.067s
+2026-01-11 01:15:49,242 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=335
+2026-01-11 01:15:49,260 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=335 elapsed=0.018s
+2026-01-11 01:15:49,272 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=541
+2026-01-11 01:15:49,290 [INFO] [build_derived_candidates] fmt_map elapsed=0.257s
+2026-01-11 01:15:49,294 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=182 elapsed=0.022s
+2026-01-11 01:15:49,358 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1311 out_longrows=182
+2026-01-11 01:15:49,359 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_증권_20250221.txt quarter=1Q
+2026-01-11 01:15:49,406 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_증권_20250221.txt
+2026-01-11 01:15:49,442 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.036s total=0.083s
+2026-01-11 01:15:49,443 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_증권_20250221.txt rows=1437
+2026-01-11 01:15:49,444 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1437
+2026-01-11 01:15:49,642 [INFO] [extract_rows_from_df] account_name_apply_start rows=627
+2026-01-11 01:15:49,737 [INFO] [extract_rows_from_df] account_name_apply_end rows=627 elapsed=0.095s
+2026-01-11 01:15:49,763 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=363
+2026-01-11 01:15:49,785 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=363 elapsed=0.022s
+2026-01-11 01:15:49,800 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=756
+2026-01-11 01:15:49,832 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=169 elapsed=0.032s
+2026-01-11 01:15:49,890 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1437 out_longrows=169
+2026-01-11 01:15:49,891 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_증권_연결_20250221.txt quarter=1Q
+2026-01-11 01:15:49,940 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_증권_연결_20250221.txt
+2026-01-11 01:15:49,988 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.047s total=0.096s
+2026-01-11 01:15:49,988 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_증권_연결_20250221.txt rows=2228
+2026-01-11 01:15:49,989 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=2228
+2026-01-11 01:15:50,268 [INFO] [extract_rows_from_df] account_name_apply_start rows=876
+2026-01-11 01:15:50,371 [INFO] [extract_rows_from_df] account_name_apply_end rows=876 elapsed=0.103s
+2026-01-11 01:15:50,399 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=490
+2026-01-11 01:15:50,421 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=490 elapsed=0.021s
+2026-01-11 01:15:50,436 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=940
+2026-01-11 01:15:50,472 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=212 elapsed=0.035s
+2026-01-11 01:15:50,516 [INFO] [build_derived_candidates] lookup_maps elapsed=1.226s
+2026-01-11 01:15:50,537 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=2228 out_longrows=212
+2026-01-11 01:15:50,538 [INFO] [2024_1Q] zip_end path=2024_1Q_CE_20250221215251 elapsed=28.153s
+2026-01-11 01:15:50,539 [INFO] [2024_1Q] zip_start path=2024_1Q_CF_20250221200607
+2026-01-11 01:15:50,540 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_20250221.txt quarter=1Q
+2026-01-11 01:15:51,211 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_20250221.txt
+2026-01-11 01:15:52,426 [INFO] [build_derived_candidates] loop_elapsed=1.910s
+2026-01-11 01:15:52,427 [INFO] [build_derived_candidates] blocks_s bs_totals=0.121 bs_current=0.075 equity_components=0.069 scope_structural=0.135 capex_fallback=0.025 dividends_fallback=0.022 debt_fallback=0.021 cf_net=0.155 cf_cash=0.045 cf_components=0.185 tax_net=0.043 pretax=0.021 gross_profit=0.046 revenue=0.021 op_income_sga=0.039 cont_disc=0.122 oci_ci=0.175
+2026-01-11 01:15:52,428 [INFO] [build_derived_candidates] count=5892
+2026-01-11 01:15:52,428 [INFO] [build_derived_candidates] total_elapsed=3.522s
+2026-01-11 01:15:52,867 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.655s total=2.327s
+2026-01-11 01:15:52,868 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_20250221.txt rows=88616
+2026-01-11 01:15:52,882 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=88616
+2026-01-11 01:16:00,532 [INFO] [extract_rows_from_df] account_name_apply_start rows=29222
+2026-01-11 01:16:00,852 [INFO] [select_best] before rows=200381
+2026-01-11 01:16:03,132 [INFO] [select_best] after wide_rows=2204 selected_ids=83340
+2026-01-11 01:16:03,133 [INFO] [max_iter] end iter=1 cand_rows=200381
+2026-01-11 01:16:03,138 [INFO] [CHECK][ITER] iter=1 elapsed=14.233s
+2026-01-11 01:16:03,139 [INFO] [CHECK][ITER] iter=2 cand_rows=200381
+2026-01-11 01:16:03,139 [INFO] [max_iter] start iter=2 cand_rows=200381
+2026-01-11 01:16:03,139 [INFO] [build_derived_candidates] start wide_rows=2204 cand_rows=200381
+2026-01-11 01:16:03,273 [INFO] [build_derived_candidates] scope_map elapsed=0.133s
+2026-01-11 01:16:03,549 [INFO] [build_derived_candidates] fmt_map elapsed=0.275s
+2026-01-11 01:16:04,812 [INFO] [build_derived_candidates] lookup_maps elapsed=1.263s
+2026-01-11 01:16:05,985 [INFO] [extract_rows_from_df] account_name_apply_end rows=29222 elapsed=5.454s
+2026-01-11 01:16:06,487 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=23968
+2026-01-11 01:16:06,638 [INFO] [build_derived_candidates] loop_elapsed=1.826s
+2026-01-11 01:16:06,639 [INFO] [build_derived_candidates] blocks_s bs_totals=0.126 bs_current=0.078 equity_components=0.042 scope_structural=0.079 capex_fallback=0.025 dividends_fallback=0.023 debt_fallback=0.022 cf_net=0.141 cf_cash=0.045 cf_components=0.223 tax_net=0.040 pretax=0.021 gross_profit=0.046 revenue=0.021 op_income_sga=0.041 cont_disc=0.117 oci_ci=0.140
+2026-01-11 01:16:06,639 [INFO] [build_derived_candidates] count=1716
+2026-01-11 01:16:06,640 [INFO] [build_derived_candidates] total_elapsed=3.500s
+2026-01-11 01:16:07,518 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=23968 elapsed=1.031s
+2026-01-11 01:16:07,700 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=34457
+2026-01-11 01:16:08,909 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=24225 elapsed=1.208s
+2026-01-11 01:16:11,724 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=88616 out_longrows=24225
+2026-01-11 01:16:11,777 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_금융기타_20250221.txt quarter=1Q
+2026-01-11 01:16:11,844 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_금융기타_20250221.txt
+2026-01-11 01:16:11,920 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.075s total=0.143s
+2026-01-11 01:16:11,920 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_금융기타_20250221.txt rows=3045
+2026-01-11 01:16:11,941 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=3045
+2026-01-11 01:16:12,273 [INFO] [extract_rows_from_df] account_name_apply_start rows=1048
+2026-01-11 01:16:12,494 [INFO] [extract_rows_from_df] account_name_apply_end rows=1048 elapsed=0.221s
+2026-01-11 01:16:12,524 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=774
+2026-01-11 01:16:12,561 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=774 elapsed=0.038s
+2026-01-11 01:16:12,583 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=1085
+2026-01-11 01:16:12,621 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=734 elapsed=0.039s
+2026-01-11 01:16:12,734 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=3045 out_longrows=734
+2026-01-11 01:16:12,737 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_금융기타_연결_20250221.txt quarter=1Q
+2026-01-11 01:16:12,788 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_금융기타_연결_20250221.txt
+2026-01-11 01:16:12,856 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.067s total=0.119s
+2026-01-11 01:16:12,857 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_금융기타_연결_20250221.txt rows=2913
+2026-01-11 01:16:12,858 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=2913
+2026-01-11 01:16:13,165 [INFO] [extract_rows_from_df] account_name_apply_start rows=1023
+2026-01-11 01:16:13,359 [INFO] [extract_rows_from_df] account_name_apply_end rows=1023 elapsed=0.194s
+2026-01-11 01:16:13,389 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=744
+2026-01-11 01:16:13,434 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=744 elapsed=0.045s
+2026-01-11 01:16:13,451 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=978
+2026-01-11 01:16:13,486 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=631 elapsed=0.036s
+2026-01-11 01:16:13,600 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=2913 out_longrows=631
+2026-01-11 01:16:13,602 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_보험_20250221.txt quarter=1Q
+2026-01-11 01:16:13,644 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_보험_20250221.txt
+2026-01-11 01:16:13,675 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.030s total=0.073s
+2026-01-11 01:16:13,675 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_보험_20250221.txt rows=953
+2026-01-11 01:16:13,677 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=953
+2026-01-11 01:16:13,826 [INFO] [extract_rows_from_df] account_name_apply_start rows=256
+2026-01-11 01:16:13,888 [INFO] [extract_rows_from_df] account_name_apply_end rows=256 elapsed=0.062s
+2026-01-11 01:16:13,904 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=201
+2026-01-11 01:16:13,918 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=201 elapsed=0.015s
+2026-01-11 01:16:13,945 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=355
+2026-01-11 01:16:13,960 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=236 elapsed=0.015s
+2026-01-11 01:16:14,026 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=953 out_longrows=236
+2026-01-11 01:16:14,027 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_보험_연결_20250221.txt quarter=1Q
+2026-01-11 01:16:14,069 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_보험_연결_20250221.txt
+2026-01-11 01:16:14,099 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.030s total=0.072s
+2026-01-11 01:16:14,100 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_보험_연결_20250221.txt rows=820
+2026-01-11 01:16:14,101 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=820
+2026-01-11 01:16:14,235 [INFO] [extract_rows_from_df] account_name_apply_start rows=237
+2026-01-11 01:16:14,293 [INFO] [extract_rows_from_df] account_name_apply_end rows=237 elapsed=0.057s
+2026-01-11 01:16:14,306 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=179
+2026-01-11 01:16:14,320 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=179 elapsed=0.014s
+2026-01-11 01:16:14,345 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=312
+2026-01-11 01:16:14,358 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=204 elapsed=0.013s
+2026-01-11 01:16:14,429 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=820 out_longrows=204
+2026-01-11 01:16:14,431 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_연결_20250221.txt quarter=1Q
+2026-01-11 01:16:14,739 [INFO] [select_best] before rows=202097
+2026-01-11 01:16:15,106 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_연결_20250221.txt
+2026-01-11 01:16:16,580 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.473s total=2.149s
+2026-01-11 01:16:16,581 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_연결_20250221.txt rows=79733
+2026-01-11 01:16:16,593 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=79733
+2026-01-11 01:16:17,118 [INFO] [select_best] after wide_rows=2204 selected_ids=83433
+2026-01-11 01:16:17,119 [INFO] [max_iter] end iter=2 cand_rows=202097
+2026-01-11 01:16:17,125 [INFO] [CHECK][ITER] iter=2 elapsed=13.986s
+2026-01-11 01:16:23,583 [INFO] [extract_rows_from_df] account_name_apply_start rows=27747
+2026-01-11 01:16:27,031 [INFO] [select_best] before rows=207811
+2026-01-11 01:16:28,859 [INFO] [extract_rows_from_df] account_name_apply_end rows=27747 elapsed=5.276s
+2026-01-11 01:16:29,269 [INFO] [select_best] after wide_rows=2204 selected_ids=83433
+2026-01-11 01:16:29,354 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=22843
+2026-01-11 01:16:30,366 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=22843 elapsed=1.013s
+2026-01-11 01:16:30,535 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=29466
+2026-01-11 01:16:31,596 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=19966 elapsed=1.061s
+2026-01-11 01:16:34,235 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=79733 out_longrows=19966
+2026-01-11 01:16:34,273 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_은행_20250221.txt quarter=1Q
+2026-01-11 01:16:34,315 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_은행_20250221.txt
+2026-01-11 01:16:34,343 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.028s total=0.070s
+2026-01-11 01:16:34,344 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_은행_20250221.txt rows=768
+2026-01-11 01:16:34,365 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=768
+2026-01-11 01:16:34,499 [INFO] [extract_rows_from_df] account_name_apply_start rows=308
+2026-01-11 01:16:34,572 [INFO] [extract_rows_from_df] account_name_apply_end rows=308 elapsed=0.074s
+2026-01-11 01:16:34,591 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=224
+2026-01-11 01:16:34,613 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=224 elapsed=0.022s
+2026-01-11 01:16:34,633 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=296
+2026-01-11 01:16:34,647 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=184 elapsed=0.014s
+2026-01-11 01:16:34,704 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=768 out_longrows=184
+2026-01-11 01:16:34,706 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_은행_연결_20250221.txt quarter=1Q
+2026-01-11 01:16:34,756 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_은행_연결_20250221.txt
+2026-01-11 01:16:34,777 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.021s total=0.071s
+2026-01-11 01:16:34,778 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_은행_연결_20250221.txt rows=722
+2026-01-11 01:16:34,779 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=722
+2026-01-11 01:16:34,919 [INFO] [extract_rows_from_df] account_name_apply_start rows=299
+2026-01-11 01:16:34,990 [INFO] [extract_rows_from_df] account_name_apply_end rows=299 elapsed=0.071s
+2026-01-11 01:16:35,006 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=214
+2026-01-11 01:16:35,022 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=214 elapsed=0.017s
+2026-01-11 01:16:35,044 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=275
+2026-01-11 01:16:35,057 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=169 elapsed=0.013s
+2026-01-11 01:16:35,127 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=722 out_longrows=169
+2026-01-11 01:16:35,128 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_증권_20250221.txt quarter=1Q
+2026-01-11 01:16:35,175 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_증권_20250221.txt
+2026-01-11 01:16:35,216 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.041s total=0.088s
+2026-01-11 01:16:35,217 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_증권_20250221.txt rows=1462
+2026-01-11 01:16:35,218 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1462
+2026-01-11 01:16:35,406 [INFO] [extract_rows_from_df] account_name_apply_start rows=505
+2026-01-11 01:16:35,507 [INFO] [extract_rows_from_df] account_name_apply_end rows=505 elapsed=0.102s
+2026-01-11 01:16:35,527 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=382
+2026-01-11 01:16:35,552 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=382 elapsed=0.024s
+2026-01-11 01:16:35,576 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=511
+2026-01-11 01:16:35,597 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=304 elapsed=0.021s
+2026-01-11 01:16:35,669 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1462 out_longrows=304
+2026-01-11 01:16:35,670 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_증권_연결_20250221.txt quarter=1Q
+2026-01-11 01:16:35,717 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_증권_연결_20250221.txt
+2026-01-11 01:16:35,760 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.042s total=0.090s
+2026-01-11 01:16:35,761 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_증권_연결_20250221.txt rows=1442
+2026-01-11 01:16:35,762 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1442
+2026-01-11 01:16:35,942 [INFO] [extract_rows_from_df] account_name_apply_start rows=512
+2026-01-11 01:16:36,055 [INFO] [extract_rows_from_df] account_name_apply_end rows=512 elapsed=0.113s
+2026-01-11 01:16:36,074 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=384
+2026-01-11 01:16:36,096 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=384 elapsed=0.022s
+2026-01-11 01:16:36,117 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=463
+2026-01-11 01:16:36,135 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=275 elapsed=0.018s
+2026-01-11 01:16:36,205 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1442 out_longrows=275
+2026-01-11 01:16:36,206 [INFO] [2024_1Q] zip_end path=2024_1Q_CF_20250221200607 elapsed=45.668s
+2026-01-11 01:16:36,207 [INFO] [2024_1Q] zip_start path=2024_1Q_PL_20250221181911
+2026-01-11 01:16:36,208 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_02_손익계산서_20250221.txt quarter=1Q
+2026-01-11 01:16:36,262 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_02_손익계산서_20250221.txt
+2026-01-11 01:16:36,360 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.098s total=0.152s
+2026-01-11 01:16:36,361 [INFO] [CHECK][READ] file=2024_1분기보고서_02_손익계산서_20250221.txt rows=3471
+2026-01-11 01:16:36,362 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=3471
+2026-01-11 01:16:36,757 [INFO] [extract_rows_from_df] account_name_apply_start rows=750
+2026-01-11 01:16:36,879 [INFO] [extract_rows_from_df] account_name_apply_end rows=750 elapsed=0.122s
+2026-01-11 01:16:36,898 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=289
+2026-01-11 01:16:36,917 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=289 elapsed=0.019s
+2026-01-11 01:16:36,985 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=3278
+2026-01-11 01:16:37,108 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3277 elapsed=0.123s
+2026-01-11 01:16:37,517 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=3471 out_longrows=3277
+2026-01-11 01:16:37,525 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_02_손익계산서_연결_20250221.txt quarter=1Q
+2026-01-11 01:16:37,589 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_02_손익계산서_연결_20250221.txt
+2026-01-11 01:16:37,687 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.097s total=0.162s
+2026-01-11 01:16:37,687 [INFO] [CHECK][READ] file=2024_1분기보고서_02_손익계산서_연결_20250221.txt rows=3543
+2026-01-11 01:16:37,689 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=3543
+2026-01-11 01:16:38,087 [INFO] [extract_rows_from_df] account_name_apply_start rows=883
+2026-01-11 01:16:38,250 [INFO] [extract_rows_from_df] account_name_apply_end rows=883 elapsed=0.162s
+2026-01-11 01:16:38,268 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=334
+2026-01-11 01:16:38,285 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=334 elapsed=0.017s
+2026-01-11 01:16:38,349 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=3233
+2026-01-11 01:16:38,465 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3146 elapsed=0.116s
+2026-01-11 01:16:38,890 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=3543 out_longrows=3146
+2026-01-11 01:16:38,896 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_20250221.txt quarter=1Q
+2026-01-11 01:16:39,351 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_20250221.txt
+2026-01-11 01:16:40,268 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.916s total=1.372s
+2026-01-11 01:16:40,268 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_20250221.txt rows=47309
+2026-01-11 01:16:40,273 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=47309
+2026-01-11 01:16:44,995 [INFO] [extract_rows_from_df] account_name_apply_start rows=11705
+2026-01-11 01:16:45,817 [INFO] [2020_4Q] saved: 2020_4Q.csv (rows=2203)
+2026-01-11 01:16:45,847 [INFO] [2024_1Q] ZIPs/dirs: 4
+2026-01-11 01:16:45,848 [INFO] [2024_1Q] quarter_start
+2026-01-11 01:16:45,980 [INFO] [2024_1Q] zip_start path=2024_1Q_BS_20250221162310
+2026-01-11 01:16:45,982 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_20250221.txt quarter=1Q
+2026-01-11 01:16:46,583 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_20250221.txt
+2026-01-11 01:16:47,098 [INFO] [extract_rows_from_df] account_name_apply_end rows=11705 elapsed=2.104s
+2026-01-11 01:16:47,241 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=3990
+2026-01-11 01:16:47,387 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=3990 elapsed=0.146s
+2026-01-11 01:16:48,072 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=43461
+2026-01-11 01:16:48,245 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.662s total=2.264s
+2026-01-11 01:16:48,246 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_20250221.txt rows=104168
+2026-01-11 01:16:48,267 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=104168
+2026-01-11 01:16:49,640 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=43402 elapsed=1.568s
+2026-01-11 01:16:55,126 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=47309 out_longrows=43402
+2026-01-11 01:16:55,213 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_금융기타_20250221.txt quarter=1Q
+2026-01-11 01:16:55,269 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_금융기타_20250221.txt
+2026-01-11 01:16:55,323 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.054s total=0.111s
+2026-01-11 01:16:55,324 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_금융기타_20250221.txt rows=1907
+2026-01-11 01:16:55,345 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1907
+2026-01-11 01:16:55,587 [INFO] [extract_rows_from_df] account_name_apply_start rows=874
+2026-01-11 01:16:55,737 [INFO] [extract_rows_from_df] account_name_apply_end rows=874 elapsed=0.150s
+2026-01-11 01:16:55,752 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=249
+2026-01-11 01:16:55,769 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=249 elapsed=0.017s
+2026-01-11 01:16:55,787 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=1279
+2026-01-11 01:16:55,834 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=1278 elapsed=0.047s
+2026-01-11 01:16:56,043 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1907 out_longrows=1278
+2026-01-11 01:16:56,049 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_금융기타_연결_20250221.txt quarter=1Q
+2026-01-11 01:16:56,097 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_금융기타_연결_20250221.txt
+2026-01-11 01:16:56,155 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.057s total=0.107s
+2026-01-11 01:16:56,156 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_금융기타_연결_20250221.txt rows=1942
+2026-01-11 01:16:56,157 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1942
+2026-01-11 01:16:56,452 [INFO] [extract_rows_from_df] account_name_apply_start rows=875
+2026-01-11 01:16:56,619 [INFO] [extract_rows_from_df] account_name_apply_end rows=875 elapsed=0.167s
+2026-01-11 01:16:56,636 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=246
+2026-01-11 01:16:56,654 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=246 elapsed=0.018s
+2026-01-11 01:16:56,674 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=1215
+2026-01-11 01:16:56,722 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=1172 elapsed=0.048s
+2026-01-11 01:16:56,906 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1942 out_longrows=1172
+2026-01-11 01:16:56,909 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_보험_20250221.txt quarter=1Q
+2026-01-11 01:16:56,956 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_보험_20250221.txt
+2026-01-11 01:16:56,992 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.035s total=0.083s
+2026-01-11 01:16:56,993 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_보험_20250221.txt rows=1217
+2026-01-11 01:16:56,994 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1217
+2026-01-11 01:16:57,040 [INFO] [extract_rows_from_df] account_name_apply_start rows=44875
+2026-01-11 01:16:57,186 [INFO] [extract_rows_from_df] account_name_apply_start rows=532
+2026-01-11 01:16:57,291 [INFO] [extract_rows_from_df] account_name_apply_end rows=532 elapsed=0.104s
+2026-01-11 01:16:57,303 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=88
+2026-01-11 01:16:57,313 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=88 elapsed=0.011s
+2026-01-11 01:16:57,325 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=645
+2026-01-11 01:16:57,352 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=645 elapsed=0.027s
+2026-01-11 01:16:57,478 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1217 out_longrows=645
+2026-01-11 01:16:57,480 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_보험_연결_20250221.txt quarter=1Q
+2026-01-11 01:16:57,523 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_보험_연결_20250221.txt
+2026-01-11 01:16:57,558 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.034s total=0.077s
+2026-01-11 01:16:57,558 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_보험_연결_20250221.txt rows=1117
+2026-01-11 01:16:57,559 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1117
+2026-01-11 01:16:57,746 [INFO] [extract_rows_from_df] account_name_apply_start rows=493
+2026-01-11 01:16:57,852 [INFO] [extract_rows_from_df] account_name_apply_end rows=493 elapsed=0.106s
+2026-01-11 01:16:57,863 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=78
+2026-01-11 01:16:57,874 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=78 elapsed=0.011s
+2026-01-11 01:16:57,886 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=630
+2026-01-11 01:16:57,913 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=625 elapsed=0.027s
+2026-01-11 01:16:58,065 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1117 out_longrows=625
+2026-01-11 01:16:58,068 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_연결_20250221.txt quarter=1Q
+2026-01-11 01:16:58,534 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_연결_20250221.txt
+2026-01-11 01:16:59,597 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.062s total=1.529s
+2026-01-11 01:16:59,598 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_연결_20250221.txt rows=49786
+2026-01-11 01:16:59,604 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=49786
+2026-01-11 01:17:03,530 [INFO] [extract_rows_from_df] account_name_apply_end rows=44875 elapsed=6.491s
+2026-01-11 01:17:04,386 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=25190
+2026-01-11 01:17:04,522 [INFO] [extract_rows_from_df] account_name_apply_start rows=16622
+2026-01-11 01:17:05,546 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=25190 elapsed=1.160s
+2026-01-11 01:17:05,789 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=44830
+2026-01-11 01:17:07,309 [INFO] [extract_rows_from_df] account_name_apply_end rows=16622 elapsed=2.787s
+2026-01-11 01:17:07,330 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=43965 elapsed=1.541s
+2026-01-11 01:17:07,445 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=4650
+2026-01-11 01:17:07,592 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=4650 elapsed=0.148s
+2026-01-11 01:17:08,130 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=44122
+2026-01-11 01:17:09,768 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=41621 elapsed=1.638s
+2026-01-11 01:17:12,505 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=104168 out_longrows=43965
+2026-01-11 01:17:12,607 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_금융기타_20250221.txt quarter=1Q
+2026-01-11 01:17:12,621 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_금융기타_20250221.txt
+2026-01-11 01:17:12,669 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.047s total=0.062s
+2026-01-11 01:17:12,669 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_금융기타_20250221.txt rows=2208
+2026-01-11 01:17:12,696 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=2208
+2026-01-11 01:17:12,943 [INFO] [extract_rows_from_df] account_name_apply_start rows=875
+2026-01-11 01:17:13,125 [INFO] [extract_rows_from_df] account_name_apply_end rows=875 elapsed=0.183s
+2026-01-11 01:17:13,163 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=598
+2026-01-11 01:17:13,209 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=598 elapsed=0.047s
+2026-01-11 01:17:13,229 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=846
+2026-01-11 01:17:13,262 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=773 elapsed=0.033s
+2026-01-11 01:17:13,401 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=2208 out_longrows=773
+2026-01-11 01:17:13,405 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_금융기타_연결_20250221.txt quarter=1Q
+2026-01-11 01:17:13,418 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_금융기타_연결_20250221.txt
+2026-01-11 01:17:13,469 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.050s total=0.065s
+2026-01-11 01:17:13,471 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_금융기타_연결_20250221.txt rows=1869
+2026-01-11 01:17:13,472 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1869
+2026-01-11 01:17:13,724 [INFO] [extract_rows_from_df] account_name_apply_start rows=728
+2026-01-11 01:17:13,850 [INFO] [extract_rows_from_df] account_name_apply_end rows=728 elapsed=0.126s
+2026-01-11 01:17:13,877 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=499
+2026-01-11 01:17:13,905 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=499 elapsed=0.028s
+2026-01-11 01:17:13,924 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=722
+2026-01-11 01:17:13,961 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=647 elapsed=0.038s
+2026-01-11 01:17:14,091 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1869 out_longrows=647
+2026-01-11 01:17:14,093 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_보험_20250221.txt quarter=1Q
+2026-01-11 01:17:14,099 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_보험_20250221.txt
+2026-01-11 01:17:14,126 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.027s total=0.034s
+2026-01-11 01:17:14,127 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_보험_20250221.txt rows=888
+2026-01-11 01:17:14,128 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=888
+2026-01-11 01:17:14,266 [INFO] [extract_rows_from_df] account_name_apply_start rows=432
+2026-01-11 01:17:14,357 [INFO] [extract_rows_from_df] account_name_apply_end rows=432 elapsed=0.090s
+2026-01-11 01:17:14,384 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=324
+2026-01-11 01:17:14,409 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=324 elapsed=0.025s
+2026-01-11 01:17:14,428 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=245
+2026-01-11 01:17:14,440 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=198 elapsed=0.012s
+2026-01-11 01:17:14,502 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=888 out_longrows=198
+2026-01-11 01:17:14,503 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_보험_연결_20250221.txt quarter=1Q
+2026-01-11 01:17:14,508 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_보험_연결_20250221.txt
+2026-01-11 01:17:14,530 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.021s total=0.027s
+2026-01-11 01:17:14,530 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_보험_연결_20250221.txt rows=798
+2026-01-11 01:17:14,531 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=798
+2026-01-11 01:17:14,672 [INFO] [extract_rows_from_df] account_name_apply_start rows=376
+2026-01-11 01:17:14,740 [INFO] [extract_rows_from_df] account_name_apply_end rows=376 elapsed=0.069s
+2026-01-11 01:17:14,758 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=282
+2026-01-11 01:17:14,776 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=282 elapsed=0.019s
+2026-01-11 01:17:14,794 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=237
+2026-01-11 01:17:14,805 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=198 elapsed=0.011s
+2026-01-11 01:17:14,824 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=49786 out_longrows=41621
+2026-01-11 01:17:14,866 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=798 out_longrows=198
+2026-01-11 01:17:14,867 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_연결_20250221.txt quarter=1Q
+2026-01-11 01:17:14,905 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_은행_20250221.txt quarter=1Q
+2026-01-11 01:17:14,954 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_은행_20250221.txt
+2026-01-11 01:17:14,972 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.018s total=0.068s
+2026-01-11 01:17:14,973 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_은행_20250221.txt rows=448
+2026-01-11 01:17:14,992 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=448
+2026-01-11 01:17:15,094 [INFO] [extract_rows_from_df] account_name_apply_start rows=215
+2026-01-11 01:17:15,172 [INFO] [extract_rows_from_df] account_name_apply_end rows=215 elapsed=0.078s
+2026-01-11 01:17:15,183 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=56
+2026-01-11 01:17:15,195 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=56 elapsed=0.012s
+2026-01-11 01:17:15,203 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=281
+2026-01-11 01:17:15,217 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=281 elapsed=0.014s
+2026-01-11 01:17:15,295 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=448 out_longrows=281
+2026-01-11 01:17:15,299 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_은행_연결_20250221.txt quarter=1Q
+2026-01-11 01:17:15,336 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_은행_연결_20250221.txt
+2026-01-11 01:17:15,353 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.016s total=0.054s
+2026-01-11 01:17:15,354 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_은행_연결_20250221.txt rows=480
+2026-01-11 01:17:15,354 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=480
+2026-01-11 01:17:15,418 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_연결_20250221.txt
+2026-01-11 01:17:15,461 [INFO] [extract_rows_from_df] account_name_apply_start rows=232
+2026-01-11 01:17:15,515 [INFO] [extract_rows_from_df] account_name_apply_end rows=232 elapsed=0.055s
+2026-01-11 01:17:15,526 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=64
+2026-01-11 01:17:15,536 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=64 elapsed=0.010s
+2026-01-11 01:17:15,545 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=308
+2026-01-11 01:17:15,560 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=299 elapsed=0.014s
+2026-01-11 01:17:15,652 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=480 out_longrows=299
+2026-01-11 01:17:15,653 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_증권_20250221.txt quarter=1Q
+2026-01-11 01:17:15,696 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_증권_20250221.txt
+2026-01-11 01:17:15,728 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.031s total=0.075s
+2026-01-11 01:17:15,728 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_증권_20250221.txt rows=1009
+2026-01-11 01:17:15,729 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1009
+2026-01-11 01:17:15,905 [INFO] [extract_rows_from_df] account_name_apply_start rows=479
+2026-01-11 01:17:15,999 [INFO] [extract_rows_from_df] account_name_apply_end rows=479 elapsed=0.094s
+2026-01-11 01:17:16,011 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=105
+2026-01-11 01:17:16,022 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=105 elapsed=0.012s
+2026-01-11 01:17:16,034 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=602
+2026-01-11 01:17:16,056 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=602 elapsed=0.022s
+2026-01-11 01:17:16,162 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1009 out_longrows=602
+2026-01-11 01:17:16,164 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_증권_연결_20250221.txt quarter=1Q
+2026-01-11 01:17:16,211 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_증권_연결_20250221.txt
+2026-01-11 01:17:16,244 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.032s total=0.079s
+2026-01-11 01:17:16,244 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_증권_연결_20250221.txt rows=1079
+2026-01-11 01:17:16,245 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1079
+2026-01-11 01:17:16,419 [INFO] [extract_rows_from_df] account_name_apply_start rows=508
+2026-01-11 01:17:16,513 [INFO] [extract_rows_from_df] account_name_apply_end rows=508 elapsed=0.095s
+2026-01-11 01:17:16,526 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=116
+2026-01-11 01:17:16,537 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=116 elapsed=0.012s
+2026-01-11 01:17:16,548 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=651
+2026-01-11 01:17:16,573 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=628 elapsed=0.025s
+2026-01-11 01:17:16,682 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1079 out_longrows=628
+2026-01-11 01:17:16,683 [INFO] [2024_1Q] zip_end path=2024_1Q_PL_20250221181911 elapsed=40.477s
+2026-01-11 01:17:16,684 [INFO] [build_candidates] start rows=239289
+2026-01-11 01:17:16,898 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.479s total=2.030s
+2026-01-11 01:17:16,898 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_연결_20250221.txt rows=91991
+2026-01-11 01:17:16,906 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=91991
+2026-01-11 01:17:24,665 [INFO] [extract_rows_from_df] account_name_apply_start rows=39721
+2026-01-11 01:17:25,297 [INFO] [CHECK][CAND] total_rows=376698
+2026-01-11 01:17:25,404 [INFO] [CHECK][CAND][BY_COL_ID] TOP10 cis_oci=22147 is_eps=18075 cf_capex=17892 bs_total_debt=15629 is_net_income=14818 is_sga=14326 is_revenue=13961 cis_ci=11875 is_finance_income=11738 bs_current_assets=11666
+2026-01-11 01:17:25,545 [INFO] [CHECK][CAND][BY_STMT_GROUP] CIS=180530 CF=93784 BS=86475 IS=12806 SCE=3103
+2026-01-11 01:17:25,921 [INFO] [CHECK][CAND][BY_SOURCE] code=265282 account_nm_loose=71408 fuzzy=29783 account_nm_strict=9551 account_nm_fallback=674
+2026-01-11 01:17:25,921 [INFO] [build_candidates] end candidates=376698
+2026-01-11 01:17:30,615 [INFO] [extract_rows_from_df] account_name_apply_end rows=39721 elapsed=5.950s
+2026-01-11 01:17:31,455 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=22742
+2026-01-11 01:17:32,534 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=22742 elapsed=1.080s
+2026-01-11 01:17:32,760 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=41009
+2026-01-11 01:17:34,197 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=40215 elapsed=1.437s
+2026-01-11 01:17:39,061 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=91991 out_longrows=40215
+2026-01-11 01:17:39,141 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_은행_20250221.txt quarter=1Q
+2026-01-11 01:17:39,147 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_은행_20250221.txt
+2026-01-11 01:17:39,169 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.021s total=0.027s
+2026-01-11 01:17:39,169 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_은행_20250221.txt rows=499
+2026-01-11 01:17:39,196 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=499
+2026-01-11 01:17:39,315 [INFO] [extract_rows_from_df] account_name_apply_start rows=173
+2026-01-11 01:17:39,355 [INFO] [extract_rows_from_df] account_name_apply_end rows=173 elapsed=0.040s
+2026-01-11 01:17:39,367 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=122
+2026-01-11 01:17:39,384 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=122 elapsed=0.017s
+2026-01-11 01:17:39,401 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=161
+2026-01-11 01:17:39,411 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=137 elapsed=0.010s
+2026-01-11 01:17:39,471 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=499 out_longrows=137
+2026-01-11 01:17:39,474 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_은행_연결_20250221.txt quarter=1Q
+2026-01-11 01:17:39,479 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_은행_연결_20250221.txt
+2026-01-11 01:17:39,498 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.018s total=0.025s
+2026-01-11 01:17:39,499 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_은행_연결_20250221.txt rows=479
+2026-01-11 01:17:39,500 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=479
+2026-01-11 01:17:39,627 [INFO] [extract_rows_from_df] account_name_apply_start rows=163
+2026-01-11 01:17:39,665 [INFO] [extract_rows_from_df] account_name_apply_end rows=163 elapsed=0.039s
+2026-01-11 01:17:39,680 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=115
+2026-01-11 01:17:39,692 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=115 elapsed=0.012s
+2026-01-11 01:17:39,703 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=170
+2026-01-11 01:17:39,714 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=149 elapsed=0.011s
+2026-01-11 01:17:39,771 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=479 out_longrows=149
+2026-01-11 01:17:39,772 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_증권_20250221.txt quarter=1Q
+2026-01-11 01:17:39,778 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_증권_20250221.txt
+2026-01-11 01:17:39,807 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.028s total=0.035s
+2026-01-11 01:17:39,807 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_증권_20250221.txt rows=932
+2026-01-11 01:17:39,808 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=932
+2026-01-11 01:17:39,953 [INFO] [extract_rows_from_df] account_name_apply_start rows=346
+2026-01-11 01:17:40,019 [INFO] [extract_rows_from_df] account_name_apply_end rows=346 elapsed=0.066s
+2026-01-11 01:17:40,037 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=245
+2026-01-11 01:17:40,056 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=245 elapsed=0.019s
+2026-01-11 01:17:40,069 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=351
+2026-01-11 01:17:40,090 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=295 elapsed=0.021s
+2026-01-11 01:17:40,163 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=932 out_longrows=295
+2026-01-11 01:17:40,164 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_01_재무상태표_증권_연결_20250221.txt quarter=1Q
+2026-01-11 01:17:40,171 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_01_재무상태표_증권_연결_20250221.txt
+2026-01-11 01:17:40,199 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.028s total=0.035s
+2026-01-11 01:17:40,200 [INFO] [CHECK][READ] file=2024_1분기보고서_01_재무상태표_증권_연결_20250221.txt rows=892
+2026-01-11 01:17:40,201 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=892
+2026-01-11 01:17:40,336 [INFO] [extract_rows_from_df] account_name_apply_start rows=332
+2026-01-11 01:17:40,397 [INFO] [extract_rows_from_df] account_name_apply_end rows=332 elapsed=0.061s
+2026-01-11 01:17:40,413 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=244
+2026-01-11 01:17:40,430 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=244 elapsed=0.018s
+2026-01-11 01:17:40,443 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=352
+2026-01-11 01:17:40,459 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=305 elapsed=0.016s
+2026-01-11 01:17:40,542 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=892 out_longrows=305
+2026-01-11 01:17:40,544 [INFO] [2024_1Q] zip_end path=2024_1Q_BS_20250221162310 elapsed=54.563s
+2026-01-11 01:17:40,544 [INFO] [2024_1Q] zip_start path=2024_1Q_CE_20250221215251
+2026-01-11 01:17:40,546 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_20250221.txt quarter=1Q
+2026-01-11 01:17:40,995 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_20250221.txt
+2026-01-11 01:17:42,077 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.082s total=1.531s
+2026-01-11 01:17:42,077 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_20250221.txt rows=64051
+2026-01-11 01:17:42,083 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=64051
+2026-01-11 01:17:48,138 [INFO] [extract_rows_from_df] account_name_apply_start rows=10361
+2026-01-11 01:17:49,332 [INFO] [extract_rows_from_df] account_name_apply_end rows=10361 elapsed=1.194s
+2026-01-11 01:17:49,625 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=6316
+2026-01-11 01:17:49,887 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=6316 elapsed=0.264s
+2026-01-11 01:17:50,053 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=26057
+2026-01-11 01:17:51,082 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3151 elapsed=1.029s
+2026-01-11 01:17:51,501 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=64051 out_longrows=3151
+2026-01-11 01:17:51,509 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_금융기타_20250221.txt quarter=1Q
+2026-01-11 01:17:51,530 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_금융기타_20250221.txt
+2026-01-11 01:17:51,594 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.063s total=0.085s
+2026-01-11 01:17:51,594 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_금융기타_20250221.txt rows=2902
+2026-01-11 01:17:51,604 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=2902
+2026-01-11 01:17:51,955 [INFO] [extract_rows_from_df] account_name_apply_start rows=748
+2026-01-11 01:17:52,049 [INFO] [extract_rows_from_df] account_name_apply_end rows=748 elapsed=0.094s
+2026-01-11 01:17:52,078 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=542
+2026-01-11 01:17:52,104 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=542 elapsed=0.026s
+2026-01-11 01:17:52,143 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=1440
+2026-01-11 01:17:52,225 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=319 elapsed=0.082s
+2026-01-11 01:17:52,324 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=2902 out_longrows=319
+2026-01-11 01:17:52,326 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_금융기타_연결_20250221.txt quarter=1Q
+2026-01-11 01:17:52,366 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_금융기타_연결_20250221.txt
+2026-01-11 01:17:52,471 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.104s total=0.145s
+2026-01-11 01:17:52,471 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_금융기타_연결_20250221.txt rows=4248
+2026-01-11 01:17:52,474 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=4248
+2026-01-11 01:17:53,086 [INFO] [extract_rows_from_df] account_name_apply_start rows=1244
+2026-01-11 01:17:53,268 [INFO] [extract_rows_from_df] account_name_apply_end rows=1244 elapsed=0.182s
+2026-01-11 01:17:53,313 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=797
+2026-01-11 01:17:53,349 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=797 elapsed=0.036s
+2026-01-11 01:17:53,388 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=1700
+2026-01-11 01:17:53,449 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=429 elapsed=0.061s
+2026-01-11 01:17:53,539 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=4248 out_longrows=429
+2026-01-11 01:17:53,540 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_보험_20250221.txt quarter=1Q
+2026-01-11 01:17:53,555 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_보험_20250221.txt
+2026-01-11 01:17:53,600 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.044s total=0.059s
+2026-01-11 01:17:53,600 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_보험_20250221.txt rows=2325
+2026-01-11 01:17:53,601 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=2325
+2026-01-11 01:17:53,871 [INFO] [extract_rows_from_df] account_name_apply_start rows=636
+2026-01-11 01:17:53,968 [INFO] [extract_rows_from_df] account_name_apply_end rows=636 elapsed=0.097s
+2026-01-11 01:17:53,995 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=323
+2026-01-11 01:17:54,011 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=323 elapsed=0.017s
+2026-01-11 01:17:54,031 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=777
+2026-01-11 01:17:54,062 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=175 elapsed=0.031s
+2026-01-11 01:17:54,120 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=2325 out_longrows=175
+2026-01-11 01:17:54,122 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_보험_연결_20250221.txt quarter=1Q
+2026-01-11 01:17:54,139 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_보험_연결_20250221.txt
+2026-01-11 01:17:54,189 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.049s total=0.067s
+2026-01-11 01:17:54,189 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_보험_연결_20250221.txt rows=2733
+2026-01-11 01:17:54,190 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=2733
+2026-01-11 01:17:54,522 [INFO] [extract_rows_from_df] account_name_apply_start rows=813
+2026-01-11 01:17:54,626 [INFO] [extract_rows_from_df] account_name_apply_end rows=813 elapsed=0.104s
+2026-01-11 01:17:54,658 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=383
+2026-01-11 01:17:54,681 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=383 elapsed=0.023s
+2026-01-11 01:17:54,704 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=844
+2026-01-11 01:17:54,736 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=214 elapsed=0.032s
+2026-01-11 01:17:54,796 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=2733 out_longrows=214
+2026-01-11 01:17:54,797 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_연결_20250221.txt quarter=1Q
+2026-01-11 01:17:55,314 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_연결_20250221.txt
+2026-01-11 01:17:56,649 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.334s total=1.852s
+2026-01-11 01:17:56,649 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_연결_20250221.txt rows=74511
+2026-01-11 01:17:56,655 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=74511
+2026-01-11 01:18:02,748 [INFO] [extract_rows_from_df] account_name_apply_start rows=13428
+2026-01-11 01:18:04,199 [INFO] [extract_rows_from_df] account_name_apply_end rows=13428 elapsed=1.452s
+2026-01-11 01:18:04,536 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=7999
+2026-01-11 01:18:04,804 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=7999 elapsed=0.269s
+2026-01-11 01:18:04,940 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=26102
+2026-01-11 01:18:05,297 [INFO] [select_best] before rows=376366
+2026-01-11 01:18:05,828 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3507 elapsed=0.888s
+2026-01-11 01:18:06,400 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=74511 out_longrows=3507
+2026-01-11 01:18:06,411 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_은행_20250221.txt quarter=1Q
+2026-01-11 01:18:06,419 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_은행_20250221.txt
+2026-01-11 01:18:06,449 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.030s total=0.038s
+2026-01-11 01:18:06,450 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_은행_20250221.txt rows=979
+2026-01-11 01:18:06,459 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=979
+2026-01-11 01:18:06,646 [INFO] [extract_rows_from_df] account_name_apply_start rows=405
+2026-01-11 01:18:06,731 [INFO] [extract_rows_from_df] account_name_apply_end rows=405 elapsed=0.085s
+2026-01-11 01:18:06,754 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=296
+2026-01-11 01:18:06,771 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=296 elapsed=0.017s
+2026-01-11 01:18:06,794 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=460
+2026-01-11 01:18:06,815 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=145 elapsed=0.020s
+2026-01-11 01:18:06,868 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=979 out_longrows=145
+2026-01-11 01:18:06,869 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_은행_연결_20250221.txt quarter=1Q
+2026-01-11 01:18:06,878 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_은행_연결_20250221.txt
+2026-01-11 01:18:06,913 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.035s total=0.044s
+2026-01-11 01:18:06,914 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_은행_연결_20250221.txt rows=1311
+2026-01-11 01:18:06,915 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1311
+2026-01-11 01:18:07,089 [INFO] [extract_rows_from_df] account_name_apply_start rows=512
+2026-01-11 01:18:07,154 [INFO] [extract_rows_from_df] account_name_apply_end rows=512 elapsed=0.065s
+2026-01-11 01:18:07,175 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=335
+2026-01-11 01:18:07,191 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=335 elapsed=0.017s
+2026-01-11 01:18:07,204 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=541
+2026-01-11 01:18:07,224 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=182 elapsed=0.021s
+2026-01-11 01:18:07,282 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1311 out_longrows=182
+2026-01-11 01:18:07,283 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_증권_20250221.txt quarter=1Q
+2026-01-11 01:18:07,292 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_증권_20250221.txt
+2026-01-11 01:18:07,325 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.033s total=0.043s
+2026-01-11 01:18:07,326 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_증권_20250221.txt rows=1437
+2026-01-11 01:18:07,327 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1437
+2026-01-11 01:18:07,505 [INFO] [extract_rows_from_df] account_name_apply_start rows=627
+2026-01-11 01:18:07,576 [INFO] [extract_rows_from_df] account_name_apply_end rows=627 elapsed=0.072s
+2026-01-11 01:18:07,596 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=363
+2026-01-11 01:18:07,611 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=363 elapsed=0.016s
+2026-01-11 01:18:07,625 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=756
+2026-01-11 01:18:07,649 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=169 elapsed=0.025s
+2026-01-11 01:18:07,705 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1437 out_longrows=169
+2026-01-11 01:18:07,707 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_05_자본변동표_증권_연결_20250221.txt quarter=1Q
+2026-01-11 01:18:07,720 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_05_자본변동표_증권_연결_20250221.txt
+2026-01-11 01:18:07,759 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.039s total=0.053s
+2026-01-11 01:18:07,760 [INFO] [CHECK][READ] file=2024_1분기보고서_05_자본변동표_증권_연결_20250221.txt rows=2228
+2026-01-11 01:18:07,760 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=2228
+2026-01-11 01:18:07,962 [INFO] [extract_rows_from_df] account_name_apply_start rows=876
+2026-01-11 01:18:08,063 [INFO] [extract_rows_from_df] account_name_apply_end rows=876 elapsed=0.101s
+2026-01-11 01:18:08,092 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=490
+2026-01-11 01:18:08,115 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=490 elapsed=0.023s
+2026-01-11 01:18:08,134 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=940
+2026-01-11 01:18:08,167 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=212 elapsed=0.033s
+2026-01-11 01:18:08,225 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=2228 out_longrows=212
+2026-01-11 01:18:08,226 [INFO] [2024_1Q] zip_end path=2024_1Q_CE_20250221215251 elapsed=27.682s
+2026-01-11 01:18:08,226 [INFO] [2024_1Q] zip_start path=2024_1Q_CF_20250221200607
+2026-01-11 01:18:08,228 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_20250221.txt quarter=1Q
+2026-01-11 01:18:08,421 [INFO] [select_best] after wide_rows=2617 selected_ids=91472
+2026-01-11 01:18:08,427 [INFO] [CHECK][ITER] iter=1 cand_rows=376366
+2026-01-11 01:18:08,427 [INFO] [max_iter] start iter=1 cand_rows=376366
+2026-01-11 01:18:08,428 [INFO] [build_derived_candidates] start wide_rows=2617 cand_rows=376366
+2026-01-11 01:18:08,663 [INFO] [build_derived_candidates] scope_map elapsed=0.235s
+2026-01-11 01:18:08,768 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_20250221.txt
+2026-01-11 01:18:09,109 [INFO] [build_derived_candidates] fmt_map elapsed=0.445s
+2026-01-11 01:18:10,147 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.378s total=1.919s
+2026-01-11 01:18:10,147 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_20250221.txt rows=88616
+2026-01-11 01:18:10,154 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=88616
+2026-01-11 01:18:11,168 [INFO] [build_derived_candidates] lookup_maps elapsed=2.058s
+2026-01-11 01:18:13,416 [INFO] [build_derived_candidates] loop_elapsed=2.248s
+2026-01-11 01:18:13,417 [INFO] [build_derived_candidates] blocks_s bs_totals=0.141 bs_current=0.094 equity_components=0.083 scope_structural=0.159 capex_fallback=0.027 dividends_fallback=0.026 debt_fallback=0.025 cf_net=0.176 cf_cash=0.055 cf_components=0.211 tax_net=0.053 pretax=0.032 gross_profit=0.056 revenue=0.024 op_income_sga=0.045 cont_disc=0.146 oci_ci=0.212
+2026-01-11 01:18:13,417 [INFO] [build_derived_candidates] count=7698
+2026-01-11 01:18:13,417 [INFO] [build_derived_candidates] total_elapsed=4.990s
+2026-01-11 01:18:17,505 [INFO] [extract_rows_from_df] account_name_apply_start rows=29222
+2026-01-11 01:18:22,674 [INFO] [extract_rows_from_df] account_name_apply_end rows=29222 elapsed=5.170s
+2026-01-11 01:18:23,213 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=23968
+2026-01-11 01:18:24,177 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=23968 elapsed=0.964s
+2026-01-11 01:18:24,352 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=34457
+2026-01-11 01:18:24,453 [INFO] [select_best] before rows=384064
+2026-01-11 01:18:25,535 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=24225 elapsed=1.183s
+2026-01-11 01:18:28,061 [INFO] [select_best] after wide_rows=2617 selected_ids=97165
+2026-01-11 01:18:28,061 [INFO] [max_iter] end iter=1 cand_rows=384064
+2026-01-11 01:18:28,067 [INFO] [CHECK][ITER] iter=1 elapsed=19.640s
+2026-01-11 01:18:28,067 [INFO] [CHECK][ITER] iter=2 cand_rows=384064
+2026-01-11 01:18:28,068 [INFO] [max_iter] start iter=2 cand_rows=384064
+2026-01-11 01:18:28,068 [INFO] [build_derived_candidates] start wide_rows=2617 cand_rows=384064
+2026-01-11 01:18:28,343 [INFO] [build_derived_candidates] scope_map elapsed=0.275s
+2026-01-11 01:18:28,373 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=88616 out_longrows=24225
+2026-01-11 01:18:28,424 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_금융기타_20250221.txt quarter=1Q
+2026-01-11 01:18:28,446 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_금융기타_20250221.txt
+2026-01-11 01:18:28,527 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.080s total=0.102s
+2026-01-11 01:18:28,527 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_금융기타_20250221.txt rows=3045
+2026-01-11 01:18:28,549 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=3045
+2026-01-11 01:18:28,861 [INFO] [build_derived_candidates] fmt_map elapsed=0.517s
+2026-01-11 01:18:28,889 [INFO] [extract_rows_from_df] account_name_apply_start rows=1048
+2026-01-11 01:18:29,222 [INFO] [extract_rows_from_df] account_name_apply_end rows=1048 elapsed=0.333s
+2026-01-11 01:18:29,273 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=774
+2026-01-11 01:18:29,334 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=774 elapsed=0.062s
+2026-01-11 01:18:29,360 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=1085
+2026-01-11 01:18:29,456 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=734 elapsed=0.095s
+2026-01-11 01:18:29,632 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=3045 out_longrows=734
+2026-01-11 01:18:29,635 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_금융기타_연결_20250221.txt quarter=1Q
+2026-01-11 01:18:29,655 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_금융기타_연결_20250221.txt
+2026-01-11 01:18:29,721 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.066s total=0.087s
+2026-01-11 01:18:29,722 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_금융기타_연결_20250221.txt rows=2913
+2026-01-11 01:18:29,724 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=2913
+2026-01-11 01:18:30,018 [INFO] [extract_rows_from_df] account_name_apply_start rows=1023
+2026-01-11 01:18:30,216 [INFO] [extract_rows_from_df] account_name_apply_end rows=1023 elapsed=0.198s
+2026-01-11 01:18:30,252 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=744
+2026-01-11 01:18:30,296 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=744 elapsed=0.044s
+2026-01-11 01:18:30,318 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=978
+2026-01-11 01:18:30,364 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=631 elapsed=0.046s
+2026-01-11 01:18:30,504 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=2913 out_longrows=631
+2026-01-11 01:18:30,506 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_보험_20250221.txt quarter=1Q
+2026-01-11 01:18:30,513 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_보험_20250221.txt
+2026-01-11 01:18:30,551 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.037s total=0.045s
+2026-01-11 01:18:30,552 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_보험_20250221.txt rows=953
+2026-01-11 01:18:30,553 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=953
+2026-01-11 01:18:30,723 [INFO] [extract_rows_from_df] account_name_apply_start rows=256
+2026-01-11 01:18:30,792 [INFO] [extract_rows_from_df] account_name_apply_end rows=256 elapsed=0.069s
+2026-01-11 01:18:30,808 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=201
+2026-01-11 01:18:30,830 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=201 elapsed=0.022s
+2026-01-11 01:18:30,859 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=355
+2026-01-11 01:18:30,878 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=236 elapsed=0.019s
+2026-01-11 01:18:30,949 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=953 out_longrows=236
+2026-01-11 01:18:30,951 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_보험_연결_20250221.txt quarter=1Q
+2026-01-11 01:18:30,958 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_보험_연결_20250221.txt
+2026-01-11 01:18:30,988 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.029s total=0.037s
+2026-01-11 01:18:30,988 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_보험_연결_20250221.txt rows=820
+2026-01-11 01:18:30,990 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=820
+2026-01-11 01:18:31,140 [INFO] [extract_rows_from_df] account_name_apply_start rows=237
+2026-01-11 01:18:31,203 [INFO] [extract_rows_from_df] account_name_apply_end rows=237 elapsed=0.063s
+2026-01-11 01:18:31,216 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=179
+2026-01-11 01:18:31,229 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=179 elapsed=0.014s
+2026-01-11 01:18:31,257 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=312
+2026-01-11 01:18:31,272 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=204 elapsed=0.015s
+2026-01-11 01:18:31,340 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=820 out_longrows=204
+2026-01-11 01:18:31,341 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_연결_20250221.txt quarter=1Q
+2026-01-11 01:18:31,444 [INFO] [build_derived_candidates] lookup_maps elapsed=2.582s
+2026-01-11 01:18:31,914 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_연결_20250221.txt
+2026-01-11 01:18:33,317 [INFO] [read_txt_from_file] c_engine_ok elapsed=1.403s total=1.976s
+2026-01-11 01:18:33,318 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_연결_20250221.txt rows=79733
+2026-01-11 01:18:33,324 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=79733
+2026-01-11 01:18:33,676 [INFO] [build_derived_candidates] loop_elapsed=2.231s
+2026-01-11 01:18:33,676 [INFO] [build_derived_candidates] blocks_s bs_totals=0.153 bs_current=0.100 equity_components=0.051 scope_structural=0.096 capex_fallback=0.028 dividends_fallback=0.028 debt_fallback=0.027 cf_net=0.164 cf_cash=0.055 cf_components=0.266 tax_net=0.049 pretax=0.026 gross_profit=0.057 revenue=0.026 op_income_sga=0.049 cont_disc=0.150 oci_ci=0.163
+2026-01-11 01:18:33,677 [INFO] [build_derived_candidates] count=1974
+2026-01-11 01:18:33,677 [INFO] [build_derived_candidates] total_elapsed=5.609s
+2026-01-11 01:18:40,428 [INFO] [extract_rows_from_df] account_name_apply_start rows=27747
+2026-01-11 01:18:45,149 [INFO] [select_best] before rows=386038
+2026-01-11 01:18:45,599 [INFO] [extract_rows_from_df] account_name_apply_end rows=27747 elapsed=5.172s
+2026-01-11 01:18:46,136 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=22843
+2026-01-11 01:18:47,184 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=22843 elapsed=1.049s
+2026-01-11 01:18:47,374 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=29466
+2026-01-11 01:18:48,478 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=19966 elapsed=1.104s
+2026-01-11 01:18:48,875 [INFO] [select_best] after wide_rows=2617 selected_ids=97262
+2026-01-11 01:18:48,876 [INFO] [max_iter] end iter=2 cand_rows=386038
+2026-01-11 01:18:48,881 [INFO] [CHECK][ITER] iter=2 elapsed=20.814s
+2026-01-11 01:18:50,979 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=79733 out_longrows=19966
+2026-01-11 01:18:51,029 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_은행_20250221.txt quarter=1Q
+2026-01-11 01:18:51,037 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_은행_20250221.txt
+2026-01-11 01:18:51,067 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.029s total=0.037s
+2026-01-11 01:18:51,067 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_은행_20250221.txt rows=768
+2026-01-11 01:18:51,086 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=768
+2026-01-11 01:18:51,222 [INFO] [extract_rows_from_df] account_name_apply_start rows=308
+2026-01-11 01:18:51,289 [INFO] [extract_rows_from_df] account_name_apply_end rows=308 elapsed=0.067s
+2026-01-11 01:18:51,304 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=224
+2026-01-11 01:18:51,321 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=224 elapsed=0.016s
+2026-01-11 01:18:51,341 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=296
+2026-01-11 01:18:51,353 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=184 elapsed=0.013s
+2026-01-11 01:18:51,410 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=768 out_longrows=184
+2026-01-11 01:18:51,413 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_은행_연결_20250221.txt quarter=1Q
+2026-01-11 01:18:51,419 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_은행_연결_20250221.txt
+2026-01-11 01:18:51,441 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.021s total=0.027s
+2026-01-11 01:18:51,441 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_은행_연결_20250221.txt rows=722
+2026-01-11 01:18:51,442 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=722
+2026-01-11 01:18:51,566 [INFO] [extract_rows_from_df] account_name_apply_start rows=299
+2026-01-11 01:18:51,638 [INFO] [extract_rows_from_df] account_name_apply_end rows=299 elapsed=0.072s
+2026-01-11 01:18:51,652 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=214
+2026-01-11 01:18:51,668 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=214 elapsed=0.015s
+2026-01-11 01:18:51,687 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=275
+2026-01-11 01:18:51,700 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=169 elapsed=0.013s
+2026-01-11 01:18:51,762 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=722 out_longrows=169
+2026-01-11 01:18:51,763 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_증권_20250221.txt quarter=1Q
+2026-01-11 01:18:51,773 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_증권_20250221.txt
+2026-01-11 01:18:51,812 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.038s total=0.049s
+2026-01-11 01:18:51,812 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_증권_20250221.txt rows=1462
+2026-01-11 01:18:51,813 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1462
+2026-01-11 01:18:52,010 [INFO] [extract_rows_from_df] account_name_apply_start rows=505
+2026-01-11 01:18:52,114 [INFO] [extract_rows_from_df] account_name_apply_end rows=505 elapsed=0.104s
+2026-01-11 01:18:52,132 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=382
+2026-01-11 01:18:52,152 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=382 elapsed=0.020s
+2026-01-11 01:18:52,173 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=511
+2026-01-11 01:18:52,192 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=304 elapsed=0.019s
+2026-01-11 01:18:52,261 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1462 out_longrows=304
+2026-01-11 01:18:52,262 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_04_현금흐름표_증권_연결_20250221.txt quarter=1Q
+2026-01-11 01:18:52,274 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_04_현금흐름표_증권_연결_20250221.txt
+2026-01-11 01:18:52,314 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.039s total=0.052s
+2026-01-11 01:18:52,315 [INFO] [CHECK][READ] file=2024_1분기보고서_04_현금흐름표_증권_연결_20250221.txt rows=1442
+2026-01-11 01:18:52,316 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1442
+2026-01-11 01:18:52,504 [INFO] [extract_rows_from_df] account_name_apply_start rows=512
+2026-01-11 01:18:52,609 [INFO] [extract_rows_from_df] account_name_apply_end rows=512 elapsed=0.105s
+2026-01-11 01:18:52,629 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=384
+2026-01-11 01:18:52,651 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=384 elapsed=0.022s
+2026-01-11 01:18:52,672 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=463
+2026-01-11 01:18:52,690 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=275 elapsed=0.018s
+2026-01-11 01:18:52,759 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1442 out_longrows=275
+2026-01-11 01:18:52,760 [INFO] [2024_1Q] zip_end path=2024_1Q_CF_20250221200607 elapsed=44.534s
+2026-01-11 01:18:52,761 [INFO] [2024_1Q] zip_start path=2024_1Q_PL_20250221181911
+2026-01-11 01:18:52,762 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_02_손익계산서_20250221.txt quarter=1Q
+2026-01-11 01:18:52,784 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_02_손익계산서_20250221.txt
+2026-01-11 01:18:52,878 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.094s total=0.116s
+2026-01-11 01:18:52,879 [INFO] [CHECK][READ] file=2024_1분기보고서_02_손익계산서_20250221.txt rows=3471
+2026-01-11 01:18:52,880 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=3471
+2026-01-11 01:18:53,322 [INFO] [extract_rows_from_df] account_name_apply_start rows=750
+2026-01-11 01:18:53,449 [INFO] [extract_rows_from_df] account_name_apply_end rows=750 elapsed=0.127s
+2026-01-11 01:18:53,467 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=289
+2026-01-11 01:18:53,483 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=289 elapsed=0.017s
+2026-01-11 01:18:53,550 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=3278
+2026-01-11 01:18:53,674 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3277 elapsed=0.124s
+2026-01-11 01:18:54,093 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=3471 out_longrows=3277
+2026-01-11 01:18:54,098 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_02_손익계산서_연결_20250221.txt quarter=1Q
+2026-01-11 01:18:54,125 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_02_손익계산서_연결_20250221.txt
+2026-01-11 01:18:54,224 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.098s total=0.125s
+2026-01-11 01:18:54,224 [INFO] [CHECK][READ] file=2024_1분기보고서_02_손익계산서_연결_20250221.txt rows=3543
+2026-01-11 01:18:54,227 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=3543
+2026-01-11 01:18:54,598 [INFO] [extract_rows_from_df] account_name_apply_start rows=883
+2026-01-11 01:18:54,745 [INFO] [extract_rows_from_df] account_name_apply_end rows=883 elapsed=0.147s
+2026-01-11 01:18:54,765 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=334
+2026-01-11 01:18:54,781 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=334 elapsed=0.016s
+2026-01-11 01:18:54,839 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=3233
+2026-01-11 01:18:54,946 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=3146 elapsed=0.107s
+2026-01-11 01:18:55,339 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=3543 out_longrows=3146
+2026-01-11 01:18:55,344 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_20250221.txt quarter=1Q
+2026-01-11 01:18:55,672 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_20250221.txt
+2026-01-11 01:18:56,543 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.871s total=1.199s
+2026-01-11 01:18:56,544 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_20250221.txt rows=47309
+2026-01-11 01:18:56,549 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=47309
+2026-01-11 01:19:00,781 [INFO] [extract_rows_from_df] account_name_apply_start rows=11705
+2026-01-11 01:19:01,602 [INFO] [select_best] before rows=392402
+2026-01-11 01:19:02,730 [INFO] [extract_rows_from_df] account_name_apply_end rows=11705 elapsed=1.949s
+2026-01-11 01:19:02,865 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=3990
+2026-01-11 01:19:02,994 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=3990 elapsed=0.129s
+2026-01-11 01:19:03,583 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=43461
+2026-01-11 01:19:05,106 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=43402 elapsed=1.523s
+2026-01-11 01:19:05,139 [INFO] [select_best] after wide_rows=2617 selected_ids=97262
+2026-01-11 01:19:10,163 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=47309 out_longrows=43402
+2026-01-11 01:19:10,242 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_금융기타_20250221.txt quarter=1Q
+2026-01-11 01:19:10,253 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_금융기타_20250221.txt
+2026-01-11 01:19:10,305 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.051s total=0.063s
+2026-01-11 01:19:10,305 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_금융기타_20250221.txt rows=1907
+2026-01-11 01:19:10,323 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1907
+2026-01-11 01:19:10,543 [INFO] [extract_rows_from_df] account_name_apply_start rows=874
+2026-01-11 01:19:10,688 [INFO] [extract_rows_from_df] account_name_apply_end rows=874 elapsed=0.145s
+2026-01-11 01:19:10,703 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=249
+2026-01-11 01:19:10,719 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=249 elapsed=0.016s
+2026-01-11 01:19:10,737 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=1279
+2026-01-11 01:19:10,780 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=1278 elapsed=0.044s
+2026-01-11 01:19:10,978 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1907 out_longrows=1278
+2026-01-11 01:19:10,983 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_금융기타_연결_20250221.txt quarter=1Q
+2026-01-11 01:19:10,996 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_금융기타_연결_20250221.txt
+2026-01-11 01:19:11,046 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.049s total=0.063s
+2026-01-11 01:19:11,046 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_금융기타_연결_20250221.txt rows=1942
+2026-01-11 01:19:11,048 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1942
+2026-01-11 01:19:11,271 [INFO] [extract_rows_from_df] account_name_apply_start rows=875
+2026-01-11 01:19:11,430 [INFO] [extract_rows_from_df] account_name_apply_end rows=875 elapsed=0.160s
+2026-01-11 01:19:11,445 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=246
+2026-01-11 01:19:11,459 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=246 elapsed=0.014s
+2026-01-11 01:19:11,476 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=1215
+2026-01-11 01:19:11,518 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=1172 elapsed=0.041s
+2026-01-11 01:19:11,701 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1942 out_longrows=1172
+2026-01-11 01:19:11,704 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_보험_20250221.txt quarter=1Q
+2026-01-11 01:19:11,714 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_보험_20250221.txt
+2026-01-11 01:19:11,745 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.031s total=0.042s
+2026-01-11 01:19:11,746 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_보험_20250221.txt rows=1217
+2026-01-11 01:19:11,747 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1217
+2026-01-11 01:19:11,903 [INFO] [extract_rows_from_df] account_name_apply_start rows=532
+2026-01-11 01:19:12,008 [INFO] [extract_rows_from_df] account_name_apply_end rows=532 elapsed=0.105s
+2026-01-11 01:19:12,019 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=88
+2026-01-11 01:19:12,030 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=88 elapsed=0.011s
+2026-01-11 01:19:12,042 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=645
+2026-01-11 01:19:12,066 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=645 elapsed=0.024s
+2026-01-11 01:19:12,174 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1217 out_longrows=645
+2026-01-11 01:19:12,176 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_보험_연결_20250221.txt quarter=1Q
+2026-01-11 01:19:12,183 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_보험_연결_20250221.txt
+2026-01-11 01:19:12,214 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.030s total=0.038s
+2026-01-11 01:19:12,215 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_보험_연결_20250221.txt rows=1117
+2026-01-11 01:19:12,216 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1117
+2026-01-11 01:19:12,367 [INFO] [extract_rows_from_df] account_name_apply_start rows=493
+2026-01-11 01:19:12,454 [INFO] [extract_rows_from_df] account_name_apply_end rows=493 elapsed=0.087s
+2026-01-11 01:19:12,465 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=78
+2026-01-11 01:19:12,476 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=78 elapsed=0.012s
+2026-01-11 01:19:12,491 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=630
+2026-01-11 01:19:12,518 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=625 elapsed=0.027s
+2026-01-11 01:19:12,618 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1117 out_longrows=625
+2026-01-11 01:19:12,620 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_연결_20250221.txt quarter=1Q
+2026-01-11 01:19:12,977 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_연결_20250221.txt
+2026-01-11 01:19:13,862 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.885s total=1.242s
+2026-01-11 01:19:13,863 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_연결_20250221.txt rows=49786
+2026-01-11 01:19:13,868 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=49786
+2026-01-11 01:19:18,337 [INFO] [extract_rows_from_df] account_name_apply_start rows=16622
+2026-01-11 01:19:20,806 [INFO] [extract_rows_from_df] account_name_apply_end rows=16622 elapsed=2.469s
+2026-01-11 01:19:20,946 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=4650
+2026-01-11 01:19:21,066 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=4650 elapsed=0.120s
+2026-01-11 01:19:21,517 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=44122
+2026-01-11 01:19:22,996 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=41621 elapsed=1.479s
+2026-01-11 01:19:27,643 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=49786 out_longrows=41621
+2026-01-11 01:19:27,710 [INFO] [2024_1Q] saved: 2024_1Q.csv (rows=2616)
+2026-01-11 01:19:27,711 [INFO] Done.
+2026-01-11 01:19:27,717 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_은행_20250221.txt quarter=1Q
+2026-01-11 01:19:27,722 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_은행_20250221.txt
+2026-01-11 01:19:27,741 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.018s total=0.023s
+2026-01-11 01:19:27,741 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_은행_20250221.txt rows=448
+2026-01-11 01:19:27,761 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=448
+2026-01-11 01:19:27,861 [INFO] [extract_rows_from_df] account_name_apply_start rows=215
+2026-01-11 01:19:27,912 [INFO] [extract_rows_from_df] account_name_apply_end rows=215 elapsed=0.051s
+2026-01-11 01:19:27,922 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=56
+2026-01-11 01:19:27,931 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=56 elapsed=0.009s
+2026-01-11 01:19:27,938 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=281
+2026-01-11 01:19:27,950 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=281 elapsed=0.012s
+2026-01-11 01:19:28,018 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=448 out_longrows=281
+2026-01-11 01:19:28,025 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_은행_연결_20250221.txt quarter=1Q
+2026-01-11 01:19:28,029 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_은행_연결_20250221.txt
+2026-01-11 01:19:28,048 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.019s total=0.024s
+2026-01-11 01:19:28,049 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_은행_연결_20250221.txt rows=480
+2026-01-11 01:19:28,049 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=480
+2026-01-11 01:19:28,159 [INFO] [extract_rows_from_df] account_name_apply_start rows=232
+2026-01-11 01:19:28,208 [INFO] [extract_rows_from_df] account_name_apply_end rows=232 elapsed=0.048s
+2026-01-11 01:19:28,217 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=64
+2026-01-11 01:19:28,227 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=64 elapsed=0.009s
+2026-01-11 01:19:28,234 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=308
+2026-01-11 01:19:28,247 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=299 elapsed=0.013s
+2026-01-11 01:19:28,323 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=480 out_longrows=299
+2026-01-11 01:19:28,324 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_증권_20250221.txt quarter=1Q
+2026-01-11 01:19:28,331 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_증권_20250221.txt
+2026-01-11 01:19:28,362 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.031s total=0.038s
+2026-01-11 01:19:28,363 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_증권_20250221.txt rows=1009
+2026-01-11 01:19:28,364 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1009
+2026-01-11 01:19:28,538 [INFO] [extract_rows_from_df] account_name_apply_start rows=479
+2026-01-11 01:19:28,628 [INFO] [extract_rows_from_df] account_name_apply_end rows=479 elapsed=0.090s
+2026-01-11 01:19:28,641 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=105
+2026-01-11 01:19:28,652 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=105 elapsed=0.012s
+2026-01-11 01:19:28,663 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=602
+2026-01-11 01:19:28,686 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=602 elapsed=0.023s
+2026-01-11 01:19:28,794 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1009 out_longrows=602
+2026-01-11 01:19:28,796 [INFO] [read_txt_from_file] enter path=2024_1분기보고서_03_포괄손익계산서_증권_연결_20250221.txt quarter=1Q
+2026-01-11 01:19:28,803 [INFO] [read_txt_from_file] c_engine_start path=2024_1분기보고서_03_포괄손익계산서_증권_연결_20250221.txt
+2026-01-11 01:19:28,838 [INFO] [read_txt_from_file] c_engine_ok elapsed=0.035s total=0.043s
+2026-01-11 01:19:28,839 [INFO] [CHECK][READ] file=2024_1분기보고서_03_포괄손익계산서_증권_연결_20250221.txt rows=1079
+2026-01-11 01:19:28,840 [INFO] [extract_rows_from_df] start quarter=1Q rows_in=1079
+2026-01-11 01:19:29,033 [INFO] [extract_rows_from_df] account_name_apply_start rows=508
+2026-01-11 01:19:29,141 [INFO] [extract_rows_from_df] account_name_apply_end rows=508 elapsed=0.108s
+2026-01-11 01:19:29,157 [INFO] [extract_rows_from_df] tag_fuzzy_apply_start rows=116
+2026-01-11 01:19:29,168 [INFO] [extract_rows_from_df] tag_fuzzy_apply_end rows=116 elapsed=0.011s
+2026-01-11 01:19:29,179 [INFO] [extract_rows_from_df] stmt_group_filter_start rows=651
+2026-01-11 01:19:29,203 [INFO] [extract_rows_from_df] stmt_group_filter_end rows=628 elapsed=0.024s
+2026-01-11 01:19:29,309 [INFO] [CHECK][EXTRACT] quarter=1Q in_rows=1079 out_longrows=628
+2026-01-11 01:19:29,310 [INFO] [2024_1Q] zip_end path=2024_1Q_PL_20250221181911 elapsed=36.549s
+2026-01-11 01:19:29,311 [INFO] [build_candidates] start rows=239289
+2026-01-11 01:19:36,990 [INFO] [CHECK][CAND] total_rows=376698
+2026-01-11 01:19:37,067 [INFO] [CHECK][CAND][BY_COL_ID] TOP10 cis_oci=22147 is_eps=18075 cf_capex=17892 bs_total_debt=15629 is_net_income=14818 is_sga=14326 is_revenue=13961 cis_ci=11875 is_finance_income=11738 bs_current_assets=11666
+2026-01-11 01:19:37,180 [INFO] [CHECK][CAND][BY_STMT_GROUP] CIS=180530 CF=93784 BS=86475 IS=12806 SCE=3103
+2026-01-11 01:19:37,668 [INFO] [CHECK][CAND][BY_SOURCE] code=265282 account_nm_loose=71408 fuzzy=29783 account_nm_strict=9551 account_nm_fallback=674
+2026-01-11 01:19:37,669 [INFO] [build_candidates] end candidates=376698
+2026-01-11 01:20:13,728 [INFO] [select_best] before rows=376366
+2026-01-11 01:20:16,697 [INFO] [select_best] after wide_rows=2617 selected_ids=91472
+2026-01-11 01:20:16,703 [INFO] [CHECK][ITER] iter=1 cand_rows=376366
+2026-01-11 01:20:16,703 [INFO] [max_iter] start iter=1 cand_rows=376366
+2026-01-11 01:20:16,703 [INFO] [build_derived_candidates] start wide_rows=2617 cand_rows=376366
+2026-01-11 01:20:16,924 [INFO] [build_derived_candidates] scope_map elapsed=0.220s
+2026-01-11 01:20:17,388 [INFO] [build_derived_candidates] fmt_map elapsed=0.464s
+2026-01-11 01:20:19,590 [INFO] [build_derived_candidates] lookup_maps elapsed=2.201s
+2026-01-11 01:20:21,728 [INFO] [build_derived_candidates] loop_elapsed=2.137s
+2026-01-11 01:20:21,729 [INFO] [build_derived_candidates] blocks_s bs_totals=0.134 bs_current=0.090 equity_components=0.078 scope_structural=0.152 capex_fallback=0.027 dividends_fallback=0.025 debt_fallback=0.023 cf_net=0.170 cf_cash=0.053 cf_components=0.203 tax_net=0.051 pretax=0.030 gross_profit=0.055 revenue=0.023 op_income_sga=0.044 cont_disc=0.140 oci_ci=0.203
+2026-01-11 01:20:21,729 [INFO] [build_derived_candidates] count=7698
+2026-01-11 01:20:21,730 [INFO] [build_derived_candidates] total_elapsed=5.026s
+2026-01-11 01:20:32,600 [INFO] [select_best] before rows=384064
+2026-01-11 01:20:35,919 [INFO] [select_best] after wide_rows=2617 selected_ids=97165
+2026-01-11 01:20:35,920 [INFO] [max_iter] end iter=1 cand_rows=384064
+2026-01-11 01:20:35,926 [INFO] [CHECK][ITER] iter=1 elapsed=19.223s
+2026-01-11 01:20:35,926 [INFO] [CHECK][ITER] iter=2 cand_rows=384064
+2026-01-11 01:20:35,927 [INFO] [max_iter] start iter=2 cand_rows=384064
+2026-01-11 01:20:35,927 [INFO] [build_derived_candidates] start wide_rows=2617 cand_rows=384064
+2026-01-11 01:20:36,160 [INFO] [build_derived_candidates] scope_map elapsed=0.233s
+2026-01-11 01:20:36,607 [INFO] [build_derived_candidates] fmt_map elapsed=0.447s
+2026-01-11 01:20:38,700 [INFO] [build_derived_candidates] lookup_maps elapsed=2.092s
+2026-01-11 01:20:40,247 [INFO] [build_derived_candidates] loop_elapsed=1.546s
+2026-01-11 01:20:40,248 [INFO] [build_derived_candidates] blocks_s bs_totals=0.107 bs_current=0.071 equity_components=0.035 scope_structural=0.068 capex_fallback=0.021 dividends_fallback=0.019 debt_fallback=0.019 cf_net=0.116 cf_cash=0.039 cf_components=0.190 tax_net=0.035 pretax=0.018 gross_profit=0.041 revenue=0.018 op_income_sga=0.035 cont_disc=0.104 oci_ci=0.115
+2026-01-11 01:20:40,248 [INFO] [build_derived_candidates] count=1974
+2026-01-11 01:20:40,248 [INFO] [build_derived_candidates] total_elapsed=4.321s
+2026-01-11 01:20:49,457 [INFO] [select_best] before rows=386038
+2026-01-11 01:20:52,935 [INFO] [select_best] after wide_rows=2617 selected_ids=97262
+2026-01-11 01:20:52,936 [INFO] [max_iter] end iter=2 cand_rows=386038
+2026-01-11 01:20:52,941 [INFO] [CHECK][ITER] iter=2 elapsed=17.015s
+2026-01-11 01:21:04,943 [INFO] [select_best] before rows=392402
+2026-01-11 01:21:08,482 [INFO] [select_best] after wide_rows=2617 selected_ids=97262
+2026-01-11 01:21:30,558 [INFO] [2024_1Q] saved: 2024_1Q.csv (rows=2616)
+2026-01-11 01:21:30,558 [INFO] Done.

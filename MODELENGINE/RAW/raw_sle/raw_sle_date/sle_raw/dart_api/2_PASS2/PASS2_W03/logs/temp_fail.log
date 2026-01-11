@@ -1,0 +1,6 @@
+2016	11013	01569102	388790	라이콤	TEMPORARY	HTTPSConnectionPool(host='opendart.fss.or.kr', port=443): Max retries exceeded with url: /api/fnlttSinglAcntAll.json?crtfc_key=06957560db83653d69674bb1fa02977e0579d92b&corp_code=01569102&bsns_year=201
+2016	11014	01416457	341160	하나금융15호기업인수목적	TEMPORARY	HTTPSConnectionPool(host='opendart.fss.or.kr', port=443): Max retries exceeded with url: /api/fnlttSinglAcnt.json?crtfc_key=06957560db83653d69674bb1fa02977e0579d92b&corp_code=01416457&bsns_year=2016&r
+2018	11011	00974927	160550	NEW	TEMPORARY	DART_STATUS_020 사용한도를 초과하였습니다.
+2015	11011	01933981	000680	비엔케이제3호스팩	TEMPORARY	DART_STATUS_020 사용한도를 초과하였습니다.
+2018	11011	00867973	294630	서남	TEMPORARY	DART_STATUS_020 사용한도를 초과하였습니다.
+2017	11012	01309388	322180	LS티라유텍	TEMPORARY	DART_STATUS_020 사용한도를 초과하였습니다.

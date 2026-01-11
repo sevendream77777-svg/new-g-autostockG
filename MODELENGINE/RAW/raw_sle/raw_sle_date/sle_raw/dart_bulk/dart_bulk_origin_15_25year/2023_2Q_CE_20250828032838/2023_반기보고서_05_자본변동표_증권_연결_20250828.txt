@@ -1,0 +1,233 @@
+재무제표종류	종목코드	회사명	시장구분	업종	업종명	결산월	결산기준일	보고서종류	통화	항목코드	항목명	당기 반기말	전기말	전전기말	
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_EquityAtBeginningOfPeriod	         기초자본	61,434,398,200		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AnnualDividendsPaid	               현금배당	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl	               종속기업에 대한 소유지분의 변동에 따른 증가(감소)	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughOtherDistributionsToOwners	               기타 배분에 따른 감소	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners	               소유주와의 거래 합계	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ChangesInEquity	            자본 증가(감소) 합계	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ComprehensiveIncome	               총포괄손익	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정채무상품평가손익	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncome	                  기타포괄손익	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation	                  해외사업환산손익	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_Equity	         자본총계	61,434,398,200		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_EquityAtBeginningOfPeriod	         기초자본	49,784,670,650		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AnnualDividendsPaid	               현금배당	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl	               종속기업에 대한 소유지분의 변동에 따른 증가(감소)	-29,943,100		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughOtherDistributionsToOwners	               기타 배분에 따른 감소	1,188,679,245		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners	               소유주와의 거래 합계	-1,218,622,345		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ChangesInEquity	            자본 증가(감소) 합계	-1,218,622,345		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ComprehensiveIncome	               총포괄손익	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정채무상품평가손익	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncome	                  기타포괄손익	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation	                  해외사업환산손익	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_Equity	         자본총계	48,566,048,305		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_EquityAtBeginningOfPeriod	         기초자본	-589,355,834		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AnnualDividendsPaid	               현금배당	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl	               종속기업에 대한 소유지분의 변동에 따른 증가(감소)	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughOtherDistributionsToOwners	               기타 배분에 따른 감소	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners	               소유주와의 거래 합계	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ChangesInEquity	            자본 증가(감소) 합계	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ComprehensiveIncome	               총포괄손익	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정채무상품평가손익	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncome	                  기타포괄손익	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation	                  해외사업환산손익	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_Equity	         자본총계	-589,355,834		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_EquityAtBeginningOfPeriod	         기초자본	133,624,564		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AnnualDividendsPaid	               현금배당	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl	               종속기업에 대한 소유지분의 변동에 따른 증가(감소)	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughOtherDistributionsToOwners	               기타 배분에 따른 감소	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners	               소유주와의 거래 합계	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ChangesInEquity	            자본 증가(감소) 합계	-66,195,996		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ComprehensiveIncome	               총포괄손익	-66,195,996		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정채무상품평가손익	-133,599,118		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncome	                  기타포괄손익	-66,195,996		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation	                  해외사업환산손익	67,403,122		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_Equity	         자본총계	67,428,568		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_EquityAtBeginningOfPeriod	         기초자본	113,683,591,861		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AnnualDividendsPaid	               현금배당	7,532,060,389		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl	               종속기업에 대한 소유지분의 변동에 따른 증가(감소)	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughOtherDistributionsToOwners	               기타 배분에 따른 감소	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners	               소유주와의 거래 합계	-7,532,060,389		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ChangesInEquity	            자본 증가(감소) 합계	-722,556,030		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ComprehensiveIncome	               총포괄손익	6,809,504,359		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정채무상품평가손익	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncome	                  기타포괄손익	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation	                  해외사업환산손익	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	6,809,504,359		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_Equity	         자본총계	112,961,035,831		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_EquityAtBeginningOfPeriod	         기초자본	224,446,929,441		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AnnualDividendsPaid	               현금배당	7,532,060,389		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl	               종속기업에 대한 소유지분의 변동에 따른 증가(감소)	-29,943,100		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughOtherDistributionsToOwners	               기타 배분에 따른 감소	1,188,679,245		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners	               소유주와의 거래 합계	-8,750,682,734		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ChangesInEquity	            자본 증가(감소) 합계	-2,007,374,371		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ComprehensiveIncome	               총포괄손익	6,743,308,363		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정채무상품평가손익	-133,599,118		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncome	                  기타포괄손익	-66,195,996		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation	                  해외사업환산손익	67,403,122		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	6,809,504,359		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_Equity	         자본총계	222,439,555,070		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_EquityAtBeginningOfPeriod	         기초자본	49,353,795,663		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AnnualDividendsPaid	               현금배당	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl	               종속기업에 대한 소유지분의 변동에 따른 증가(감소)	-6,466,531		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughOtherDistributionsToOwners	               기타 배분에 따른 감소	1,061,320,755		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners	               소유주와의 거래 합계	-1,067,787,286		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ChangesInEquity	            자본 증가(감소) 합계	-660,166,512		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ComprehensiveIncome	               총포괄손익	407,620,774		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정채무상품평가손익	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncome	                  기타포괄손익	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation	                  해외사업환산손익	0		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	407,620,774		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_Equity	         자본총계	48,693,629,151		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_EquityAtBeginningOfPeriod	         기초자본	273,800,725,104		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AnnualDividendsPaid	               현금배당	7,532,060,389		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl	               종속기업에 대한 소유지분의 변동에 따른 증가(감소)	-36,409,631		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughOtherDistributionsToOwners	               기타 배분에 따른 감소	2,250,000,000		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseThroughTransactionsWithOwners	               소유주와의 거래 합계	-9,818,470,020		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ChangesInEquity	            자본 증가(감소) 합계	-2,667,540,883		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ComprehensiveIncome	               총포괄손익	7,150,929,137		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정채무상품평가손익	-133,599,118		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncome	                  기타포괄손익	-66,195,996		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation	                  해외사업환산손익	67,403,122		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               당기순이익(손실)	7,217,125,133		
+ 자본변동표, 증권 - 연결	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_Equity	         자본총계	271,133,184,221	273,800,725,104	
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_EquityAtBeginningOfPeriod	         기초자본	82,200,000,000		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AnnualDividendsPaid	               연차배당	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PurchaseOfTreasuryShares	                  자기주식의 취득	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_ShareOfRetainedEarningsOfAssociatesAndJointVenturesAccountedForUsingEquityMethod	               지분법 이익잉여금 변동	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialLiabilitiesDesignatedAtFairValueThroughProfitOrLoss	                     당기손익-공정가치 인식 지정 금융부채 평가손익 - 신용위험 변동	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfFinancialLiabilitiesDesignatedAtFairValueThroughProfitOrLoss	                     당기손익-공정가치 인식 지정 금융부채 처분손익 - 신용위험 변동	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialLiabilityAttributableToChangeInCreditRiskOfLiability	                     2. 당기손익-공정가치측정지정금융부채관련손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     1. 기타포괄손익-공정가치측정채무상품관련손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산처분손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산관련손익 합계	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfInvestmentsInEquityInstruments	                     기타포괄손익-공정가치측정지분증권평가손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfInvestmentsInEquityInstruments	                     기타포괄손익-공정가치측정지분증권처분손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesFromInvestmentsInEquityInstruments	                     1. 기타포괄손익-공정가치측정지분상품관련손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation	                  2. 해외사업환산손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans	                  3. 확정급여제도의 재측정요소	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               VIII. 당기순이익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_Equity	         자본총계	82,200,000,000		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_EquityAtBeginningOfPeriod	         기초자본	113,990,635,994		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AnnualDividendsPaid	               연차배당	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PurchaseOfTreasuryShares	                  자기주식의 취득	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_ShareOfRetainedEarningsOfAssociatesAndJointVenturesAccountedForUsingEquityMethod	               지분법 이익잉여금 변동	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialLiabilitiesDesignatedAtFairValueThroughProfitOrLoss	                     당기손익-공정가치 인식 지정 금융부채 평가손익 - 신용위험 변동	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfFinancialLiabilitiesDesignatedAtFairValueThroughProfitOrLoss	                     당기손익-공정가치 인식 지정 금융부채 처분손익 - 신용위험 변동	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialLiabilityAttributableToChangeInCreditRiskOfLiability	                     2. 당기손익-공정가치측정지정금융부채관련손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     1. 기타포괄손익-공정가치측정채무상품관련손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산처분손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산관련손익 합계	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfInvestmentsInEquityInstruments	                     기타포괄손익-공정가치측정지분증권평가손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfInvestmentsInEquityInstruments	                     기타포괄손익-공정가치측정지분증권처분손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesFromInvestmentsInEquityInstruments	                     1. 기타포괄손익-공정가치측정지분상품관련손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation	                  2. 해외사업환산손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans	                  3. 확정급여제도의 재측정요소	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               VIII. 당기순이익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_Equity	         자본총계	113,990,635,994		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_EquityAtBeginningOfPeriod	         기초자본	-182,004,660,564		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AnnualDividendsPaid	               연차배당	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PurchaseOfTreasuryShares	                  자기주식의 취득	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_ShareOfRetainedEarningsOfAssociatesAndJointVenturesAccountedForUsingEquityMethod	               지분법 이익잉여금 변동	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialLiabilitiesDesignatedAtFairValueThroughProfitOrLoss	                     당기손익-공정가치 인식 지정 금융부채 평가손익 - 신용위험 변동	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfFinancialLiabilitiesDesignatedAtFairValueThroughProfitOrLoss	                     당기손익-공정가치 인식 지정 금융부채 처분손익 - 신용위험 변동	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialLiabilityAttributableToChangeInCreditRiskOfLiability	                     2. 당기손익-공정가치측정지정금융부채관련손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     1. 기타포괄손익-공정가치측정채무상품관련손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산처분손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산관련손익 합계	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfInvestmentsInEquityInstruments	                     기타포괄손익-공정가치측정지분증권평가손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfInvestmentsInEquityInstruments	                     기타포괄손익-공정가치측정지분증권처분손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesFromInvestmentsInEquityInstruments	                     1. 기타포괄손익-공정가치측정지분상품관련손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation	                  2. 해외사업환산손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans	                  3. 확정급여제도의 재측정요소	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               VIII. 당기순이익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_Equity	         자본총계	-182,004,660,564		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_EquityAtBeginningOfPeriod	         기초자본	162,177,747,458		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AnnualDividendsPaid	               연차배당	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PurchaseOfTreasuryShares	                  자기주식의 취득	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_ShareOfRetainedEarningsOfAssociatesAndJointVenturesAccountedForUsingEquityMethod	               지분법 이익잉여금 변동	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialLiabilitiesDesignatedAtFairValueThroughProfitOrLoss	                     당기손익-공정가치 인식 지정 금융부채 평가손익 - 신용위험 변동	-17,667,715		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfFinancialLiabilitiesDesignatedAtFairValueThroughProfitOrLoss	                     당기손익-공정가치 인식 지정 금융부채 처분손익 - 신용위험 변동	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialLiabilityAttributableToChangeInCreditRiskOfLiability	                     2. 당기손익-공정가치측정지정금융부채관련손익	-17,667,715		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     1. 기타포괄손익-공정가치측정채무상품관련손익	86,535,112		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산처분손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산관련손익 합계	86,535,112		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfInvestmentsInEquityInstruments	                     기타포괄손익-공정가치측정지분증권평가손익	13,994,324,519		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfInvestmentsInEquityInstruments	                     기타포괄손익-공정가치측정지분증권처분손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesFromInvestmentsInEquityInstruments	                     1. 기타포괄손익-공정가치측정지분상품관련손익	13,994,324,519		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation	                  2. 해외사업환산손익	-622,300,076		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans	                  3. 확정급여제도의 재측정요소	73,634,222		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               VIII. 당기순이익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_Equity	         자본총계	175,692,273,520		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_EquityAtBeginningOfPeriod	         기초자본	1,288,012,152,013		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AnnualDividendsPaid	               연차배당	-32,092,734,000		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PurchaseOfTreasuryShares	                  자기주식의 취득	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_ShareOfRetainedEarningsOfAssociatesAndJointVenturesAccountedForUsingEquityMethod	               지분법 이익잉여금 변동	-316,840		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialLiabilitiesDesignatedAtFairValueThroughProfitOrLoss	                     당기손익-공정가치 인식 지정 금융부채 평가손익 - 신용위험 변동	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfFinancialLiabilitiesDesignatedAtFairValueThroughProfitOrLoss	                     당기손익-공정가치 인식 지정 금융부채 처분손익 - 신용위험 변동	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialLiabilityAttributableToChangeInCreditRiskOfLiability	                     2. 당기손익-공정가치측정지정금융부채관련손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     1. 기타포괄손익-공정가치측정채무상품관련손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산처분손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산관련손익 합계	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfInvestmentsInEquityInstruments	                     기타포괄손익-공정가치측정지분증권평가손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfInvestmentsInEquityInstruments	                     기타포괄손익-공정가치측정지분증권처분손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesFromInvestmentsInEquityInstruments	                     1. 기타포괄손익-공정가치측정지분상품관련손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation	                  2. 해외사업환산손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans	                  3. 확정급여제도의 재측정요소	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               VIII. 당기순이익	73,909,294,056		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_Equity	         자본총계	1,329,828,395,229		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_EquityAtBeginningOfPeriod	         기초자본	1,464,375,874,901		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AnnualDividendsPaid	               연차배당	-32,092,734,000		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PurchaseOfTreasuryShares	                  자기주식의 취득	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_ShareOfRetainedEarningsOfAssociatesAndJointVenturesAccountedForUsingEquityMethod	               지분법 이익잉여금 변동	-316,840		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialLiabilitiesDesignatedAtFairValueThroughProfitOrLoss	                     당기손익-공정가치 인식 지정 금융부채 평가손익 - 신용위험 변동	-17,667,715		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfFinancialLiabilitiesDesignatedAtFairValueThroughProfitOrLoss	                     당기손익-공정가치 인식 지정 금융부채 처분손익 - 신용위험 변동	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialLiabilityAttributableToChangeInCreditRiskOfLiability	                     2. 당기손익-공정가치측정지정금융부채관련손익	-17,667,715		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     1. 기타포괄손익-공정가치측정채무상품관련손익	86,535,112		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산처분손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산관련손익 합계	86,535,112		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfInvestmentsInEquityInstruments	                     기타포괄손익-공정가치측정지분증권평가손익	13,994,324,519		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfInvestmentsInEquityInstruments	                     기타포괄손익-공정가치측정지분증권처분손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesFromInvestmentsInEquityInstruments	                     1. 기타포괄손익-공정가치측정지분상품관련손익	13,994,324,519		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation	                  2. 해외사업환산손익	-622,300,076		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans	                  3. 확정급여제도의 재측정요소	73,634,222		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               VIII. 당기순이익	73,909,294,056		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_Equity	         자본총계	1,519,706,644,179		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_EquityAtBeginningOfPeriod	         기초자본	70,850,079,521		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AnnualDividendsPaid	               연차배당	-1,942,286,250		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PurchaseOfTreasuryShares	                  자기주식의 취득	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_ShareOfRetainedEarningsOfAssociatesAndJointVenturesAccountedForUsingEquityMethod	               지분법 이익잉여금 변동	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialLiabilitiesDesignatedAtFairValueThroughProfitOrLoss	                     당기손익-공정가치 인식 지정 금융부채 평가손익 - 신용위험 변동	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfFinancialLiabilitiesDesignatedAtFairValueThroughProfitOrLoss	                     당기손익-공정가치 인식 지정 금융부채 처분손익 - 신용위험 변동	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialLiabilityAttributableToChangeInCreditRiskOfLiability	                     2. 당기손익-공정가치측정지정금융부채관련손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     1. 기타포괄손익-공정가치측정채무상품관련손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산처분손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산관련손익 합계	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfInvestmentsInEquityInstruments	                     기타포괄손익-공정가치측정지분증권평가손익	-30,879		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfInvestmentsInEquityInstruments	                     기타포괄손익-공정가치측정지분증권처분손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesFromInvestmentsInEquityInstruments	                     1. 기타포괄손익-공정가치측정지분상품관련손익	-30,879		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation	                  2. 해외사업환산손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans	                  3. 확정급여제도의 재측정요소	-4,248,552		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               VIII. 당기순이익	3,936,914,005		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_Equity	         자본총계	72,840,427,845		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_EquityAtBeginningOfPeriod	         기초자본	1,535,225,954,422		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AnnualDividendsPaid	               연차배당	-34,035,020,250		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PurchaseOfTreasuryShares	                  자기주식의 취득	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_ShareOfRetainedEarningsOfAssociatesAndJointVenturesAccountedForUsingEquityMethod	               지분법 이익잉여금 변동	-316,840		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialLiabilitiesDesignatedAtFairValueThroughProfitOrLoss	                     당기손익-공정가치 인식 지정 금융부채 평가손익 - 신용위험 변동	-17,667,715		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfFinancialLiabilitiesDesignatedAtFairValueThroughProfitOrLoss	                     당기손익-공정가치 인식 지정 금융부채 처분손익 - 신용위험 변동	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialLiabilityAttributableToChangeInCreditRiskOfLiability	                     2. 당기손익-공정가치측정지정금융부채관련손익	-17,667,715		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     1. 기타포괄손익-공정가치측정채무상품관련손익	86,535,112		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산처분손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncome	                     기타포괄손익-공정가치측정금융자산관련손익 합계	86,535,112		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxChangeInFairValueOfInvestmentsInEquityInstruments	                     기타포괄손익-공정가치측정지분증권평가손익	13,994,293,640		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_OtherComprehensiveIncomeNetOfTaxDisposalOfInvestmentsInEquityInstruments	                     기타포괄손익-공정가치측정지분증권처분손익	0		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesFromInvestmentsInEquityInstruments	                     1. 기타포괄손익-공정가치측정지분상품관련손익	13,994,293,640		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslation	                  2. 해외사업환산손익	-622,300,076		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans	                  3. 확정급여제도의 재측정요소	69,385,670		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               VIII. 당기순이익	77,846,208,061		
+ 자본변동표, 증권 - 연결	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_Equity	         자본총계	1,592,547,072,024	1,535,225,954,422	

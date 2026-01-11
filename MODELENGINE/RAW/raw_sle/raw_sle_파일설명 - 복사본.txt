@@ -1,0 +1,40 @@
+announce_create.py announce (announce_date 후처리할 때만 필요) 테스트필요
+announce_merge.py announce 병합
+
+build_bulk_long_form.py (bulk 원본 → long‑form)
+build_dart_api.py (long‑form → wide‑form)
+build_final_column.py (기존 build_v49_wide_v4, long-form을 완성형 확장 컬럼으로 생성)
+
+code_creat.py (코드/법인 매핑 테이블 만들 때만 필요)
+
+dart_api__merges.py (PASS1/2 → 3/4 병합)
+dart_api_create.py (PASS1/PASS2를 만듭니다)
+dart_bulk_create.py (기존 dart_bulk_v49_v8.py) (bulk 원본 → v49컬럼)
+dart_corp_list.xml (종목/법인 매핑 공통)
+div_amount_create.py (DPS 추가할 때만 필요)
+dvi_amount확보.txt (설명 문서)
+
+fetch_dart_list.py (announce list 캐시 만들 때만 필요)
+
+run_raw_sle.py (구형 11컬럼 수집 파이프라인)
+
+--------------------------------
+
+create_announce.py announce (announce_date 후처리할 때만 필요) 테스트필요
+merge_announce.py announce 병합
+
+build_long_form_dart_bulk.py (bulk 원본 → long‑form) "G:\autostockG\MODELENGINE\RAW\raw_sle\raw_sle_date\long_form_dart_bulk"
+build_long_form_wide_form_dart_api.py (long‑form → wide‑form)
+build_long_form_wide_form_dart_bulk.py (기존 build_v49_wide_v4, long-form을 완성형 확장 컬럼으로 생성)"G:\autostockG\MODELENGINE\RAW\raw_sle\raw_sle_date\long_form_wide_form_dart_bulk"
+build_49column_dart_bulk.py (기존 dart_bulk_v49_v8.py) (bulk 원본 → v49컬럼)
+
+merges_dart_api.py (PASS1/2 → 3/4 병합)
+create_dart_api.py (PASS1/PASS2를 만듭니다)
+
+dart_corp_list.xml (종목/법인 매핑 공통)
+div_amount_create.py (DPS 추가할 때만 필요)
+dvi_amount확보.txt (설명 문서)
+
+fetch_dart_list.py (announce list 캐시 만들 때만 필요)
+
+run_raw_sle.py (구형 11컬럼 수집 파이프라인)

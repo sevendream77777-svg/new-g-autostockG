@@ -1,0 +1,6 @@
+2015	11011	01902990	000370	KB제32호스팩	TEMPORARY	DART_STATUS_020 사용한도를 초과하였습니다.
+2015	11011	01086812	205290	케미메디	TEMPORARY	HTTPSConnectionPool(host='opendart.fss.or.kr', port=443): Max retries exceeded with url: /api/fnlttSinglAcntAll.json?crtfc_key=138873b699903caa40bbcc81dd5892dae42b9f18&corp_code=01086812&bsns_year=201
+2015	11011	01847550	484130	하나34호스팩	TEMPORARY	HTTPSConnectionPool(host='opendart.fss.or.kr', port=443): Max retries exceeded with url: /api/fnlttSinglAcnt.json?crtfc_key=138873b699903caa40bbcc81dd5892dae42b9f18&corp_code=01847550&bsns_year=2015&r
+2018	11011	01316254	298050	HS효성첨단소재	TEMPORARY	DART_STATUS_020 사용한도를 초과하였습니다.
+2017	11012	01335851	323990	박셀바이오	TEMPORARY	DART_STATUS_020 사용한도를 초과하였습니다.
+2017	11014	00632331	189700	디피앤케이	TEMPORARY	HTTPSConnectionPool(host='opendart.fss.or.kr', port=443): Max retries exceeded with url: /api/fnlttSinglAcnt.json?crtfc_key=e62b9224a9d42f3ebfec002ada8728f1c07baf06&corp_code=00632331&bsns_year=2017&r

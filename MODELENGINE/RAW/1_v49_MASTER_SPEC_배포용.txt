@@ -1,0 +1,601 @@
+================================================================================
+v49 MASTER SPEC (배포용 단일 규격 문서)
+================================================================================
+본 문서는 v49 데이터 파이프라인의 유일한 기준 문서이며,
+수집·검증·병합·학습·자동화 전 과정은 본 문서에만 의존한다.
+================================================================================
+
+
+
+################################################################################
+[SECTION 1] v49원천컬럼지침서_완성본_251222.txt
+################################################################################
+
+﻿================================================================================
+문서명: v49 원천 컬럼 표준화 및 통합 정밀 명세서 (Consolidated Specification)
+작성일: 2025.12.20
+기반문서: v49 원천 컬럼 표준화 기술 보고서, v49 원천컬럼 지침서251218
+목  적: 한국 주식시장 퀀트 분석을 위한 49개 핵심 데이터 컬럼의 정의, 중요도, 수집 로직 통합
+================================================================================
+
+[PART 1] Market_Daily (일별 시장 데이터: 컬럼 1~21)
+--------------------------------------------------------------------------------
+※ 핵심 원칙
+1. 의미 1개 = 컬럼명 1개: 같은 의미면 소스가 달라도 같은 이름 사용
+2. 모든 가격은 수정주가(Adjusted Price) 기준
+3. 주식수는 재무제표가 아닌 KRX 일별 상장주식수 사용
+4. 수집 원천: KRX 정보데이터시스템(MDC) 및 pykrx 라이브러리 활용
+--------------------------------------------------------------------------------
+
+[01] date
+- 중요도: ★★★★★
+- 컬럼명: date (거래일자)
+- 정  의: 정규 거래가 이루어진 날짜 (YYYY-MM-DD). 휴장일 데이터는 행(Row) 자체를 생성하지 않음 (0으로 채우기 금지).
+- 원  천: KRX 정보데이터시스템 > 일별 시세정보 (MDC)
+- 로직/코드:
+  1) pykrx.stock.get_market_ohlcv 호출 시 인덱스 날짜.
+  2) trdDd 파라미터로 지정하여 조회.
+  3) 검증: KRX 달력의 '개장일'과 일치해야 함.
+
+[02] code
+- 중요도: ★★★★★
+- 컬럼명: code (종목코드)
+- 정  의: KRX 단축코드 6자리 (예: 005930). 재무 데이터와 조인(Join)하는 핵심 Key.
+- 원  천: KRX 마스터 데이터 (MDC)
+- 로직/코드:
+  1) 데이터 타입: String (VARCHAR). 숫자 변환 시 앞자리 '0' 소실 주의.
+  2) pykrx.stock.get_market_ticker_list
+
+[03] is_trading_suspended
+- 중요도: ★★★★☆
+- 컬럼명: is_trading_suspended (거래정지 여부)
+- 정  의: 규제, 공시 위반 등으로 거래가 중단된 상태인지 여부 (Boolean).
+- 원  천: [별도수집] KRX 정보데이터시스템 > 이슈통계 > 매매거래정지종목
+- 로직/코드:
+  1) API 직접 지원 불가 (거래량=0 조건만으로는 불충분).
+  2) KRX 웹사이트(MDC0202) 스크래핑 또는 '전종목 지정내역' 확인 필요.
+
+[04] is_limit_reached
+- 중요도: ★★★☆☆
+- 컬럼명: is_limit_reached (상·하한가 도달 여부)
+- 정  의: 당일 고가/저가가 가격제한폭(±30%)에 도달했는지 여부. 이상치/급등락 필터용.
+- 원  천: KRX 시세 데이터 기반 파생 계산
+- 로직/코드:
+  1) API 필드 없음.
+  2) 로직: (High >= 전일종가 * 1.295) OR (Low <= 전일종가 * 0.705) 체크.
+  3) 등락률 ±29.5% 이상 여부로 판단.
+
+[05] adj_open
+- 중요도: ★★★★☆
+- 컬럼명: adj_open (수정 시가)
+- 정  의: 액면분할, 증자, 배당락 이벤트가 과거 데이터에 소급 적용된 시가.
+- 원  천: KRX MDC > 종목시세 > 개별종목 시세 추이
+- 로직/코드:
+  1) pykrx.stock.get_market_ohlcv(adjusted=True)
+  2) 필수: 과거 데이터(예: 삼성전자 2017년) 가격이 보정되었는지 확인.
+
+[06] adj_high
+- 중요도: ★★★★☆
+- 컬럼명: adj_high (수정 고가)
+- 정  의: 이벤트가 반영된 수정 고가.
+- 원  천: KRX MDC (수정주가 옵션)
+- 로직/코드: pykrx.stock.get_market_ohlcv(adjusted=True)
+
+[07] adj_low
+- 중요도: ★★★★☆
+- 컬럼명: adj_low (수정 저가)
+- 정  의: 이벤트가 반영된 수정 저가.
+- 원  천: KRX MDC (수정주가 옵션)
+- 로직/코드: pykrx.stock.get_market_ohlcv(adjusted=True)
+
+[08] adj_close
+- 중요도: ★★★★★
+- 컬럼명: adj_close (수정 종가)
+- 정  의: 이벤트가 반영된 수정 종가. 모든 수익률 계산의 기준값.
+- 원  천: KRX MDC (수정주가 옵션)
+- 로직/코드: pykrx.stock.get_market_ohlcv(adjusted=True)
+
+[09] volume
+- 중요도: ★★★★☆
+- 컬럼명: volume (거래량)
+- 정  의: 체결된 주식의 수량 (단위: 주).
+- 원  천: KRX MDC 일별 시세
+- 로직/코드: pykrx 결과의 volume 컬럼.
+
+[10] amount
+- 중요도: ★★★★☆
+- 컬럼명: amount (거래대금)
+- 정  의: 체결된 거래의 총 금액 (단위: 원). 실질 유동성 척도.
+- 원  천: KRX MDC 일별 시세
+- 로직/코드:
+  1) pykrx 결과의 amount 컬럼.
+  2) 소형주 필터링 시 volume보다 우선 사용.
+
+[11] shares_out_daily
+- 중요도: ★★★★★
+- 컬럼명: shares_out_daily (일별 상장주식수)
+- 정  의: 해당 거래일 기준 시장에 상장된 보통주 총 수. 증자/CB/소각/분할 등이 반영된 값. (분기 리포트 값 사용 금지)
+- 주  의: shares_out 금지 → 반드시 shares_out_daily 사용.
+- 원  천: KRX 상장종목정보 (MDCSTAT01901)
+- 로직/코드:
+  1) pykrx.stock.get_market_cap_by_ticker(date) > '상장주식수' 컬럼.
+  2) CB 전환, 유상증자 등이 즉시 반영된 값을 사용해야 시가총액 왜곡 방지.
+
+[12] market_cap
+- 중요도: ★★★★★
+- 컬럼명: market_cap (일별 시가총액)
+- 정  의: 수정종가(adj_close) × 일별상장주식수(shares_out_daily). 단위: 원. 밸류 분모·검증.
+- 원  천: KRX 상장종목정보 > 시가총액
+- 로직/코드: pykrx.stock.get_market_cap_by_ticker(date) > '시가총액' 컬럼.
+
+[13] frgn_net_amt
+- 중요도: ★★★★★
+- 컬럼명: frgn_net_amt (외국인 순매수금액)
+- 정  의: 외국인 투자자의 순매수(매수-매도) 거래대금 (단위: 원). 수량 아님.
+- 원  천: KRX 투자자별 거래실적
+- 로직/코드:
+  1) pykrx.stock.get_market_net_purchases... (buyer='외국인')
+  2) API 미지원 시 KRX 웹 '투자자별 매매' 스크래핑 필요.
+
+[14] frgn_hold_ratio
+- 중요도: ★★★★☆
+- 컬럼명: frgn_hold_ratio (외국인 보유비중)
+- 정  의: 전체 상장주식수 대비 외국인 보유 주식수 비율 (%, stock 개념).
+- 원  천: [별도수집] KRX 정보데이터시스템 > 외국인보유량
+- 로직/코드:
+  1) 공개 API 미제공 가능성 높음.
+  2) pykrx.stock.get_exhaustion_rates... 확인 필요, 없으면 웹 스크래핑.
+
+[15] inst_net_amt
+- 중요도: ★★★★☆
+- 컬럼명: inst_net_amt (기관 순매수금액)
+- 정  의: 기관계(금융투자+보험+투신+연기금 등) 전체 순매수 대금.
+- 원  천: KRX 투자자별 거래실적
+- 로직/코드: pykrx... (buyer='기관합계')
+
+[16] nps_net_amt
+- 중요도: ★★★★★
+- 컬럼명: nps_net_amt (연기금 순매수금액)
+- 정  의: 국민연금 등 연기금의 순매수 대금. 장기 투자(Smart Money) 지표.
+- 원  천: KRX 투자자별 거래실적 (연기금 분리 제공 시)
+- 로직/코드: pykrx... (buyer='연기금' 또는 '연기금등')
+
+[17] dealer_net_amt
+- 중요도: ★★★☆☆
+- 컬럼명: dealer_net_amt (금융투자 순매수금액)
+- 정  의: 증권사 고유 계정(Prop Trading) 거래 대금. 단기성 자금.
+- 원  천: KRX 투자자별 거래실적
+- 로직/코드: pykrx... (buyer='금융투자')
+
+[18] short_volume
+- 중요도: ★★★★☆
+- 컬럼명: short_volume (공매도 거래량)
+- 정  의: 당일 발생한 공매도 체결 수량.
+- 원  천: KRX 공매도 통계 (short.krx.co.kr)
+- 로직/코드:
+  1) 공개 API 없음. KRX 공매도 포털 데이터 스크래핑 또는 다운로드.
+  2) pykrx.stock.get_shorting_volume... (버전 확인 필요)
+
+[19] short_loan_balance
+- 중요도: ★★★★★
+- 컬럼명: short_loan_balance (대차잔고 주수)
+- 정  의: 공매도를 위해 대여된 주식의 잔고 수량. *반드시 잔고 수량(주) 기준 저장*. 금액 사용 금지.
+- 원  천: KRX 공매도 통계 > 대차거래 현황
+- 로직/코드:
+  1) 잔고금액은 주가 변동에 따라 왜곡되므로 반드시 '잔고수량' 수집.
+  2) pykrx.stock.get_shorting_balance...
+  3) 주의: 잔고금액(원)으로 받을 거면 다른 컬럼명으로 분리할 것.
+
+[20] sector_code
+- 중요도: ★★☆☆☆
+- 컬럼명: sector_code (업종 코드)
+- 정  의: 종목이 속한 산업군 코드.
+- 원  천: KRX 표준산업분류 (무료) 또는 FnGuide WICS (유료). 한 체계로 고정.
+- 로직/코드:
+  1) WICS는 유료 데이터이므로 무료 구현 시 KRX 업종코드 사용.
+  2) [확인불가] 무료 API로는 WICS 상세 코드 확보 불가.
+
+[21] sector_index_close
+- 중요도: ★★☆☆☆
+- 컬럼명: sector_index_close (섹터 지수 종가)
+- 정  의: 해당 종목이 속한 섹터 지수의 종가 (상대강도 계산용).
+- 원  천: KRX 지수 시세
+- 로직/코드: 종목별 섹터 파악 후 해당 섹터 지수 티커 매핑하여 종가 수집.
+
+
+================================================================================
+[PART 2] Financial_Reports (분기 재무 데이터: 컬럼 22~49)
+--------------------------------------------------------------------------------
+※ 핵심 원칙
+1. OpenDART fnlttSinglAcntAll (단일회사 전체 재무제표) API 사용
+2. 지배주주 귀속분(Net Income Parent) 사용 필수 (net_income 전체 순이익 제외)
+3. PIT(Point-In-Time) 공시 접수일(announce_date) 기준 매핑
+4. 조인키: corp_code + bsns_year + reprt_code + fs_div
+5. 재무는 account_id + sj_div + thstrm_amount로 확정
+--------------------------------------------------------------------------------
+
+[22] code
+- 중요도: ★★★★★
+- 컬럼명: code (종목코드)
+- 정  의: Market 데이터와 조인하기 위한 6자리 코드.
+- 로  직: OpenDART의 stock_code 필드 활용.
+- 비  고: 공시 목록과 추후 병합 대상.
+
+[23] corp_code
+- 중요도: ★★★★☆
+- 컬럼명: corp_code (DART 고유번호)
+- 정  의: DART 내부 관리용 8자리 코드.
+- 원  천: OpenDART corpCode.xml
+- 로  직: API 호출 시 필수 파라미터.
+- 비  고: 공시 목록과 추후 병합 대상.
+
+[24] bsns_year
+- 중요도: ★★★★★
+- 컬럼명: bsns_year (사업연도)
+- 정  의: 보고서 대상 연도 (예: 2023).
+- 로  직: API 파라미터.
+
+[25] reprt_code
+- 중요도: ★★★★★
+- 컬럼명: reprt_code (보고서 코드)
+- 정  의: 1분기(11013), 반기(11012), 3분기(11014), 사업보고서(11011).
+- 로  직: API 파라미터.
+
+[26] announce_date
+- 중요도: ★★★★★
+- 컬럼명: announce_date (공시 접수일자)
+- 정  의: 재무제표가 실제 대중에 공개된 날짜 (YYYYMMDD). PIT(Point-In-Time) 기준일.
+- 원  천: OpenDART 공시검색(list.json) > rcept_dt
+- 로  직:
+  1) 재무제표 데이터는 반드시 이 날짜 이후 시점의 주가와 매핑되어야 함.
+  2) 재무 본문이 아닌 공시목록의 rcept_dt를 따로 확보하여 고정.
+- 비  고: 공시 목록과 추후 병합 대상.
+
+[27] fs_div
+- 중요도: ★★★★★
+- 컬럼명: fs_div (재무제표 구분)
+- 정  의: CFS(연결) 또는 OFS(별도).
+- 로  직: 연결(CFS) 데이터를 우선 수집하고, 없을 경우 별도(OFS) 수집. 해당 데이터가 무엇인지 표기.
+
+[28] rcept_no
+- 중요도: ★★★★☆
+- 컬럼명: rcept_no (접수번호)
+- 정  의: 공시 보고서 고유 번호 (14자리). 추적 및 정정 연결용.
+- 로  직: OpenDART API 응답 헤더/필드.
+
+[29] version
+- 중요도: ★★★☆☆
+- 컬럼명: version (버전)
+- 정  의: 정정공시 발생 시 데이터 버전 관리.
+- 로  직: 동일 분기/연도에 대해 rcept_dt가 갱신되면 버전을 올리고 최신 데이터 사용.
+- 비  고: 공시 목록과 추후 병합 대상.
+
+--------------------------------------------------------------------------------
+[손익계산서 (IS/CIS)]
+--------------------------------------------------------------------------------
+
+[30] revenue
+- 중요도: ★★★★★
+- 컬럼명: revenue (매출액)
+- Account ID: ifrs-full_Revenue (우선), dart_Revenue (차순)
+- 로  직: 연결포괄손익계산서 기준.
+
+[31] cost_of_sales
+- 중요도: ★★★★☆
+- 컬럼명: cost_of_sales (매출원가)
+- Account ID: ifrs-full_CostOfSales
+- 로  직: 매출 - 원가 = 매출총이익. (Gross Profit은 Raw 저장 비권장하며 여기서 계산)
+
+[32] sga_expenses
+- 중요도: ★★★★☆
+- 컬럼명: sga_expenses (판관비)
+- Account ID: dart_SellingGeneralAdministrativeExpenses (우선), ifrs-full_SellingGeneralAndAdministrativeExpenses
+- 로  직: 한국 기업 계정과목 특성상 dart_ 태그 우선 권장.
+
+[33] op_income
+- 중요도: ★★★★★
+- 컬럼명: op_income (영업이익)
+- Account ID: dart_OperatingIncomeLoss (최우선), ifrs-full_OperatingProfitLoss
+- 로  직: K-IFRS상 영업이익(매출-원가-판관비)을 정확히 반영하는 dart_ 태그 사용 필수. (ifrs 표준 태그는 기타손익 포함 가능성 있음)
+
+[34] net_income_parent
+- 중요도: ★★★★★
+- 컬럼명: net_income_parent (지배주주 순이익)
+- 정  의: 모기업 주주에게 귀속되는 순이익. *전체 순이익(net_income) 사용 금지*.
+- Account ID: ifrs-full_ProfitLossAttributableToOwnersOfParent
+- 주  의: net_income(전체) vs net_income_parent(지배) 혼용 금지. 코어는 net_income_parent임.
+
+[35] eps_reported
+- 중요도: ★★★★☆
+- 컬럼명: eps_reported (공시 EPS)
+- 정  의: 기업이 공시한 기본주당순이익. is_eps 등 모호한 명칭 사용 금지.
+- Account ID: ifrs-full_EarningsPerShareBasic (희석 EPS는 대체 후보)
+- 로  직: 직접 계산하지 말고 공시된 값을 사용 (가중평균주식수 이슈 회피).
+
+--------------------------------------------------------------------------------
+[재무상태표 (BS)]
+--------------------------------------------------------------------------------
+
+[36] total_assets
+- 중요도: ★★★★☆
+- 컬럼명: total_assets (자산총계)
+- Account ID: ifrs-full_Assets
+
+[37] current_assets
+- 중요도: ★★★☆☆
+- 컬럼명: current_assets (유동자산)
+- Account ID: ifrs-full_CurrentAssets
+
+[38] total_liabilities
+- 중요도: ★★★☆☆
+- 컬럼명: total_liabilities (부채총계)
+- Account ID: ifrs-full_Liabilities
+
+[39] current_liabilities
+- 중요도: ★★★☆☆
+- 컬럼명: current_liabilities (유동부채)
+- Account ID: ifrs-full_CurrentLiabilities
+
+[40] total_equity
+- 중요도: ★★★☆☆
+- 컬럼명: total_equity (자본총계)
+- 정  의: 자본총계(전체). 검증 및 보조용.
+- Account ID: ifrs-full_Equity
+
+[41] equity_parent
+- 중요도: ★★★★★
+- 컬럼명: equity_parent (지배주주 자본)
+- 정  의: 자본총계에서 비지배지분을 차감한 값. ROE, PBR 계산 기준.
+- Account ID: ifrs-full_EquityAttributableToOwnersOfParent
+
+[42] retained_earnings
+- 중요도: ★★★★☆
+- 컬럼명: retained_earnings (이익잉여금)
+- Account ID: ifrs-full_RetainedEarnings
+
+[43] total_debt
+- 중요도: ★★★★☆
+- 컬럼명: total_debt (총차입금)
+- 정  의: 이자가 발생하는 모든 부채의 합.
+- 로직/코드: [계산필요]
+  1) ifrs-full_Borrowings (단일 항목 있으면 사용)
+  2) 없으면 합산: ShorttermBorrowings + LongtermBorrowings + ShortTermBonds + LongTermBonds + CurrentPortionOfLongTermLiabilities
+
+--------------------------------------------------------------------------------
+[현금흐름표 (CF)]
+--------------------------------------------------------------------------------
+
+[44] cash_flow_op
+- 중요도: ★★★★★
+- 컬럼명: cash_flow_op (영업활동 현금흐름)
+- Account ID: ifrs-full_CashFlowsFromUsedInOperatingActivities
+
+[45] cash_flow_inv
+- 중요도: ★★★☆☆
+- 컬럼명: cash_flow_inv (투자활동 현금흐름)
+- Account ID: ifrs-full_CashFlowsFromUsedInInvestingActivities
+
+[46] cash_flow_fin
+- 중요도: ★★★☆☆
+- 컬럼명: cash_flow_fin (재무활동 현금흐름)
+- Account ID: ifrs-full_CashFlowsFromUsedInFinancingActivities
+
+[47] capex
+- 중요도: ★★★★☆
+- 컬럼명: capex (설비투자)
+- 정  의: 미래 이익을 위한 유무형 자산 취득액. 원천 데이터처럼 취급.
+- 로직/코드: [계산필요]
+  1) 투자활동현금흐름 내 '유형자산의 취득' + '무형자산의 취득' 태그 값 합산.
+  2) 음수로 표기된 값을 양수(절대값)로 변환하여 저장 권장.
+  3) 태그 조합: ifrs-full:PurchaseOfPropertyPlantAndEquipment... + ifrs-full:PurchaseOfIntangibleAssets...
+
+[48] cf_dividends_paid
+- 중요도: ★★☆☆☆
+- 컬럼명: cf_dividends_paid (배당금 지급액)
+- Account ID: ifrs-full_DividendsPaidClassifiedAsFinancingActivities
+- 로  직: 현금흐름표상 실제 나간 현금 기준.
+
+[49] depreciation
+- 중요도: ★★☆☆☆
+- 컬럼명: depreciation (감가상각비)
+- Account ID: ifrs-full_DepreciationAndAmortisationExpense
+- 로  직: 현금흐름표 조정 내역 또는 주석에서 추출.
+
+================================================================================
+[Appendix] 데이터 병합 프로세스 (Merge Order)
+================================================================================
+
+1. 지침
+   - 컬럼 22(code), 23(corp_code), 26(announce_date), 29(version) 4개의 컬럼은 공시 목록 데이터와 추후 병합한다.
+
+2. 확정 병합 순서
+   1) 이 지침서의 49개 원천컬럼 수집 (22, 23, 26, 29 항목은 OpenDART 재무제표 원문 수집 단계에서는 제외/보류 가능하나, 최종 스키마에는 포함).
+   2) announce_date와 기존 재무컬럼 병합.
+   3) 파생, 확장컬럼으로 확장.
+================================================================================
+[추가·정정 공지] (원본 보존 원칙 적용)
+================================================================================
+본 절은 원본 지침서의 내용을 삭제·축약하지 않고, 실제 검증 결과에 따라
+'정확히 틀린 내용의 정정' 및 '필수 보완 규칙'만을 추가한다.
+
+--------------------------------------------------------------------------------
+[정정 1] sga_expenses(Account ID 다중 후보 규칙 명시)
+--------------------------------------------------------------------------------
+- 기존:
+  Account ID: dart_SellingGeneralAdministrativeExpenses (우선),
+              ifrs-full_SellingGeneralAndAdministrativeExpenses
+- 정정/보완:
+  판관비는 연도·택사노미·업종에 따라 계정 표현 변형이 잦으므로
+  단일 Account ID 고정 금지.
+  수집 우선순위:
+  1) dart_SellingGeneralAdministrativeExpenses
+  2) ifrs-full_SellingGeneralAndAdministrativeExpenses
+  3) (보조) 계정명에 'Selling', 'General', 'Administrative' 동시 포함 항목
+  ※ 최종 확정은 account_id + account_nm 동시 검증으로 수행.
+
+--------------------------------------------------------------------------------
+[정정 2] eps_reported(Account ID 단일 고정 금지)
+--------------------------------------------------------------------------------
+- 기존:
+  Account ID: ifrs-full_EarningsPerShareBasic
+- 정정/보완:
+  EPS는 공시 연도·택사노미에 따라 Basic/Diluted 분리 또는 명칭 변형 존재.
+  수집 규칙:
+  1) ifrs-full_EarningsPerShareBasic (우선)
+  2) ifrs-full_EarningsPerShareDiluted (대체)
+  3) 계정명에 '주당순이익' 또는 'EarningsPerShare' 포함 항목
+  ※ 계산 EPS 생성 금지, 공시값만 사용.
+
+--------------------------------------------------------------------------------
+[추가 3] 택사노미 버전 적용 원칙 (전기간 필수)
+--------------------------------------------------------------------------------
+- 2024 택사노미는 과거(2015~2018) 제출 Element를 완전 포함하지 않음.
+- 적용 원칙:
+  1) 각 재무 인스턴스에서 TAXONOMY_ID 또는 Namespace 식별
+  2) 해당 TAXONOMY_ID에 대응하는 연도별 택사노미(2013/2017/2018/2019/2024 등) 선택
+  3) 선택된 택사노미 기준으로 account_id 매핑
+  4) 최종 단계에서 본 지침서의 49개 표준 컬럼 스키마로 정규화
+- 금지:
+  전 기간(2015~2025)에 2024 택사노미 단일 대입 금지.
+
+--------------------------------------------------------------------------------
+[추가 4] 금융·보험업 업종 분기 규칙
+--------------------------------------------------------------------------------
+- 금융/보험 업종은 매출·판관비·영업이익 구조가 일반 제조업과 상이.
+- 해당 업종은:
+  1) CFS 우선 원칙 유지
+  2) revenue, sga_expenses, op_income 계정은
+     업종 전용 계정 존재 여부 우선 확인
+  3) 미존재 시 정상 결측(NaN)로 확정 처리 (강제 합성 금지)
+
+--------------------------------------------------------------------------------
+[추가 5] account_id 단독 매칭 금지 규칙
+--------------------------------------------------------------------------------
+- 모든 재무 컬럼은 다음 3요소 동시 만족 시 확정:
+  1) account_id
+  2) sj_div (재무제표 종류)
+  3) account_nm(계정명 의미 검증)
+- 1개 요소만 일치하는 경우 오매핑으로 간주.
+
+================================================================================
+[완성본 선언]
+================================================================================
+본 문서는 원본 v49 원천컬럼지침서를 보존한 상태에서,
+실제 DART·택사노미 검증 결과를 반영하여 완성본으로 확정한다.
+
+
+################################################################################
+[SECTION 2] v49_매핑규칙_체크리스트_검증용.txt
+################################################################################
+
+
+================================================================================
+v49 매핑 규칙 체크리스트 (검증용)
+================================================================================
+[공통]
+[ ] 컬럼명 1개 = 의미 1개 원칙 위반 없음
+[ ] 원천 데이터에서 파생값을 Raw로 저장하지 않음
+[ ] Market / Financial 데이터 분리 저장 후 병합
+
+[Market_Daily]
+[ ] 모든 가격 adj_* (수정주가) 사용
+[ ] shares_out_daily 사용 (재무제표 shares_out 사용 금지)
+[ ] market_cap = adj_close * shares_out_daily 검증
+[ ] 거래정지 여부를 거래량=0으로 대체하지 않음
+
+[Financial_Reports - 공통]
+[ ] list.json 선확인 후 재무 API 호출
+[ ] announce_date = rcept_dt 기준 PIT 매핑
+[ ] 조인키: corp_code + bsns_year + reprt_code + fs_div
+[ ] CFS 우선, 없을 때만 OFS
+
+[손익계산서]
+[ ] revenue 다중 Account ID 허용
+[ ] sga_expenses 단일 account_id 고정 사용 여부 점검
+[ ] op_income dart_OperatingIncomeLoss 우선 여부 확인
+[ ] net_income_parent 사용 (전체 순이익 사용 금지)
+[ ] eps 계산값 사용 여부 점검 (계산 EPS 금지)
+
+[재무상태표]
+[ ] equity_parent 존재 여부
+[ ] total_equity = equity_parent + noncontrolling 검증
+[ ] total_debt 계산 항목 누락 여부
+
+[현금흐름표]
+[ ] capex 계산식 일관성 확인
+[ ] 배당금은 지급액만 사용 (선언/결의 금지)
+
+[택사노미]
+[ ] TAXONOMY_ID 확인
+[ ] 연도별 택사노미 매핑 적용
+[ ] 2024 단일 택사노미 강제 적용 여부 점검
+
+
+################################################################################
+[SECTION 3] v49_연도별_택사노미_account_id_치환테이블.txt
+################################################################################
+
+
+================================================================================
+v49 연도별 택사노미 Account ID 치환 테이블 (개념 기준)
+================================================================================
+※ 원칙: 실제 매핑은 TAXONOMY_ID 기준, 아래는 대표 치환 예시
+
+[Revenue]
+2013~2016: ifrs_Revenue
+2017~2018: ifrs_Revenue / dart_Revenue
+2019~2023: ifrs-full_Revenue
+2024~     : ifrs-full_Revenue
+
+[Operating Income]
+2013~2016: dart_OperatingIncomeLoss
+2017~     : dart_OperatingIncomeLoss (고정)
+
+[SGA Expenses]
+2013~2016: dart_SellingGeneralAdministrativeExpenses
+2017~2018: dart_SellingGeneralAdministrativeExpenses / ifrs_SellingGeneralAndAdministrativeExpenses
+2019~     : ifrs-full_SellingGeneralAndAdministrativeExpenses (+ dart 보조)
+
+[EPS Basic]
+2013~2016: ifrs_EarningsPerShareBasic
+2017~2018: ifrs_EarningsPerShareBasic / ifrs-full_EarningsPerShareBasic
+2019~     : ifrs-full_EarningsPerShareBasic
+
+[Equity Parent]
+2013~2016: ifrs_EquityAttributableToOwnersOfParent
+2017~     : ifrs-full_EquityAttributableToOwnersOfParent
+
+※ 실제 적용 시 account_nm 병행 검증 필수
+
+
+################################################################################
+[SECTION 4] v49_지침서_위반항목_자동검출_규칙.txt
+################################################################################
+
+
+================================================================================
+v49 지침서 위반 항목 자동 검출 규칙 (로직 정의)
+================================================================================
+[구조 위반]
+- 동일 (corp_code, bsns_year, reprt_code, fs_div)에 account_id 2개 이상 매핑 → 오류
+- announce_date 없이 재무값 존재 → 오류
+
+[계정 위반]
+- net_income_parent NULL & net_income 존재 → 오류
+- eps_reported 값이 shares_out_daily로 계산된 흔적 존재 → 오류
+- sga_expenses가 단일 account_id만 사용됨 → 경고
+
+[택사노미 위반]
+- TAXONOMY_ID 미존재 → 오류
+- 2015~2018 데이터에 ifrs-full_ 단일 사용 → 오류
+
+[업종 위반]
+- 금융업종에 revenue, op_income 강제 합성 → 오류
+
+[시장 데이터 위반]
+- shares_out != shares_out_daily → 오류
+- market_cap != adj_close * shares_out_daily → 오류
+
+[결과 판정]
+- 오류 1개 이상: 데이터 폐기 또는 재수집
+- 경고만 존재: 유지 가능 (로그 기록)

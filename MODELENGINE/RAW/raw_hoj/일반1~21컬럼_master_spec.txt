@@ -1,0 +1,190 @@
+[PART 1] Market_Daily (일별 시장 데이터: 컬럼 1~21)
+--------------------------------------------------------------------------------
+※ 핵심 원칙
+1. 의미 1개 = 컬럼명 1개: 같은 의미면 소스가 달라도 같은 이름 사용
+2. 모든 가격은 수정주가(Adjusted Price) 기준
+3. 주식수는 재무제표가 아닌 KRX 일별 상장주식수 사용
+4. 수집 원천: KRX 정보데이터시스템(MDC) 및 pykrx 라이브러리 활용
+--------------------------------------------------------------------------------
+
+[01] date
+- 중요도: ★★★★★
+- 컬럼명: date (거래일자)
+- 정  의: 정규 거래가 이루어진 날짜 (YYYY-MM-DD). 휴장일 데이터는 행(Row) 자체를 생성하지 않음 (0으로 채우기 금지).
+- 원  천: krx_trading_days_20100101_20251231.csv
+- 로직/코드: 수집 시 입력한 날짜 (trdDd)를 파일명/컬럼으로 사용
+
+
+[02] code
+- 중요도: ★★★★★
+- 컬럼명: code (종목코드)
+- 정  의: KRX 단축코드 6자리 (예: 005930). 재무 데이터와 조인(Join)하는 핵심 Key.
+- 원  천: KRX MDCSTAT01501 ([12001] 전종목 시세)
+- 로직/코드: ISU_SRT_CD	
+KRX에서 주는 '종목코드'. 코드가 _normalize_code 함수를 통해 6자리로 변환하여 code 컬럼 생성
+
+
+[03] is_trading_suspended
+- 중요도: ★★★★☆
+- 컬럼명: is_trading_suspended (거래정지 여부)
+- 정  의: 규제, 공시 위반 등으로 거래가 중단된 상태인지 여부 (Boolean).
+- 원  천: KRX MDCSTAT02001 [12009] 전종목 지정내역
+- 로직/코드:
+
+
+[04] is_limit_reached
+- 중요도: ★★★☆☆
+- 컬럼명: is_limit_reached (상·하한가 도달 여부)
+- 정  의: 당일 고가/저가가 가격제한폭(±30%)에 도달했는지 여부. 이상치/급등락 필터용.
+- 원  천: KRX MDCSTAT01501 ([12001] 전종목 시세)
+- 로직/코드: price.csv에 **FLUC_TP_CD (등락구분코드)**라는 컬럼이 수집
+
+
+[05] adj_open
+- 중요도: ★★★★☆
+- 컬럼명: adj_open (수정 시가)
+- 정  의: 액면분할, 증자, 배당락 이벤트가 과거 데이터에 소급 적용된 시가.
+- 원  천: KRX MDCSTAT01501 ([12001] 전종목 시세)
+- 로직/코드: TDD_OPNPRC [전종목 시세] 화면의 '시가' 데이터
+
+
+[06] adj_high
+- 중요도: ★★★★☆
+- 컬럼명: adj_high (수정 고가)
+- 정  의: 이벤트가 반영된 수정 고가.
+- 원  천: KRX MDCSTAT01501 ([12001] 전종목 시세)
+- 로직/코드: TDD_HGPRC [전종목 시세] 화면의 '고가' 데이터
+
+[07] adj_low
+- 중요도: ★★★★☆
+- 컬럼명: adj_low (수정 저가)
+- 정  의: 이벤트가 반영된 수정 저가.
+- 원  천: KRX MDCSTAT01501 ([12001] 전종목 시세)
+- 로직/코드: TDD_LWPRC [전종목 시세] 화면의 '저가' 데이터
+
+[08] adj_close
+- 중요도: ★★★★★
+- 컬럼명: adj_close (수정 종가)
+- 정  의: 이벤트가 반영된 수정 종가. 모든 수익률 계산의 기준값.
+- 원  천: KRX MDCSTAT01501 ([12001] 전종목 시세)
+- 로직/코드: TDD_CLSPRC [전종목 시세] 화면의 '종가' 데이터
+
+[09] volume
+- 중요도: ★★★★☆
+- 컬럼명: volume (거래량)
+- 정  의: 체결된 주식의 수량 (단위: 주).
+- 원  천: KRX MDCSTAT01501 ([12001] 전종목 시세)
+- 로직/코드: ACC_TRDVOL [전종목 시세] 화면의 '거래량' 데이터
+
+[10] amount
+- 중요도: ★★★★☆
+- 컬럼명: amount (거래대금)
+- 정  의: 체결된 거래의 총 금액 (단위: 원). 실질 유동성 척도.
+- 원  천: KRX MDCSTAT01501 ([12001] 전종목 시세)
+- 로직/코드: ACC_TRDVAL [전종목 시세] 화면의 '거래대금' 데이터
+
+
+[11] shares_out_daily
+- 중요도: ★★★★★
+- 컬럼명: shares_out_daily (일별 상장주식수)
+- 정  의: 해당 거래일 기준 시장에 상장된 보통주 총 수. 증자/CB/소각/분할 등이 반영된 값. (분기 리포트 값 사용 금지)
+- 주  의: shares_out 금지 → 반드시 shares_out_daily 사용.
+- 원  천: KRX MDCSTAT01501 ([12001] 전종목 시세)
+- 로직/코드: LIST_SHRS [전종목 시세] 화면에서도 '상장주식수'를 기본 제공함. (별도 화면 안 거침)
+
+
+[12] market_cap
+- 중요도: ★★★★★
+- 컬럼명: market_cap (일별 시가총액)
+- 정  의: 수정종가(adj_close) × 일별상장주식수(shares_out_daily). 단위: 원. 밸류 분모·검증.
+- 원  천: KRX MDCSTAT01501 ([12001] 전종목 시세)
+- 로직/코드: MKTCAP [전종목 시세] 화면의 '시가총액' 데이터
+
+[13] frgn_net_amt
+- 중요도: ★★★★★
+- 컬럼명: frgn_net_amt (외국인 순매수금액)
+- 정  의: 외국인 투자자의 순매수(매수-매도) 거래대금 (단위: 원). 수량 아님.
+- 원  천: KRX MDCSTAT02401 ([12008] 투자자별 거래실적)
+- 로직/코드: investor_foreigner.csv 의 NETBID_TRDVAL	외국인 순매수금액
+
+
+[14] frgn_hold_ratio
+- 중요도: ★★★★☆
+- 컬럼명: frgn_hold_ratio (외국인 보유비중)
+- 정  의: 전체 상장주식수 대비 외국인 보유 주식수 비율 (%, stock 개념).
+- 원  천: KRX MDCSTAT03701 [12021] 외국인보유량 (전종목)
+- 로직/코드: 4_Foreigner_Holding_Collector.py 코드는 MDCSTAT03701 화면에 접속하여 **시장 구분(mktId)**을 순차적으로 변경하며 데이터를 요청합니다.
+
+
+[15] inst_net_amt
+- 중요도: ★★★★☆
+- 컬럼명: inst_net_amt (기관 순매수금액)
+- 정  의: 기관계(금융투자+보험+투신+연기금 등) 전체 순매수 대금.
+- 원  천: KRX MDCSTAT02401 ([12008] 투자자별 거래실적)
+- 로직/코드: investor_institution.csv 의 NETBID_TRDVAL	기관합계 순매수금액
+
+[16] nps_net_amt
+- 중요도: ★★★★★
+- 컬럼명: nps_net_amt (연기금 순매수금액)
+- 정  의: 국민연금 등 연기금의 순매수 대금. 장기 투자(Smart Money) 지표.
+- 원  천: KRX MDCSTAT02401 ([12008] 투자자별 거래실적)
+- 로직/코드: investor_pension.csv 의 NETBID_TRDVAL	연기금 순매수금액
+
+[17] dealer_net_amt
+- 중요도: ★★★☆☆
+- 컬럼명: dealer_net_amt (금융투자 순매수금액)
+- 정  의: 증권사 고유 계정(Prop Trading) 거래 대금. 단기성 자금.
+- 원  천: KRX MDCSTAT02401 ([12008] 투자자별 거래실적)
+- 로직/코드: investor_dealer.csv 의 NETBID_TRDVAL	금융투자 순매수금액
+
+[18] short_volume
+- 중요도: ★★★★☆
+- 컬럼명: short_volume (공매도 거래량)
+- 정  의: 당일 발생한 공매도 체결 수량.
+- 원  천: KRX 정보데이터시스템의 [16001] 공매도 종합 (개별종목)
+- 로직/코드: KRX BLD 코드: dbms/MDC/STAT/issue/MDCSTAT10301
+수집 로직: 3_short_selling.py 코드는 MDCSTAT10301 화면에 mktId 파라미터를 사용하여 데이터를 요청
+
+
+[19] short_loan_balance
+- 중요도: ★★★★★
+- 컬럼명: short_loan_balance (대차잔고 주수)
+- 정  의: 공매도를 위해 대여된 주식의 잔고 수량. *반드시 잔고 수량(주) 기준 저장*. 금액 사용 금지.
+- 원  천: KRX MDCSTAT30601 [33001] 개별종목 대차거래
+- 로직/코드:KRX 화면명: [33001] 개별종목 대차거래 (공매도 > 대차거래 > 개별종목 대차거래)
+KRX BLD 코드: dbms/MDC/STAT/srt/MDCSTAT30601
+  잔고금액은 주가 변동에 따라 왜곡되므로 반드시 '잔고수량' 수집.
+  주의: 잔고금액(원)으로 받을 거면 다른 컬럼명으로 분리할 것.
+
+[20] sector_code
+- 중요도: ★★☆☆☆
+- 컬럼명: sector_code (업종 코드)
+- 정  의: 종목이 속한 산업군 코드.
+- 원  천: KRX MDCSTAT03901
+- 로직/코드: KRXSafeScanner 클래스의 check_session_extension 함수에 구현
+
+
+[21] sector_index_close
+- 중요도: ★★☆☆☆
+- 컬럼명: sector_index_close (섹터 지수 종가)
+- 정  의: 해당 종목이 속한 섹터 지수의 종가 (상대강도 계산용).
+- 원  천: KRX MDCSTAT00601
+- 로직/코드: KRXSafeScanner 클래스의 check_session_extension 함수에 구현
+
+
+실행코드별 확보 컬럼
+
+1_all_ticker_price.py KRX MDCSTAT01501 ([12001] 전종목 시세)
+[1, 2, 5, 6, 7, 8, 9, 10, 11, 12]
+2_investor_trade.py KRX MDCSTAT02401 ([12008] 투자자별 거래실적)
+[13, 15, 16, 17]
+3_short_selling.py KRX MDCSTAT10301 [16001] 공매도 종합 (개별종목)
+[18]
+4_Foreigner_Holding_Collector.py KRX MDCSTAT03701 [12021] 외국인보유량 (전종목)
+[14] 11교차검증가능
+5_Loan_Balance_Collector.py KRX MDCSTAT30601 [33001] 개별종목 대차거래
+[19]
+6_Sector_Info_Collector.py KRX MDCSTAT03901 MDCSTAT00601
+[20, 21]
+7_Trading_Halt_Collector.py KRX MDCSTAT02001 [12009] 전종목 지정내역
+[3]

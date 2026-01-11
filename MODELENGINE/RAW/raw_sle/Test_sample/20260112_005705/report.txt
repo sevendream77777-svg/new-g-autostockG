@@ -1,0 +1,13 @@
+input_wide_dir=G:\autostockG\MODELENGINE\RAW\raw_sle\raw_sle_date\long_form_wide_form_dart_bulk
+input_long_dir=G:\autostockG\MODELENGINE\RAW\raw_sle\raw_sle_date\long_form_dart_bulk
+mapping_json=G:\autostockG\MODELENGINE\RAW\raw_sle\raw_sle_date\long_form_wide_form_dart_bulk\Master_Mapping_Dict.json
+
+diagnostics_counts:
+unit_breaks=9
+bs_identity_violations=17
+all_zero_rows=3
+ratio_extremes=347
+
+missing_vs_long:
+core_missing=175
+fixed_missing=1037

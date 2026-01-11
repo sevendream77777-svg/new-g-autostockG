@@ -1,0 +1,113 @@
+재무제표종류	종목코드	회사명	시장구분	업종	업종명	결산월	결산기준일	보고서종류	통화	항목코드	항목명	당기 반기말	전기말	전전기말	
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      기초현금및현금성자산	55,975,402,272		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      기말현금및현금성자산	51,446,699,484		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	135,404,647,022		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	entity00323549_FromBorrowingsClassifiedAsFinancingActivitiesOfCashFlowsFromUsedInFinancingActivities	            차입부채의 순증감	143,905,528,000		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	entity00323549_IncreaseDecreaseInGuaranteeDepositsAsFinancialActivitiesOfCashFlowsFromUsedInFinancingActivities	            임대보증금의 순증감	6,534,000		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금지급	7,532,060,388		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 상환	975,354,590		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-2,347,922,886		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            임차보증금의 감소	10,900,000		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            기타보증금의 증가	10,900,000		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromLosingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities	            종속기업투자지분의 처분	0		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsUsedInObtainingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities	            종속기업의 취득	0		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfInterestsInAssociates	            관계기업투자지분의 처분	6,606,974,054		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분			
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	75,772,940		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PurchaseOfInterestsInAssociates	            관계기업투자지분의 취득	8,830,000,000		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	49,124,000		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	-137,516,635,500		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            영업에서 창출된 현금흐름	-138,040,057,574		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            배당금의 수취	3,467,960,655		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            법인세의 납부	3,657,764,248		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            이자의 지급	5,361,827,018		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            이자의 수취	6,075,052,685		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	         현금및현금성자산에 대한 환율변동효과	-68,791,424		
+ 현금흐름표, 증권 - 별도	[null]	리딩투자증권	기타법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges	      현금및현금성자산의 증가	-4,459,911,364		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      VI. 기초 현금및현금성자산	295,191,986,298		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      VII. 기말 현금및현금성자산	254,056,175,523		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         재무활동순현금흐름	202,785,931,017		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_DecreaseInRepurchaseAgreements	            환매조건부채권매도의 순감소	0		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_IncreaseInRepurchaseAgreements	            환매조건부채권매도의 순증가	35,592,270,664		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_IncreaseInShortTermBonds	            전자단기사채의 순증가	80,000,000,000		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금지급	32,092,121,000		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 감소	714,218,647		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PaymentsToAcquireOrRedeemEntitysShares	            자기주식의 취득	0		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProceedsFromCurrentBorrowings	            콜머니의 순증가	130,000,000,000		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_RepaymentsOfBorrowingsClassifiedAsFinancingActivities	            차입금의 순감소	10,000,000,000		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_RepaymentsOfCurrentBorrowings	            콜머니의 순감소	0		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         투자활동순현금흐름	-16,410,446,941		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_DecreaseInGuaranteeDeposits	            임차보증금의 감소	100,000,000		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            임차보증금의 증가	100,000,000		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_PurchaseOfFinancialAssetsAtFairValueThroughOtherComprehensiveIncome	            기타포괄손익-공정가치측정금융자산의취득	1,439,318,130		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsUsedInObtainingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities	            종속기업투자지분의 취득	12,250,000,000		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfInterestsInAssociates	            관계기업투자자산의 처분	3,212,058,023		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 처분	18,263,636		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의 취득	1,146,601,500		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PurchaseOfInterestsInAssociates	            관계기업투자자산의 취득	3,210,000,000		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities	            유형자산의 취득	1,594,848,970		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         영업활동순현금흐름	-227,961,045,810		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            1. 영업에서 창출된 현금흐름	-315,233,461,135		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               다. 영업활동 자산·부채의 증감	-324,468,106,726		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               나. 당기순이익에 대한 조정	-58,264,660,327		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               VIII. 당기순이익	67,499,305,918		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            4. 배당금수취	21,666,872,355		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            5. 법인세납부(환급)	-15,967,217,465		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            3. 이자지급	82,140,799,291		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            2. 이자수취	131,779,124,796		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents	         IV. 외화표시 현금및현금성자산의 환율변동효과	449,750,959		
+ 현금흐름표, 증권 - 별도	[001720]	신영증권	유가증권시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      V. 현금및현금성자산의순증감	-41,135,810,775		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_CashAndCashEquivalentsAtBeginningOfPeriodCf	      Ⅴ.기초현금및현금성자산	25,807,324,544		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashAndCashEquivalents	      Ⅵ.기말현금및현금성자산	38,759,571,275		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInFinancingActivities	         Ⅲ.재무활동으로인한현금흐름	-4,286,568,007		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_DividendsPaidClassifiedAsFinancingActivities	            배당금의 지급	1,277,600,000		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities	            리스부채의 상환	1,108,968,007		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProceedsFromBorrowingsClassifiedAsFinancingActivities	            차입부채의 증가	0		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_RepaymentsOfBorrowingsClassifiedAsFinancingActivities	            차입부채의 감소	1,900,000,000		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInInvestingActivities	         Ⅱ.투자활동현금흐름	-1,642,914,401		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_IncreaseInGuaranteeDeposits	            보증금의증가	0		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	entity00304915_GainLossOnDisposalOfInvestmentsInAssociatesAndDividendsReceivedInAssociatesOfCashFlowsFromUsedInInvestingActivities	            관계기업투자의 처분및분배금	355,673,999		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	entity00304915_PurchaseofequipmentsOfCashFlowsFromUsedInInvestingActivities	            비품의취득	-10,509,400		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities	            무형자산의증가	0		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_PurchaseOfInterestsInAssociates	            관계기업투자의취득	1,988,079,000		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperatingActivities	         Ⅰ.영업활동으로인한현금흐름	18,881,729,139		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_CashFlowsFromUsedInOperations	            １.영업활동으로부터창출된현금흐름	17,766,990,470		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities	               (3) 영업활동자산부채의증감	12,375,046,933		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInDuefromBanks	                  예치금의증감	76,053,592,041		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities	                  당기손익-공정가치측정금융자산의증감	-82,364,916,926		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForDecreaseIncreaseInLoans	                  대출채권의증감	-3,200,000,000		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForIncreaseDecreaseInFinancialLiabilitiesAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities	                  당기손익-공정가치측정금융부채의 증감	148,852,607,000		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	entity00304915_udf_CF_202311814121696OfAdjustmentsForAssetsLiabilitiesOfOperatingActivities	                  미수수익의증감	-649,515,185		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	entity00304915_udf_CF_20231181412689OfAdjustmentsForAssetsLiabilitiesOfOperatingActivities	                  미수금의증감	-202,201,800,286		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	entity00304915_udf_CF_202311814129801OfAdjustmentsForAssetsLiabilitiesOfOperatingActivities	                  선급금의증감	-572,750,180		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	entity00304915_udf_CF_202311814348312OfAdjustmentsForAssetsLiabilitiesOfOperatingActivities	                  투자자예수금의증감	-90,270,157,970		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	entity00304915_udf_CF_20231181435873OfAdjustmentsForAssetsLiabilitiesOfOperatingActivities	                  선수수익의증감	118,799,725		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	entity00304915_udf_CF_202311814528832OfAdjustmentsForAssetsLiabilitiesOfOperatingActivities	                  미지급금의증감	167,002,868,582		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	entity00304915_udf_CF_202311814539240OfAdjustmentsForAssetsLiabilitiesOfOperatingActivities	                  미지급비용의증감	-322,801,367		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	entity00304915_udf_CF_202311814545319OfAdjustmentsForAssetsLiabilitiesOfOperatingActivities	                  제세금예수금의증감	64,659,604		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForDecreaseIncreaseInOtherAssets	                  기타자산의 증감	-111,600,000		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForDecreaseIncreaseInPrepaidExpenses	                  선급비용의증감	-57,987,155		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncreaseDecreaseInOtherLiabilities	                  기타부채의증감	34,049,050		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForReconcileProfitLoss	               (2) 당기순이익에대한조정	3,486,512,137		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForBadDebtExpenses	                  대손상각비(환입)	452,303,141		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForGainLossOnDisposalOfInvestmentsInAssociates	                  관계기업투자자산처분손익	6,251,166		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForGainLossOnForeignExchangeTranslations	                  외화환산손익	3,692,305		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForLossesOnDisposalsOfPropertyPlantAndEquipment	                  유형자산처분손실	46,000		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_AdjustmentsForOtherBadDebtExpenses	                  기타의대손상각비(환입)	-83,236,550		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	dart_GainsLossesOnChangeInFairValueOfFinancialInstrumentsAtFairValueThroughProfitOrLoss	                  당기손익-공정가치측정금융자산평가손익	-418,457,216		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	entity00304915_GainsLossesOnChangeInFairValueOfFinancialInstrumentsAtFairValueThroughProfitOrLossLiabilitiesOfAdjustmentsForReconcileProfitLoss	                  당기손익-공정가치측정금융부채평가손익	386,699,000		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	entity00304915_udf_CF_2023118133925365OfAdjustmentsForReconcileProfitLoss	                  우선손실충당부채전입액(환입액)	557,917,883		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForDepreciationAndAmortisationExpense	                  감가상각비	1,268,892,844		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForDividendIncome	                  배당금수익	11,463,713		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForGainsLossesOnChangeInFairValueOfDerivatives	                  파생상품평가손익	26,870,000		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForIncomeTaxExpense	                  법인세비용	859,094,475		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForInterestExpense	                  이자비용	6,701,453,082		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForInterestIncome	                  이자수익	7,338,196,722		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_AdjustmentsForUndistributedProfitsOfInvestmentsAccountedForUsingEquityMethod	                  지분법손익	-314,653,465		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_OtherAdjustmentsToReconcileProfitLoss	                  기타	-3,294,513		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_ProfitLoss	               Ⅷ. 당기순이익(손실)	1,905,431,400		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_DividendsReceivedClassifiedAsOperatingActivities	            ４.배당금의수취	59,421,816		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncomeTaxesPaidRefundClassifiedAsOperatingActivities	            ５.법인세의납부	-1,237,528,220		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_InterestPaidClassifiedAsOperatingActivities	            ３.이자의지급	6,696,989,623		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_InterestReceivedClassifiedAsOperatingActivities	            ２.이자의수취	6,514,778,256		
+ 현금흐름표, 증권 - 별도	[190650]	코리아에셋투자증권	코스닥시장상장법인	661	금융 지원 서비스업	03	2023-09-30	반기보고서	KRW	ifrs-full_IncreaseDecreaseInCashAndCashEquivalents	      Ⅳ.현금의증가(감소)	12,952,246,731		

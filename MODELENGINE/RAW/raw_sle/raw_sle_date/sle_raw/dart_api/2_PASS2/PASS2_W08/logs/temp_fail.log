@@ -1,0 +1,4 @@
+2015	11011	00113562	000400	롯데손해보험	TEMPORARY	DART_STATUS_020 사용한도를 초과하였습니다.
+2018	11011	01214743	298540	더네이쳐홀딩스	TEMPORARY	DART_STATUS_020 사용한도를 초과하였습니다.
+2017	11012	01293388	322970	무진메디	TEMPORARY	DART_STATUS_020 사용한도를 초과하였습니다.
+2017	11014	01138993	278380	원바이오젠	TEMPORARY	HTTPSConnectionPool(host='opendart.fss.or.kr', port=443): Max retries exceeded with url: /api/fnlttSinglAcnt.json?crtfc_key=e62b9224a9d42f3ebfec002ada8728f1c07baf06&corp_code=01138993&bsns_year=2017&r

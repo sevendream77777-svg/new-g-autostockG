@@ -1,0 +1,313 @@
+================================================================================
+v49 원천 컬럼 표준화 및 통합 정밀 명세서 (Consolidated Specification)
+================================================================================
+작성일: 2025.12.20
+기반문서: v49 원천 컬럼 표준화 기술 보고서, v49컬럼 정의서
+목적: 한국 주식시장 퀀트 분석을 위한 49개 핵심 데이터 컬럼의 정의 및 수집 로직 통합
+
+--------------------------------------------------------------------------------
+PART 1. Market_Daily (일별 시장 데이터: 컬럼 1~21)
+* 핵심 원칙: 
+  1) 모든 가격은 수정주가(Adjusted Price) 기준
+  2) 주식수는 재무제표가 아닌 KRX 일별 상장주식수 사용
+  3) 수집 원천은 KRX 정보데이터시스템(MDC) 및 pykrx 라이브러리 활용
+--------------------------------------------------------------------------------
+
+[01] date
+- 컬럼명: 거래일자 (Trading Date)
+- 정의: 정규 거래가 이루어진 날짜 (YYYY-MM-DD). 휴장일 데이터는 행(Row) 자체를 생성하지 않음 (0으로 채우기 금지).
+- 수집원천: KRX 정보데이터시스템 > 일별 시세정보 (MDC)
+- 로직/코드: 
+  > pykrx.stock.get_market_ohlcv 호출 시 인덱스 날짜.
+  > trdDd 파라미터로 지정하여 조회.
+  > 검증: KRX 달력의 '개장일'과 일치해야 함.
+
+[02] code
+- 컬럼명: 종목코드 (Ticker Code)
+- 정의: KRX 단축코드 6자리 (예: 005930). 재무 데이터와 조인(Join)하는 핵심 Key.
+- 수집원천: KRX 마스터 데이터 (MDC)
+- 로직/코드: 
+  > 데이터 타입: String (VARCHAR). 숫자 변환 시 앞자리 '0' 소실 주의.
+  > pykrx.stock.get_market_ticker_list
+
+[03] is_trading_suspended
+- 컬럼명: 거래정지 여부 (Trading Suspended Flag)
+- 정의: 규제, 공시 위반 등으로 거래가 중단된 상태인지 여부 (Boolean).
+- 수집원천: [별도수집] KRX 정보데이터시스템 > 이슈통계 > 매매거래정지종목
+- 로직/코드: 
+  > API 직접 지원 불가 (거래량=0 조건만으로는 불충분).
+  > KRX 웹사이트(MDC0202) 스크래핑 또는 '전종목 지정내역' 확인 필요.
+
+[04] is_limit_reached
+- 컬럼명: 상·하한가 도달 여부 (Limit Price Reached)
+- 정의: 당일 고가/저가가 가격제한폭(±30%)에 도달했는지 여부.
+- 수집원천: KRX 시세 데이터 기반 파생 계산
+- 로직/코드: 
+  > API 필드 없음. 
+  > 로직: (High >= 전일종가 * 1.295) OR (Low <= 전일종가 * 0.705) 체크.
+  > 등락률 ±29.5% 이상 여부로 판단.
+
+[05] adj_open
+- 컬럼명: 수정 시가 (Adjusted Open)
+- 정의: 액면분할, 증자, 배당락 이벤트가 과거 데이터에 소급 적용된 시가.
+- 수집원천: KRX MDC > 종목시세 > 개별종목 시세 추이
+- 로직/코드: 
+  > pykrx.stock.get_market_ohlcv(adjusted=True)
+  > 필수: 과거 데이터(예: 삼성전자 2017년) 가격이 보정되었는지 확인.
+
+[06] adj_high
+- 컬럼명: 수정 고가 (Adjusted High)
+- 정의: 이벤트가 반영된 수정 고가.
+- 수집원천: KRX MDC (수정주가 옵션)
+- 로직/코드: pykrx.stock.get_market_ohlcv(adjusted=True)
+
+[07] adj_low
+- 컬럼명: 수정 저가 (Adjusted Low)
+- 정의: 이벤트가 반영된 수정 저가.
+- 수집원천: KRX MDC (수정주가 옵션)
+- 로직/코드: pykrx.stock.get_market_ohlcv(adjusted=True)
+
+[08] adj_close
+- 컬럼명: 수정 종가 (Adjusted Close)
+- 정의: 이벤트가 반영된 수정 종가. 모든 수익률 계산의 기준값 (★★★★★).
+- 수집원천: KRX MDC (수정주가 옵션)
+- 로직/코드: pykrx.stock.get_market_ohlcv(adjusted=True)
+
+[09] volume
+- 컬럼명: 거래량 (Volume)
+- 정의: 체결된 주식의 수량 (단위: 주).
+- 수집원천: KRX MDC 일별 시세
+- 로직/코드: pykrx 결과의 volume 컬럼.
+
+[10] amount
+- 컬럼명: 거래대금 (Traded Amount)
+- 정의: 체결된 거래의 총 금액 (단위: 원). 실질 유동성 척도.
+- 수집원천: KRX MDC 일별 시세
+- 로직/코드: pykrx 결과의 amount 컬럼. 소형주 필터링 시 volume보다 우선 사용.
+
+[11] shares_out_daily
+- 컬럼명: 일별 상장주식수 (Shares Outstanding Daily)
+- 정의: 해당 거래일 기준 시장에 상장된 보통주 총 수. (분기 리포트 값 사용 금지)
+- 수집원천: KRX 상장종목정보 (MDCSTAT01901)
+- 로직/코드: 
+  > pykrx.stock.get_market_cap_by_ticker(date) > '상장주식수' 컬럼.
+  > CB 전환, 유상증자 등이 즉시 반영된 값을 사용해야 시가총액 왜곡 방지.
+
+[12] market_cap
+- 컬럼명: 일별 시가총액 (Market Cap)
+- 정의: 수정종가(adj_close) × 일별상장주식수(shares_out_daily). 단위: 원.
+- 수집원천: KRX 상장종목정보 > 시가총액
+- 로직/코드: pykrx.stock.get_market_cap_by_ticker(date) > '시가총액' 컬럼.
+
+[13] frgn_net_amt
+- 컬럼명: 외국인 순매수금액 (Foreigner Net Buy Amount)
+- 정의: 외국인 투자자의 순매수(매수-매도) 거래대금 (단위: 원). *수량 아님*
+- 수집원천: KRX 투자자별 거래실적
+- 로직/코드: 
+  > pykrx.stock.get_market_net_purchases... (buyer='외국인')
+  > API 미지원 시 KRX 웹 '투자자별 매매' 스크래핑 필요.
+
+[14] frgn_hold_ratio
+- 컬럼명: 외국인 보유비중 (Foreigner Holding Ratio)
+- 정의: 전체 상장주식수 대비 외국인 보유 주식수 비율 (%).
+- 수집원천: [별도수집] KRX 정보데이터시스템 > 외국인보유량
+- 로직/코드: 
+  > 공개 API 미제공 가능성 높음. 
+  > pykrx.stock.get_exhaustion_rates... 확인 필요, 없으면 웹 스크래핑.
+
+[15] inst_net_amt
+- 컬럼명: 기관 순매수금액 (Institutional Net Buy Amount)
+- 정의: 기관계(금융투자+보험+투신+연기금 등) 전체 순매수 대금.
+- 수집원천: KRX 투자자별 거래실적
+- 로직/코드: pykrx... (buyer='기관합계')
+
+[16] nps_net_amt
+- 컬럼명: 연기금 순매수금액 (Pension Fund Net Buy Amount)
+- 정의: 국민연금 등 연기금의 순매수 대금. 장기 투자(Smart Money) 지표.
+- 수집원천: KRX 투자자별 거래실적
+- 로직/코드: pykrx... (buyer='연기금' 또는 '연기금등')
+
+[17] dealer_net_amt
+- 컬럼명: 금융투자 순매수금액 (Dealer Net Buy Amount)
+- 정의: 증권사 고유 계정(Prop Trading) 거래 대금. 단기성 자금.
+- 수집원천: KRX 투자자별 거래실적
+- 로직/코드: pykrx... (buyer='금융투자')
+
+[18] short_volume
+- 컬럼명: 공매도 거래량 (Short Selling Volume)
+- 정의: 당일 발생한 공매도 체결 수량.
+- 수집원천: KRX 공매도 통계 (short.krx.co.kr)
+- 로직/코드: 
+  > 공개 API 없음. KRX 공매도 포털 데이터 스크래핑 또는 다운로드.
+  > pykrx.stock.get_shorting_volume... (버전 확인 필요)
+
+[19] short_loan_balance
+- 컬럼명: 대차잔고 주수 (Short Loan Balance Shares)
+- 정의: 공매도를 위해 대여된 주식의 잔고 수량. *금액 사용 금지*
+- 수집원천: KRX 공매도 통계 > 대차거래 현황
+- 로직/코드: 
+  > 잔고금액은 주가 변동에 따라 왜곡되므로 반드시 '잔고수량' 수집.
+  > pykrx.stock.get_shorting_balance...
+
+[20] sector_code
+- 컬럼명: 업종 코드 (Sector Code)
+- 정의: 종목이 속한 산업군 코드.
+- 수집원천: KRX 표준산업분류 (무료) 또는 FnGuide WICS (유료)
+- 로직/코드: 
+  > WICS는 유료 데이터이므로 무료 구현 시 KRX 업종코드 사용.
+  > [확인불가] 무료 API로는 WICS 상세 코드 확보 불가.
+
+[21] sector_index_close
+- 컬럼명: 섹터 지수 종가 (Sector Index Close)
+- 정의: 해당 종목이 속한 섹터 지수의 종가 (상대강도 계산용).
+- 수집원천: KRX 지수 시세
+- 로직/코드: 종목별 섹터 파악 후 해당 섹터 지수 티커 매핑하여 종가 수집.
+
+--------------------------------------------------------------------------------
+PART 2. Financial_Reports (분기 재무 데이터: 컬럼 22~49)
+* 핵심 원칙: 
+  1) OpenDART '단일회사 전체 재무제표(fnlttSinglAcntAll)' API 사용
+  2) 지배주주 귀속분(Net Income Parent) 사용 필수
+  3) 공시 접수일(announce_date) 기준 매핑 (Look-ahead Bias 방지)
+--------------------------------------------------------------------------------
+
+[22] code
+- 컬럼명: 종목코드 (Ticker Code)
+- 정의: Market 데이터와 조인하기 위한 6자리 코드.
+- 로직: OpenDART의 stock_code 필드 활용.
+
+[23] corp_code
+- 컬럼명: DART 고유번호 (Corp Code)
+- 정의: DART 내부 관리용 8자리 코드.
+- 수집원천: OpenDART corpCode.xml
+- 로직: API 호출 시 필수 파라미터.
+
+[24] bsns_year
+- 컬럼명: 사업연도 (Business Year)
+- 정의: 보고서 대상 연도 (예: 2023).
+- 로직: API 파라미터.
+
+[25] reprt_code
+- 컬럼명: 보고서 코드 (Report Code)
+- 정의: 1분기(11013), 반기(11012), 3분기(11014), 사업보고서(11011).
+- 로직: API 파라미터.
+
+[26] announce_date
+- 컬럼명: 공시 접수일자 (Announcement Date)
+- 정의: 재무제표가 실제 대중에 공개된 날짜 (YYYYMMDD). PIT(Point-In-Time) 기준일.
+- 수집원천: OpenDART 공시검색(list.json) > rcept_dt
+- 로직: 재무제표 데이터는 반드시 이 날짜 이후 시점의 주가와 매핑되어야 함.
+
+[27] fs_div
+- 컬럼명: 재무제표 구분 (Financial Statement Division)
+- 정의: CFS(연결) 또는 OFS(별도).
+- 로직: 연결(CFS) 데이터를 우선 수집하고, 없을 경우 별도(OFS) 수집. 해당 데이터가 무엇인지 표기.
+
+[28] rcept_no
+- 컬럼명: 접수번호 (Receipt Number)
+- 정의: 공시 보고서 고유 번호 (14자리).
+- 로직: OpenDART API 응답 헤더/필드.
+
+[29] version
+- 컬럼명: 버전 (Version)
+- 정의: 정정공시 발생 시 데이터 버전 관리.
+- 로직: 동일 분기/연도에 대해 rcept_dt가 갱신되면 버전을 올리고 최신 데이터 사용.
+
+[30] revenue
+- 컬럼명: 매출액 (Revenue)
+- Account ID: ifrs-full_Revenue (우선), dart_Revenue (차순)
+- 로직: 연결포괄손익계산서 기준.
+
+[31] cost_of_sales
+- 컬럼명: 매출원가 (Cost of Sales)
+- Account ID: ifrs-full_CostOfSales
+- 로직: 매출 - 원가 = 매출총이익.
+
+[32] sga_expenses
+- 컬럼명: 판관비 (SG&A Expenses)
+- Account ID: dart_SellingGeneralAdministrativeExpenses (우선), ifrs-full_SellingGeneralAndAdministrativeExpenses
+- 로직: 한국 기업 계정과목 특성상 dart_ 태그 우선 권장.
+
+[33] op_income
+- 컬럼명: 영업이익 (Operating Income)
+- Account ID: dart_OperatingIncomeLoss (최우선)
+- 로직: K-IFRS상 영업이익(매출-원가-판관비)을 정확히 반영하는 dart_ 태그 사용 필수. (ifrs 표준 태그는 기타손익 포함 가능성 있음)
+
+[34] net_income_parent
+- 컬럼명: 지배주주 순이익 (Net Income Parent)
+- 정의: 모기업 주주에게 귀속되는 순이익. (전체 순이익 사용 금지)
+- Account ID: ifrs-full_ProfitLossAttributableToOwnersOfParent
+- 중요도: ★★★★★ PER 계산의 분모.
+
+[35] eps_reported
+- 컬럼명: 공시 EPS (Reported EPS)
+- 정의: 기업이 공시한 기본주당순이익.
+- Account ID: ifrs-full_EarningsPerShareBasic
+- 로직: 직접 계산하지 말고 공시된 값을 사용 (가중평균주식수 이슈 회피).
+
+[36] total_assets
+- 컬럼명: 자산총계 (Total Assets)
+- Account ID: ifrs-full_Assets
+
+[37] current_assets
+- 컬럼명: 유동자산 (Current Assets)
+- Account ID: ifrs-full_CurrentAssets
+
+[38] total_liabilities
+- 컬럼명: 부채총계 (Total Liabilities)
+- Account ID: ifrs-full_Liabilities
+
+[39] current_liabilities
+- 컬럼명: 유동부채 (Current Liabilities)
+- Account ID: ifrs-full_CurrentLiabilities
+
+[40] total_equity
+- 컬럼명: 자본총계 (Total Equity)
+- Account ID: ifrs-full_Equity
+
+[41] equity_parent
+- 컬럼명: 지배주주 자본 (Equity Parent)
+- 정의: 자본총계에서 비지배지분을 차감한 값. ROE, PBR 계산 기준.
+- Account ID: ifrs-full_EquityAttributableToOwnersOfParent
+
+[42] retained_earnings
+- 컬럼명: 이익잉여금 (Retained Earnings)
+- Account ID: ifrs-full_RetainedEarnings
+
+[43] total_debt
+- 컬럼명: 총차입금 (Total Debt)
+- 정의: 이자가 발생하는 모든 부채의 합.
+- 로직/코드: [계산필요]
+  1. ifrs-full_Borrowings (단일 항목 있으면 사용)
+  2. 없으면 합산: ShorttermBorrowings + LongtermBorrowings + ShortTermBonds + LongTermBonds + CurrentPortionOfLongTermLiabilities
+
+[44] cash_flow_op
+- 컬럼명: 영업활동 현금흐름 (CFO)
+- Account ID: ifrs-full_CashFlowsFromUsedInOperatingActivities
+
+[45] cash_flow_inv
+- 컬럼명: 투자활동 현금흐름 (CFI)
+- Account ID: ifrs-full_CashFlowsFromUsedInInvestingActivities
+
+[46] cash_flow_fin
+- 컬럼명: 재무활동 현금흐름 (CFF)
+- Account ID: ifrs-full_CashFlowsFromUsedInFinancingActivities
+
+[47] capex
+- 컬럼명: 설비투자 (CAPEX)
+- 정의: 미래 이익을 위한 유무형 자산 취득액.
+- 로직/코드: [계산필요]
+  > 투자활동현금흐름 내 '유형자산의 취득' + '무형자산의 취득' 태그 값 합산.
+  > 음수로 표기된 값을 양수(절대값)로 변환하여 저장 권장.
+  > 태그: PurchaseOfPropertyPlantAndEquipment... + PurchaseOfIntangibleAssets...
+
+[48] cf_dividends_paid
+- 컬럼명: 배당금 지급액 (Dividends Paid CF)
+- Account ID: ifrs-full_DividendsPaidClassifiedAsFinancingActivities
+- 로직: 현금흐름표상 실제 나간 현금 기준.
+
+[49] depreciation
+- 컬럼명: 감가상각비 (Depreciation)
+- Account ID: ifrs-full_DepreciationAndAmortisationExpense
+- 로직: 현금흐름표 조정 내역 또는 주석에서 추출.
+================================================================================

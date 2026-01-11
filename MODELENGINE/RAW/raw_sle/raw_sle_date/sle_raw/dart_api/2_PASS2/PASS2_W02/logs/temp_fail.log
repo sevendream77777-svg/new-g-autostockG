@@ -1,0 +1,5 @@
+2018	11011	00389679	065180	해피드림	TEMPORARY	HTTPSConnectionPool(host='opendart.fss.or.kr', port=443): Max retries exceeded with url: /api/fnlttSinglAcnt.json?crtfc_key=06957560db83653d69674bb1fa02977e0579d92b&corp_code=00389679&bsns_year=2018&r
+2018	11011	00667425	200470	에이팩트	TEMPORARY	DART_STATUS_020 사용한도를 초과하였습니다.
+2015	11011	01931585	000540	엔에이치스팩32호	TEMPORARY	DART_STATUS_020 사용한도를 초과하였습니다.
+2018	11011	01274310	294090	이오플로우	TEMPORARY	DART_STATUS_020 사용한도를 초과하였습니다.
+2017	11012	01384477	323230	엠에프엠코리아	TEMPORARY	DART_STATUS_020 사용한도를 초과하였습니다.
